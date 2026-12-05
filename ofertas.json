@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-05T15:34:27",
+"atualizado": "2026-12-05T15:49:37",
 "horas": 24,
 "anteriores": [
 {
@@ -3855,7 +3855,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-03T05:42:27",
-"conferido": "2026-12-04T05:53:12",
+"conferido": "2026-12-05T15:49:36",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -7689,11 +7689,11 @@
 "img": "https://cf.shopee.com.br/file/sg-11134201-7rdxt-mdlb691y6wr91d",
 "link": "https://s.shopee.com.br/8KrUYt2d35",
 "nota": 4.5,
-"vendas": 2466,
+"vendas": 2557,
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-30T19:58:50",
-"conferido": "2026-12-04T05:38:42",
+"conferido": "2026-12-05T15:49:18",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -7727,11 +7727,11 @@
 "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7v4wt52qc028a",
 "link": "https://s.shopee.com.br/7AfXdnaF9z",
 "nota": 4.8,
-"vendas": 306,
+"vendas": 321,
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-30T19:58:32",
-"conferido": "2026-12-04T05:38:29",
+"conferido": "2026-12-05T15:49:04",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -7750,7 +7750,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-30T19:58:10",
-"conferido": "2026-12-04T05:38:37",
+"conferido": "2026-12-05T15:49:13",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -7765,11 +7765,11 @@
 "img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh6ew9gzmqrk66",
 "link": "https://s.shopee.com.br/8fULQUwXyp",
 "nota": 4.9,
-"vendas": 499,
+"vendas": 500,
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-30T19:57:41",
-"conferido": "2026-12-04T05:38:17",
+"conferido": "2026-12-05T15:48:50",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -15958,7 +15958,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-21T12:17:07",
-"conferido": "2026-12-04T05:38:58",
+"conferido": "2026-12-05T15:49:32",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -15973,11 +15973,11 @@
 "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6e5l7y8ygdjec",
 "link": "https://s.shopee.com.br/40iGz3supo",
 "nota": 4.9,
-"vendas": 5981,
+"vendas": 6111,
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-21T12:00:49",
-"conferido": "2026-12-04T05:38:50",
+"conferido": "2026-12-05T15:49:27",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -15992,11 +15992,11 @@
 "img": "https://cf.shopee.com.br/file/sg-11134201-82589-mgew8ukw0b2kba",
 "link": "https://s.shopee.com.br/4LL7NZY4Uz",
 "nota": 4.8,
-"vendas": 8512,
+"vendas": 8471,
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-21T11:59:20",
-"conferido": "2026-12-04T05:38:46",
+"conferido": "2026-12-05T15:49:22",
 "indisponivel": null,
 "status": "encerrada"
 },
