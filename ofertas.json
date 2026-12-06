@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-06T16:39:42",
+"atualizado": "2026-12-06T16:53:36",
 "horas": 24,
 "anteriores": [
 {
@@ -4269,11 +4269,11 @@
 "img": "https://cf.shopee.com.br/file/br-11134207-820l8-mt4xgbn44bno19",
 "link": "https://s.shopee.com.br/2gDDZob2RP",
 "nota": 5.0,
-"vendas": 1356,
+"vendas": 1407,
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-04T03:39:20",
-"conferido": "2026-12-05T03:42:42",
+"conferido": "2026-12-06T16:53:24",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -7294,7 +7294,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-02T18:12:28",
-"conferido": "2026-12-05T03:29:48",
+"conferido": "2026-12-06T16:53:17",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -9308,7 +9308,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-01T11:33:24",
-"conferido": "2026-12-05T03:29:58",
+"conferido": "2026-12-06T16:53:21",
 "indisponivel": true,
 "status": "encerrada"
 },
@@ -9327,7 +9327,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-01T11:32:01",
-"conferido": "2026-12-05T03:29:38",
+"conferido": "2026-12-06T16:53:13",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -9346,7 +9346,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-01T11:30:23",
-"conferido": "2026-12-05T03:29:27",
+"conferido": "2026-12-06T16:53:06",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -14894,7 +14894,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-24T18:12:38",
-"conferido": "2026-12-05T03:43:17",
+"conferido": "2026-12-06T16:53:36",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -18124,7 +18124,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-21T09:17:01",
-"conferido": "2026-12-05T03:43:05",
+"conferido": "2026-12-06T16:53:32",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -18143,7 +18143,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-21T09:07:44",
-"conferido": "2026-12-05T03:42:54",
+"conferido": "2026-12-06T16:53:28",
 "indisponivel": null,
 "status": "encerrada"
 },
