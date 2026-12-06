@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-06T14:39:17",
+"atualizado": "2026-12-06T14:57:53",
 "horas": 24,
 "anteriores": [
 {
@@ -7275,7 +7275,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-02T16:11:30",
-"conferido": "2026-12-05T01:54:37",
+"conferido": "2026-12-06T14:57:49",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -9403,7 +9403,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-01T09:14:04",
-"conferido": "2026-12-05T01:53:31",
+"conferido": "2026-12-06T14:57:29",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -13944,7 +13944,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-25T21:32:17",
-"conferido": "2026-12-05T01:53:55",
+"conferido": "2026-12-06T14:57:37",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -18272,11 +18272,11 @@
 "img": "https://cf.shopee.com.br/file/br-11134207-820l4-mv6ytfky2akhcc",
 "link": "https://s.shopee.com.br/2VtSkjuIX2",
 "nota": 4.8,
-"vendas": 126,
+"vendas": 121,
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-21T05:19:24",
-"conferido": "2026-12-05T01:54:49",
+"conferido": "2026-12-06T14:57:52",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -18291,11 +18291,11 @@
 "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-md18ytp2loaa9c",
 "link": "https://s.shopee.com.br/1C7lPQnRK",
 "nota": 4.9,
-"vendas": 938,
+"vendas": 951,
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-21T05:08:19",
-"conferido": "2026-12-05T01:54:20",
+"conferido": "2026-12-06T14:57:45",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -18310,11 +18310,11 @@
 "img": "https://cf.shopee.com.br/file/br-11134207-820la-mnlhyfwwl05g38",
 "link": "https://s.shopee.com.br/9V3D45nst2",
 "nota": 4.9,
-"vendas": 3616,
+"vendas": 3668,
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-21T04:57:25",
-"conferido": "2026-12-05T01:54:09",
+"conferido": "2026-12-06T14:57:41",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -18329,11 +18329,11 @@
 "img": "https://cf.shopee.com.br/file/br-11134207-7r98o-lok76jfw3nvtd2",
 "link": "https://s.shopee.com.br/5VX4IA0C0g",
 "nota": 4.9,
-"vendas": 10262,
+"vendas": 10596,
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-21T04:48:57",
-"conferido": "2026-12-05T01:53:43",
+"conferido": "2026-12-06T14:57:33",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -18352,7 +18352,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-21T04:47:28",
-"conferido": "2026-12-05T01:53:20",
+"conferido": "2026-12-06T14:57:25",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -18719,6 +18719,23 @@
 }
 ],
 "relampago": [
+{
+"item": "58218523389",
+"cod": "R19",
+"nome": "Bolsa de Viagem Grande 30L Bolsa Academia com Compartimento para Tênis Alça Ajustável Mala de Mão Unissex",
+"preco": 43.53,
+"de": 99.67,
+"desconto": 56,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-820ll-mvxzv0wn0f7lf7",
+"link": "https://s.shopee.com.br/4fyLtbDCts",
+"nota": 4.9,
+"vendas": 594,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-06T14:54:37",
+"status": "ativa"
+},
 {
 "item": "58265880909",
 "cod": "R16",
