@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-06T15:16:21",
+"atualizado": "2026-12-06T15:38:21",
 "horas": 24,
 "anteriores": [
 {
@@ -4121,7 +4121,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-04T02:36:55",
-"conferido": "2026-12-05T02:43:13",
+"conferido": "2026-12-06T15:38:06",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -5950,25 +5950,6 @@
 "status": "encerrada"
 },
 {
-"item": "23294352041",
-"cod": "R78",
-"nome": "Avião Drone de Brinquedo Infantil com Controle Remoto – Diversão Garantida linha premium！",
-"preco": 99.99,
-"de": 149.24,
-"desconto": 33,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjpkqsl7b4018a",
-"link": "https://s.shopee.com.br/2gDCZG1ytQ",
-"nota": 4.8,
-"vendas": 97,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-03T12:27:56",
-"conferido": "2026-12-06T01:59:41",
-"indisponivel": null,
-"status": "encerrada"
-},
-{
 "item": "52660324546",
 "cod": "R77",
 "nome": "Blusa Manga 3/4 Feminina Elegante Casual Detalhe em V Moda Evangica Duna Social Básica Várias Cores",
@@ -6896,25 +6877,6 @@
 "cupom": false,
 "quando": "2026-12-02T19:30:29",
 "conferido": "2026-12-05T04:30:39",
-"indisponivel": null,
-"status": "encerrada"
-},
-{
-"item": "21097655716",
-"cod": "R07",
-"nome": "(Em estoque) Newpet 6 Peças De Filtração Tripla Pet Para Filtro De Fonte De Gato Forma aços inoxidáveis",
-"preco": 29.4,
-"de": 57.65,
-"desconto": 49,
-"origem": "relampago",
-"img": "https://down-br.img.susercontent.com/file/id-11134258-81ztc-me3yjy0bgg02c5",
-"link": "https://s.shopee.com.br/8pnomdJGp0",
-"nota": 4.9,
-"vendas": 615,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-02T19:29:48",
-"conferido": "2026-12-05T04:43:33",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -12101,7 +12063,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-27T22:29:59",
-"conferido": "2026-12-05T02:28:49",
+"conferido": "2026-12-06T15:37:58",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -18086,7 +18048,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-21T06:38:55",
-"conferido": "2026-12-05T02:28:59",
+"conferido": "2026-12-06T15:38:03",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -18105,7 +18067,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-21T06:28:23",
-"conferido": "2026-12-05T02:28:29",
+"conferido": "2026-12-06T15:37:53",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -18120,11 +18082,11 @@
 "img": "https://cf.shopee.com.br/file/br-11134207-820lh-ms0b37rcxouc98",
 "link": "https://s.shopee.com.br/5LDeBvgWwX",
 "nota": 4.8,
-"vendas": 7032,
+"vendas": 7406,
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-21T06:17:27",
-"conferido": "2026-12-05T02:28:18",
+"conferido": "2026-12-06T15:37:49",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -18143,7 +18105,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-21T06:08:55",
-"conferido": "2026-12-05T02:28:08",
+"conferido": "2026-12-06T15:37:45",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -18158,11 +18120,11 @@
 "img": "https://cf.shopee.com.br/file/br-11134207-820m0-mv4buonlpd6qf5",
 "link": "https://s.shopee.com.br/30pjONGRal",
 "nota": 4.8,
-"vendas": 172,
+"vendas": 149,
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-21T05:58:56",
-"conferido": "2026-12-05T02:27:58",
+"conferido": "2026-12-06T15:37:41",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -18181,7 +18143,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-21T05:48:52",
-"conferido": "2026-12-05T02:27:45",
+"conferido": "2026-12-06T15:37:37",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -18700,6 +18662,40 @@
 }
 ],
 "relampago": [
+{
+"item": "23294352041",
+"cod": "R22",
+"nome": "Avião Drone de Brinquedo Infantil com Controle Remoto – Diversão Garantida linha premium！",
+"preco": 95.0,
+"de": 139.0,
+"desconto": 32,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjpkqsl7b4018a",
+"link": "https://s.shopee.com.br/5LE2jgA31h",
+"nota": 4.8,
+"vendas": 97,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-06T15:36:05",
+"status": "ativa"
+},
+{
+"item": "21097655716",
+"cod": "R21",
+"nome": "(Em estoque) Newpet 6 Peças De Filtração Tripla Pet Para Filtro De Fonte De Gato Forma aços inoxidáveis",
+"preco": 28.4,
+"de": 57.76,
+"desconto": 51,
+"origem": "relampago",
+"img": "https://down-br.img.susercontent.com/file/id-11134258-81ztc-me3yjy0bgg02c5",
+"link": "https://s.shopee.com.br/40if98Prjg",
+"nota": 4.9,
+"vendas": 601,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-06T15:34:48",
+"status": "ativa"
+},
 {
 "item": "21097984321",
 "cod": "R20",
