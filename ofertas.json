@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-06T07:30:17",
+"atualizado": "2026-12-06T07:43:19",
 "horas": 24,
 "anteriores": [
+{
+"item": "58211876022",
+"cod": "R52",
+"nome": "MAIMEITE Chapinha Nano Titanium Profissional Alisador de Cabelo Bivolt 110V/220V Controle de Temperatura",
+"preco": 97.89,
+"de": 287.91,
+"desconto": 66,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-820lc-mvr3bvc11f5u80",
+"link": "https://s.shopee.com.br/1CUFxymK6",
+"nota": 4.8,
+"vendas": 221,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-05T07:34:18",
+"conferido": "2026-12-06T07:42:44",
+"indisponivel": null,
+"status": "encerrada"
+},
 {
 "item": "58251054657",
 "cod": "R51",
@@ -3646,7 +3665,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-03T20:44:17",
-"conferido": "2026-12-04T20:50:35",
+"conferido": "2026-12-06T07:43:19",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -3665,7 +3684,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-03T20:44:08",
-"conferido": "2026-12-04T20:50:30",
+"conferido": "2026-12-06T07:43:15",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -3741,7 +3760,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-03T20:22:44",
-"conferido": "2026-12-04T20:35:17",
+"conferido": "2026-12-06T07:43:12",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -3794,11 +3813,11 @@
 "img": "https://cf.shopee.com.br/file/sg-11134201-825b5-mgc7p41x8mbsa0",
 "link": "https://s.shopee.com.br/3B9TfrGLDU",
 "nota": 4.8,
-"vendas": 378,
+"vendas": 377,
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-03T20:09:15",
-"conferido": "2026-12-04T20:35:12",
+"conferido": "2026-12-06T07:43:08",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -3874,7 +3893,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-03T19:49:52",
-"conferido": "2026-12-04T20:35:06",
+"conferido": "2026-12-06T07:43:05",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -3893,7 +3912,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-03T19:49:40",
-"conferido": "2026-12-04T20:35:01",
+"conferido": "2026-12-06T07:43:01",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -3912,7 +3931,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-03T19:49:28",
-"conferido": "2026-12-04T20:34:56",
+"conferido": "2026-12-06T07:42:54",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -19232,23 +19251,6 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-05T07:53:40",
-"status": "ativa"
-},
-{
-"item": "58211876022",
-"cod": "R52",
-"nome": "MAIMEITE Chapinha Nano Titanium Profissional Alisador de Cabelo Bivolt 110V/220V Controle de Temperatura",
-"preco": 92.06,
-"de": 288.0,
-"desconto": 68,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820lc-mvr3bvc11f5u80",
-"link": "https://s.shopee.com.br/1CUFxymK6",
-"nota": 4.8,
-"vendas": 221,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-05T07:34:18",
 "status": "ativa"
 }
 ],
