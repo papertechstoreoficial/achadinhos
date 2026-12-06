@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-06T05:24:23",
+"atualizado": "2026-12-06T05:41:38",
 "horas": 24,
 "anteriores": [
 {
@@ -4558,7 +4558,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-03T17:48:26",
-"conferido": "2026-12-04T17:48:46",
+"conferido": "2026-12-06T05:41:35",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -4577,7 +4577,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-03T17:33:51",
-"conferido": "2026-12-04T17:48:35",
+"conferido": "2026-12-06T05:41:31",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -7598,7 +7598,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-02T10:06:07",
-"conferido": "2026-12-04T17:34:23",
+"conferido": "2026-12-06T05:39:27",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -12291,7 +12291,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-27T15:13:03",
-"conferido": "2026-12-04T17:48:58",
+"conferido": "2026-12-06T05:41:38",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -12306,11 +12306,11 @@
 "img": "https://cf.shopee.com.br/file/sg-11134207-824iv-me42k70ywk5h28",
 "link": "https://s.shopee.com.br/8pngWXAlN5",
 "nota": 5.0,
-"vendas": 165,
+"vendas": 168,
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-27T15:12:20",
-"conferido": "2026-12-04T17:34:39",
+"conferido": "2026-12-06T05:40:05",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -12329,7 +12329,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-27T15:11:55",
-"conferido": "2026-12-04T17:34:31",
+"conferido": "2026-12-06T05:39:46",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -12348,7 +12348,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-27T14:52:01",
-"conferido": "2026-12-04T17:34:27",
+"conferido": "2026-12-06T05:39:36",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -18162,7 +18162,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-21T02:49:21",
-"conferido": "2026-12-04T17:34:35",
+"conferido": "2026-12-06T05:39:55",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -18301,6 +18301,23 @@
 }
 ],
 "relampago": [
+{
+"item": "27529896639",
+"cod": "R69",
+"nome": "Niimbot B21_Pro Impressora De Etiquetas Fotográficas Smart Bluetooth Label Maker Imagem Home Comercial Máquina De Escrit",
+"preco": 258.4,
+"de": 781.14,
+"desconto": 67,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/cn-11134207-820l4-mnjlwlk5cb2c7a",
+"link": "https://s.shopee.com.br/AUw8ECQnsn",
+"nota": 5.0,
+"vendas": 68,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-06T05:39:25",
+"status": "ativa"
+},
 {
 "item": "47512885982",
 "cod": "R68",
