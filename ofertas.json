@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-06T07:43:19",
+"atualizado": "2026-12-06T08:03:22",
 "horas": 24,
 "anteriores": [
+{
+"item": "28044293165",
+"cod": "R53",
+"nome": "Brastoy Brinquedo Máquina Escavadeira Recarregável Com Controle Remoto",
+"preco": 139.99,
+"de": 399.97,
+"desconto": 65,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-820l6-mt6dkf0tm8zof4",
+"link": "https://s.shopee.com.br/9V3Zakr9bn",
+"nota": 4.9,
+"vendas": 169,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-05T07:53:40",
+"conferido": "2026-12-06T08:02:49",
+"indisponivel": null,
+"status": "encerrada"
+},
 {
 "item": "58211876022",
 "cod": "R52",
@@ -3627,7 +3646,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-03T21:00:16",
-"conferido": "2026-12-04T21:10:32",
+"conferido": "2026-12-06T08:03:15",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -3646,7 +3665,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-03T20:58:22",
-"conferido": "2026-12-04T21:10:36",
+"conferido": "2026-12-06T08:03:19",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -3699,11 +3718,11 @@
 "img": "https://down-br.img.susercontent.com/file/id-11134258-81ztc-me3yjy0bgg02c5",
 "link": "https://s.shopee.com.br/30q3VvsJys",
 "nota": 4.9,
-"vendas": 1590,
+"vendas": 1671,
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-03T20:43:56",
-"conferido": "2026-12-04T20:50:39",
+"conferido": "2026-12-06T08:02:56",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -5623,25 +5642,6 @@
 "cupom": false,
 "quando": "2026-12-03T09:36:26",
 "conferido": "2026-12-05T23:36:22",
-"indisponivel": null,
-"status": "encerrada"
-},
-{
-"item": "43758448186",
-"cod": "R53",
-"nome": "Amplificador portátil para guitarra elétrica AG-04 Efeitos integrados de limpeza e overdrive Bateria com duração",
-"preco": 152.72,
-"de": 332.0,
-"desconto": 54,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhh0jk9n84jm4d",
-"link": "https://s.shopee.com.br/1LholJsmR8",
-"nota": 5.0,
-"vendas": 547,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-03T09:11:38",
-"conferido": "2026-12-05T23:17:02",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -12139,7 +12139,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-27T16:53:23",
-"conferido": "2026-12-04T20:51:01",
+"conferido": "2026-12-06T08:03:12",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -12158,7 +12158,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-27T16:43:50",
-"conferido": "2026-12-04T20:50:57",
+"conferido": "2026-12-06T08:03:08",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -12177,7 +12177,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-27T16:43:03",
-"conferido": "2026-12-04T20:50:48",
+"conferido": "2026-12-06T08:03:04",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -18143,7 +18143,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-21T02:59:36",
-"conferido": "2026-12-04T20:50:44",
+"conferido": "2026-12-06T08:03:00",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -18301,6 +18301,23 @@
 }
 ],
 "relampago": [
+{
+"item": "43758448186",
+"cod": "R73",
+"nome": "Amplificador portátil para guitarra elétrica AG-04 Efeitos integrados de limpeza e overdrive Bateria com duração",
+"preco": 136.98,
+"de": 331.98,
+"desconto": 59,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhh0jk9n84jm4d",
+"link": "https://s.shopee.com.br/1LholJsmR8",
+"nota": 5.0,
+"vendas": 547,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-06T07:59:24",
+"status": "ativa"
+},
 {
 "item": "18597835974",
 "cod": "R72",
@@ -19234,23 +19251,6 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-05T08:24:00",
-"status": "ativa"
-},
-{
-"item": "28044293165",
-"cod": "R53",
-"nome": "Brastoy Brinquedo Máquina Escavadeira Recarregável Com Controle Remoto",
-"preco": 165.87,
-"de": 499.0,
-"desconto": 67,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820l6-mt6dkf0tm8zof4",
-"link": "https://s.shopee.com.br/9V3Zakr9bn",
-"nota": 4.9,
-"vendas": 169,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-05T07:53:40",
 "status": "ativa"
 }
 ],
