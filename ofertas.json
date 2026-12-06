@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-06T08:58:47",
+"atualizado": "2026-12-06T09:16:08",
 "horas": 24,
 "anteriores": [
 {
@@ -3456,7 +3456,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-03T22:38:55",
-"conferido": "2026-12-04T22:39:47",
+"conferido": "2026-12-06T09:15:57",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -3465,17 +3465,17 @@
 "cod": "R71",
 "nome": "Fones De Ouvido X55 Para Dormir Sem Fio Bluetooth 5.4 Com Display LED HiFi Estéreo À Prova D'água Cancelamento De Ruído ",
 "preco": 22.54,
-"de": 45.08,
-"desconto": 50,
+"de": 36.95,
+"desconto": 39,
 "origem": "achado",
 "img": "https://cf.shopee.com.br/file/sg-11134201-82587-mud80vznii9vfa",
 "link": "https://s.shopee.com.br/3VmKEjDCxa",
 "nota": 5.0,
-"vendas": 51,
+"vendas": 47,
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-03T22:38:38",
-"conferido": "2026-12-04T22:39:59",
+"conferido": "2026-12-06T09:16:01",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -3490,11 +3490,11 @@
 "img": "https://cf.shopee.com.br/file/br-11134207-820lz-mowu30ujmm126f",
 "link": "https://s.shopee.com.br/70MCO8LPE3",
 "nota": 4.9,
-"vendas": 1774,
+"vendas": 1785,
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-03T22:23:41",
-"conferido": "2026-12-04T22:39:22",
+"conferido": "2026-12-06T09:15:50",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -3509,11 +3509,11 @@
 "img": "https://cf.shopee.com.br/file/br-11134207-820lm-mnd7p59c5tdt8c",
 "link": "https://s.shopee.com.br/5qAEzyD7WL",
 "nota": 4.7,
-"vendas": 5150,
+"vendas": 5249,
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-03T22:23:24",
-"conferido": "2026-12-04T22:39:36",
+"conferido": "2026-12-06T09:15:54",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -7252,11 +7252,11 @@
 "img": "https://cf.shopee.com.br/file/br-11134207-820lj-msnc9xaytcsl52",
 "link": "https://s.shopee.com.br/9pgLUulXps",
 "nota": 4.8,
-"vendas": 198,
+"vendas": 205,
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-02T12:18:53",
-"conferido": "2026-12-04T22:40:23",
+"conferido": "2026-12-06T09:16:04",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -7313,7 +7313,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-02T12:17:45",
-"conferido": "2026-12-04T22:40:36",
+"conferido": "2026-12-06T09:16:08",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -7351,7 +7351,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-02T11:56:49",
-"conferido": "2026-12-04T22:21:06",
+"conferido": "2026-12-06T09:15:39",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -7408,7 +7408,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-02T11:48:06",
-"conferido": "2026-12-04T22:21:11",
+"conferido": "2026-12-06T09:15:46",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -18301,6 +18301,23 @@
 }
 ],
 "relampago": [
+{
+"item": "21698313724",
+"cod": "R76",
+"nome": "Tapete Higiênico Pet Alta Absorção Cachorro 80x60 30 Un",
+"preco": 49.4,
+"de": 99.99,
+"desconto": 51,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-820l9-mt9wnnj8zzsx19",
+"link": "https://s.shopee.com.br/8pnuTz8HJe",
+"nota": 4.9,
+"vendas": 516,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-06T09:15:38",
+"status": "ativa"
+},
 {
 "item": "22197692485",
 "cod": "R75",
