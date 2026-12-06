@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-06T07:10:57",
+"atualizado": "2026-12-06T07:30:17",
 "horas": 24,
 "anteriores": [
 {
@@ -3703,7 +3703,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-03T20:23:50",
-"conferido": "2026-12-04T20:34:42",
+"conferido": "2026-12-06T07:30:13",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -3722,7 +3722,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-03T20:23:42",
-"conferido": "2026-12-04T20:34:13",
+"conferido": "2026-12-06T07:30:09",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -3920,18 +3920,18 @@
 "item": "27073377651",
 "cod": "R43",
 "nome": "Ataque SHARK X11 PAW3311 Mouse Sem Fio Tri-Mode 2.4 Ghz/Com/Bluetooth Touch Base De Carregamento Magnética Para Jogos Ul",
-"preco": 145.0,
-"de": 233.87,
-"desconto": 38,
+"preco": 128.99,
+"de": 234.53,
+"desconto": 45,
 "origem": "relampago",
 "img": "https://cf.shopee.com.br/file/sg-11134201-821g9-mgisk41a172l29",
 "link": "https://s.shopee.com.br/qlYsAyIa5",
 "nota": 4.9,
-"vendas": 505,
+"vendas": 492,
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-03T19:48:57",
-"conferido": "2026-12-04T20:34:50",
+"conferido": "2026-12-06T07:30:16",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -3946,11 +3946,11 @@
 "img": "https://cf.shopee.com.br/file/sg-11134201-7r98o-lkjf2zrij91u44",
 "link": "https://s.shopee.com.br/4qHhdVRsRD",
 "nota": 4.8,
-"vendas": 111,
+"vendas": 108,
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-03T19:48:40",
-"conferido": "2026-12-04T20:13:17",
+"conferido": "2026-12-06T07:30:06",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -3969,7 +3969,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-03T19:48:28",
-"conferido": "2026-12-04T20:13:12",
+"conferido": "2026-12-06T07:29:59",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -4045,7 +4045,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-03T19:30:14",
-"conferido": "2026-12-04T20:13:06",
+"conferido": "2026-12-06T07:29:50",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -4053,9 +4053,9 @@
 "item": "26231736325",
 "cod": "R36",
 "nome": "ARZOPA Z1RC , Monitor Portátil 2.5K De 16 \" De Suporte 2560x1600 HDR Laptop HDMI QHD USB-C De 500 Litros E 8 Bits , Tela",
-"preco": 678.0,
-"de": 1303.85,
-"desconto": 48,
+"preco": 849.99,
+"de": 1307.68,
+"desconto": 35,
 "origem": "relampago",
 "img": "https://cf.shopee.com.br/file/cn-11134207-820l4-mvwv9w7wwjrd55",
 "link": "https://s.shopee.com.br/3qPAQO202T",
@@ -4064,7 +4064,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-03T19:30:00",
-"conferido": "2026-12-04T20:13:00",
+"conferido": "2026-12-06T07:29:40",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -4159,7 +4159,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-03T19:10:14",
-"conferido": "2026-12-04T20:12:56",
+"conferido": "2026-12-06T07:29:30",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -14519,25 +14519,6 @@
 "status": "encerrada"
 },
 {
-"item": "18597835974",
-"cod": "R02",
-"nome": "Piscina Estrutural 6.473 Litros Deluxe Circular + Bomba Filtrante + Capa + Forro Bestway",
-"preco": 1199.0,
-"de": 2606.52,
-"desconto": 54,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbwgyhdm37vra1",
-"link": "https://s.shopee.com.br/8pnarT7uX5",
-"nota": 5.0,
-"vendas": 598,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-11-24T02:01:13",
-"conferido": "2026-12-06T03:58:58",
-"indisponivel": null,
-"status": "encerrada"
-},
-{
 "item": "18931705150",
 "cod": "R99",
 "nome": "Mini Processador Triturador Sem Fio Elétrico 250ML De Alimentos Para Legumes Alho Gengibre",
@@ -18301,6 +18282,23 @@
 }
 ],
 "relampago": [
+{
+"item": "18597835974",
+"cod": "R72",
+"nome": "Piscina Estrutural 6.473 Litros Deluxe Circular + Bomba Filtrante + Capa + Forro Bestway",
+"preco": 1047.93,
+"de": 2629.0,
+"desconto": 60,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbwgyhdm37vra1",
+"link": "https://s.shopee.com.br/9V3b9v8PvK",
+"nota": 5.0,
+"vendas": 598,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-06T07:29:28",
+"status": "ativa"
+},
 {
 "item": "58269685899",
 "cod": "R71",
