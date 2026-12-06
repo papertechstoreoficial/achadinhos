@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-06T17:30:47",
+"atualizado": "2026-12-06T17:46:24",
 "horas": 24,
 "anteriores": [
 {
@@ -7009,7 +7009,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-02T19:30:29",
-"conferido": "2026-12-05T04:30:39",
+"conferido": "2026-12-06T17:46:20",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -7085,7 +7085,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-02T19:18:19",
-"conferido": "2026-12-05T04:30:51",
+"conferido": "2026-12-06T17:46:24",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -7104,7 +7104,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-02T18:58:24",
-"conferido": "2026-12-05T04:14:06",
+"conferido": "2026-12-06T17:45:58",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -7123,7 +7123,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-02T18:57:22",
-"conferido": "2026-12-05T04:14:18",
+"conferido": "2026-12-06T17:46:01",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -9145,9 +9145,9 @@
 "item": "17671870297",
 "cod": "R93",
 "nome": "calça alfaiataria masculina skinny premium",
-"preco": 62.93,
-"de": 149.83,
-"desconto": 58,
+"preco": 64.98,
+"de": 151.12,
+"desconto": 57,
 "origem": "relampago",
 "img": "https://cf.shopee.com.br/file/ba50d20d7b82a0f9c7cc3c98b2821b3b",
 "link": "https://s.shopee.com.br/50b49h7RFY",
@@ -9156,7 +9156,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-01T12:27:41",
-"conferido": "2026-12-05T04:30:28",
+"conferido": "2026-12-06T17:46:16",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -9175,7 +9175,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-01T12:26:29",
-"conferido": "2026-12-05T04:30:15",
+"conferido": "2026-12-06T17:46:13",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -12144,25 +12144,6 @@
 "status": "encerrada"
 },
 {
-"item": "20498007503",
-"cod": "R27",
-"nome": "Aço Inoxidável Fonte para Gatos com Filtro 3.2L Dispensador de água para Cães Bebedouro Gato Automático Super Silencioso",
-"preco": 114.99,
-"de": 287.47,
-"desconto": 60,
-"origem": "relampago",
-"img": "https://down-br.img.susercontent.com/file/id-11134258-81ztc-me3yjy0bgg02c5",
-"link": "https://s.shopee.com.br/7AfT1WhANK",
-"nota": 5.0,
-"vendas": 880,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-11-27T22:29:59",
-"conferido": "2026-12-06T15:37:58",
-"indisponivel": null,
-"status": "encerrada"
-},
-{
 "item": "41354676177",
 "cod": "R21",
 "nome": "M-VAVE MK-300 Processador Multiefeitos para Guitarra | ANN Neural Modeling 120AMP/360FX | 10h 150s STEREO LOOPER128 Drum",
@@ -13211,18 +13192,18 @@
 "item": "22898373049",
 "cod": "R82",
 "nome": "Espelho Orgânico 120X50cm e 95x40cm Lapidado Moderno Grande Forms C/ SUPORTE ou LED TOUCH (FORM SUPORTE) OU LED",
-"preco": 79.99,
-"de": 119.39,
+"preco": 129.99,
+"de": 194.01,
 "desconto": 33,
 "origem": "achado",
 "img": "https://cf.shopee.com.br/file/br-11134207-820ll-mslrmo2fppfq1b",
 "link": "https://s.shopee.com.br/2VtbUjB6tV",
 "nota": 4.9,
-"vendas": 9268,
+"vendas": 9222,
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-26T16:50:13",
-"conferido": "2026-12-05T04:30:04",
+"conferido": "2026-12-06T17:46:09",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -14799,7 +14780,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-24T18:12:47",
-"conferido": "2026-12-05T04:14:30",
+"conferido": "2026-12-06T17:46:05",
 "indisponivel": true,
 "status": "encerrada"
 },
@@ -18757,6 +18738,40 @@
 }
 ],
 "relampago": [
+{
+"item": "20697760369",
+"cod": "R31",
+"nome": "M-vave Guitar Effect Pedal Power Supply 8 Isolated DC Outputs/ 5V USB Output Low Noise For 9V Effect Pedal Guitar",
+"preco": 65.91,
+"de": 160.4,
+"desconto": 59,
+"origem": "relampago",
+"img": "https://down-br.img.susercontent.com/file/id-11134258-81ztc-me3yjy0bgg02c5",
+"link": "https://s.shopee.com.br/5VXT4u18Rp",
+"nota": 4.9,
+"vendas": 112,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-06T17:45:56",
+"status": "ativa"
+},
+{
+"item": "20498007503",
+"cod": "R30",
+"nome": "Aço Inoxidável Fonte para Gatos com Filtro 3.2L Dispensador de água para Cães Bebedouro Gato Automático Super Silencioso",
+"preco": 107.35,
+"de": 288.99,
+"desconto": 63,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/sg-11134201-7ra1e-m59rwtb0098g4e",
+"link": "https://s.shopee.com.br/4fyM5GY0xp",
+"nota": 5.0,
+"vendas": 880,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-06T17:44:24",
+"status": "ativa"
+},
 {
 "item": "51555674437",
 "cod": "R29",
