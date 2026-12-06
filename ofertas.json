@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-06T04:37:17",
+"atualizado": "2026-12-06T04:55:11",
 "horas": 24,
 "anteriores": [
 {
@@ -8928,7 +8928,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-01T05:33:38",
-"conferido": "2026-12-04T16:49:24",
+"conferido": "2026-12-06T04:54:20",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -12424,7 +12424,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-27T14:36:00",
-"conferido": "2026-12-04T17:03:28",
+"conferido": "2026-12-06T04:54:54",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -12443,7 +12443,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-27T14:15:39",
-"conferido": "2026-12-04T17:03:20",
+"conferido": "2026-12-06T04:54:45",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -12458,11 +12458,11 @@
 "img": "https://cf.shopee.com.br/file/br-11134207-820lu-msuvi5ppkbgn3e",
 "link": "https://s.shopee.com.br/AAJ41jEBN1",
 "nota": 4.8,
-"vendas": 108,
+"vendas": 127,
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-27T13:56:10",
-"conferido": "2026-12-04T16:49:15",
+"conferido": "2026-12-06T04:53:58",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -13469,7 +13469,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-25T20:17:32",
-"conferido": "2026-12-04T17:03:31",
+"conferido": "2026-12-06T04:55:01",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -14343,7 +14343,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-24T16:06:43",
-"conferido": "2026-12-04T16:49:19",
+"conferido": "2026-12-06T04:54:08",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -18234,11 +18234,11 @@
 "img": "https://cf.shopee.com.br/file/br-11134207-820ly-mpkumu1auh35f4",
 "link": "https://s.shopee.com.br/50anWvZku3",
 "nota": 5.0,
-"vendas": 193,
+"vendas": 196,
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-21T02:19:05",
-"conferido": "2026-12-04T16:49:33",
+"conferido": "2026-12-06T04:54:37",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -18257,7 +18257,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-21T02:17:13",
-"conferido": "2026-12-04T16:49:28",
+"conferido": "2026-12-06T04:54:29",
 "indisponivel": null,
 "status": "encerrada"
 },
