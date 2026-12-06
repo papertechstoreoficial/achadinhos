@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-06T06:39:58",
+"atualizado": "2026-12-06T06:53:33",
 "horas": 24,
 "anteriores": [
 {
@@ -3969,7 +3969,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-03T19:30:48",
-"conferido": "2026-12-04T19:53:59",
+"conferido": "2026-12-06T06:53:33",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -4007,7 +4007,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-03T19:30:27",
-"conferido": "2026-12-04T19:53:55",
+"conferido": "2026-12-06T06:53:30",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -4064,7 +4064,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-03T19:29:39",
-"conferido": "2026-12-04T19:53:44",
+"conferido": "2026-12-06T06:53:26",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -4083,7 +4083,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-03T19:29:26",
-"conferido": "2026-12-04T19:53:36",
+"conferido": "2026-12-06T06:53:22",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -4178,7 +4178,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-03T19:09:25",
-"conferido": "2026-12-04T19:26:50",
+"conferido": "2026-12-06T06:53:19",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -4186,9 +4186,9 @@
 "item": "58204305241",
 "cod": "R28",
 "nome": "Cercadinho Dobrável para Cachorros 6 Painéis 1,2m Altura para Pets Interior e Exterior TADASHOPE",
-"preco": 316.21,
-"de": 672.79,
-"desconto": 53,
+"preco": 325.99,
+"de": 665.29,
+"desconto": 51,
 "origem": "relampago",
 "img": "https://cf.shopee.com.br/file/sg-11134201-8260y-mk2l783lymm8ef",
 "link": "https://s.shopee.com.br/9zznkHNg5Y",
@@ -4197,7 +4197,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-03T19:09:08",
-"conferido": "2026-12-04T19:26:41",
+"conferido": "2026-12-06T06:53:15",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -4212,11 +4212,11 @@
 "img": "https://cf.shopee.com.br/file/cn-11134211-7ras8-m2kesc07f8u6e0",
 "link": "https://s.shopee.com.br/5AuXzN7Hf9",
 "nota": 4.7,
-"vendas": 854,
+"vendas": 735,
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-03T19:08:45",
-"conferido": "2026-12-04T19:26:36",
+"conferido": "2026-12-06T06:53:12",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -4273,7 +4273,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-03T18:51:20",
-"conferido": "2026-12-04T19:26:31",
+"conferido": "2026-12-06T06:53:04",
 "indisponivel": null,
 "status": "encerrada"
 },
