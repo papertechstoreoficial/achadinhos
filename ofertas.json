@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-07T01:39:22",
+"atualizado": "2026-12-07T01:54:08",
 "horas": 24,
 "anteriores": [
 {
@@ -5147,7 +5147,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-04T09:58:33",
-"conferido": "2026-12-05T10:09:31",
+"conferido": "2026-12-07T01:53:21",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -7416,8 +7416,8 @@
 "item": "26831733224",
 "cod": "R44",
 "nome": "Monitor Gamer ARZOPA M1RC, 27\" 2K QHD 180Hz IPS, 1ms, 115% sRGB, USB-C, HDMI, Display Port",
-"preco": 1179.99,
-"de": 6941.12,
+"preco": 1199.0,
+"de": 7052.94,
 "desconto": 83,
 "origem": "relampago",
 "img": "https://cf.shopee.com.br/file/cn-11134207-820l4-mvn2oij9fk0682",
@@ -7427,7 +7427,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-03T02:07:02",
-"conferido": "2026-12-05T10:10:03",
+"conferido": "2026-12-07T01:53:47",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -9688,7 +9688,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-01T20:07:51",
-"conferido": "2026-12-05T10:09:58",
+"conferido": "2026-12-07T01:53:39",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -9707,7 +9707,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-01T20:07:32",
-"conferido": "2026-12-05T10:10:07",
+"conferido": "2026-12-07T01:53:55",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -11793,11 +11793,11 @@
 "img": "https://cf.shopee.com.br/file/br-11134207-820lk-msc48sanfzet1b",
 "link": "https://s.shopee.com.br/7fbl1Tv9vG",
 "nota": 4.8,
-"vendas": 701,
+"vendas": 630,
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-28T19:37:42",
-"conferido": "2026-12-05T10:10:12",
+"conferido": "2026-12-07T01:54:03",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -11825,8 +11825,8 @@
 "cod": "R73",
 "nome": "Senbenbao Mini X55Max Invisível Sono Fones De Ouvido Sem Fio Esporte Bluetooth Estéreo De Carregamento",
 "preco": 20.99,
-"de": 110.47,
-"desconto": 81,
+"de": 99.95,
+"desconto": 79,
 "origem": "relampago",
 "img": "https://cf.shopee.com.br/file/cn-11134207-820l4-mf7mwikaayoc99",
 "link": "https://s.shopee.com.br/LpAHmFSoU",
@@ -11835,7 +11835,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-28T19:34:23",
-"conferido": "2026-12-05T10:09:45",
+"conferido": "2026-12-07T01:53:29",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -11892,7 +11892,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-28T15:38:50",
-"conferido": "2026-12-05T09:54:13",
+"conferido": "2026-12-07T01:53:13",
 "indisponivel": null,
 "status": "encerrada"
 },
@@ -11911,7 +11911,7 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-11-28T14:57:40",
-"conferido": "2026-12-05T09:54:08",
+"conferido": "2026-12-07T01:53:05",
 "indisponivel": null,
 "status": "encerrada"
 },
