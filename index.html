@@ -277,6 +277,8 @@ body{letter-spacing:.005em}
 .hero h1{font:600 calc(clamp(26px,4.4vw,44px)*var(--dsz))/1.1 var(--display);letter-spacing:0}
 .hero .price{font:600 calc(34px*var(--dsz))/1 var(--display);color:var(--heroacc);letter-spacing:0}
 .hero .btn{background:var(--heroacc);color:#0E0D0B}
+/* 08/12: "VER NO MERCADO LIVRE" saía para fora do botão: no card o texto pode quebrar em 2 linhas e fica mais justo */
+.card .btn{white-space:normal;overflow:visible;text-overflow:clip;letter-spacing:.05em;line-height:1.2;text-align:center;padding-left:8px;padding-right:8px}
 .hero .btn:hover{background:#fff}
 .head{border-bottom:1px solid var(--goldline);padding-bottom:10px}
 .head h2{font:600 calc(26px*var(--dsz))/1.15 var(--display);letter-spacing:.01em}
