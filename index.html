@@ -277,12 +277,28 @@ body{letter-spacing:.005em}
 .hero h1{font:600 calc(clamp(26px,4.4vw,44px)*var(--dsz))/1.1 var(--display);letter-spacing:0}
 .hero .price{font:600 calc(34px*var(--dsz))/1 var(--display);color:var(--heroacc);letter-spacing:0}
 .hero .btn{background:var(--heroacc);color:#0E0D0B}
-/* 09/12: filtro por loja (Shopee / Mercado Livre) */
-.lojas{padding-bottom:8px}.lojas .lj{font-weight:700;letter-spacing:.02em}
-.lojas .lj i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;vertical-align:1px}
-.lojas .lj[data-l="shopee"][aria-pressed="true"]{background:#ee4d2d;border-color:#ee4d2d;color:#fff}
-.lojas .lj[data-l="mercado"][aria-pressed="true"]{background:#ffe600;border-color:#ffe600;color:#222}
-.lojas .lj small{opacity:.7;font-weight:600;margin-left:6px}
+/* 09/12: filtro por loja em DESTAQUE (Shopee / Mercado Livre) */
+.lojas{display:grid;grid-template-columns:1fr 1.25fr 1.25fr;gap:10px;padding:4px 16px 14px;box-sizing:border-box;width:100%}
+.lojas .lj{min-width:0;box-sizing:border-box;white-space:nowrap}
+.lojas .lj{position:relative;display:flex;align-items:center;justify-content:center;gap:10px;min-height:58px;border-radius:16px;
+  font:800 16px var(--text);letter-spacing:.03em;text-transform:uppercase;cursor:pointer;transition:transform .15s,box-shadow .2s,filter .2s;
+  border:2px solid var(--line);background:var(--field);color:var(--ink)}
+.lojas .lj:hover{transform:translateY(-2px)}
+.lojas .lj .ic{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;font-size:18px;flex:none}
+.lojas .lj small{font:800 12px var(--text);padding:3px 9px;border-radius:999px;background:rgba(0,0,0,.25);letter-spacing:0;text-transform:none}
+.lojas .lj[data-l="todas"] .ic{background:linear-gradient(135deg,#d9b46a,#9c7a35);color:#120e06}
+.lojas .lj[data-l="shopee"]{border-color:#ee4d2d;color:#ff8a6b;background:linear-gradient(135deg,rgba(238,77,45,.16),rgba(238,77,45,.05))}
+.lojas .lj[data-l="shopee"] .ic{background:#ee4d2d;color:#fff}
+.lojas .lj[data-l="mercado"]{border-color:#ffe600;color:#ffe600;background:linear-gradient(135deg,rgba(255,230,0,.14),rgba(255,230,0,.04))}
+.lojas .lj[data-l="mercado"] .ic{background:#ffe600;color:#2d3277}
+.lojas .lj[aria-pressed="true"][data-l="todas"]{background:linear-gradient(135deg,#e7c77f,#b08a41);border-color:#e7c77f;color:#120e06;box-shadow:0 8px 26px rgba(217,180,106,.35)}
+.lojas .lj[aria-pressed="true"][data-l="shopee"]{background:linear-gradient(135deg,#ff6a3d,#ee4d2d 60%,#d63b1f);color:#fff;box-shadow:0 8px 28px rgba(238,77,45,.5)}
+.lojas .lj[aria-pressed="true"][data-l="mercado"]{background:linear-gradient(135deg,#fff36b,#ffe600 60%,#f2d200);color:#1d1f4f;box-shadow:0 8px 28px rgba(255,230,0,.45)}
+.lojas .lj[aria-pressed="true"] .ic{background:rgba(255,255,255,.92);color:inherit}
+.lojas .lj[aria-pressed="true"]::after{content:"✓";position:absolute;top:-8px;right:-6px;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;
+  font:900 12px var(--text);background:#fff;color:#111;box-shadow:0 2px 8px rgba(0,0,0,.4)}
+@media(max-width:700px){.lojas{grid-template-columns:1fr 1fr;gap:8px;padding:2px 12px 10px}.lojas .lj[data-l="todas"]{grid-column:1/-1;min-height:42px;font-size:13px}
+  .lojas .lj{min-height:52px;font-size:12.5px;gap:6px;border-radius:14px;padding:0 6px;letter-spacing:.01em}.lojas .lj .ic{width:28px;height:28px;font-size:15px}.lojas .lj small{font-size:11px;padding:2px 7px}}
 /* 08/12: "VER NO MERCADO LIVRE" saía para fora do botão: no card o texto pode quebrar em 2 linhas e fica mais justo */
 .card .btn,.ofc .btn{white-space:normal;overflow:visible;text-overflow:clip;letter-spacing:.05em;line-height:1.2;text-align:center;padding-left:8px;padding-right:8px}
 .hero .btn:hover{background:#fff}
@@ -644,11 +660,11 @@ chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(b)escolh
 catsEl.innerHTML=CATS.map(c=>{const p=[...ALL].sort((a,b)=>a.rk-b.rk).find(x=>x.cat===c);
   return `<button type="button" data-c="${esc(c)}" aria-pressed="${c==='Todos'}">${c==='Todos'?'<span class="ic todos">Tudo</span>':`<span class="ic"><img src="${p?p.img:''}" alt="" loading="lazy"></span>`}${c==='Todos'?'Todos':esc(c)}</button>`}).join('');
 catsEl.addEventListener('click',e=>{const b=e.target.closest('button');if(b)escolherCat(b.dataset.c,true)});
-const LOJAS={todas:['Todas as lojas',''],shopee:['Shopee','#ee4d2d'],mercado:['Mercado Livre','#ffe600']};
+const LOJAS={todas:['Todas as lojas','✦'],shopee:['Shopee','🛍'],mercado:['Mercado Livre','🛒']};
 const ljEl=document.getElementById('lojas');
 function desenharLojas(){const base=ALL.concat(OFX.filter(o=>o.status!=='encerrada'));
   ljEl.innerHTML=Object.entries(LOJAS).map(([k,[n,c]])=>{const q=k==='todas'?base.length:base.filter(p=>lojaDe(p)===k).length;
-    return `<button type="button" class="lj" data-l="${k}" aria-pressed="${k===loja}">${c?`<i style="background:${c}"></i>`:''}${n}<small>${q}</small></button>`}).join('')}
+    return `<button type="button" class="lj" data-l="${k}" aria-pressed="${k===loja}"><span class="ic">${c}</span>${n}<small>${q}</small></button>`}).join('')}
 ljEl.onclick=e=>{const b=e.target.closest('button[data-l]');if(!b)return;loja=b.dataset.l;mostrar=0;desenharLojas();render();
   try{window.atualizarLojaOfertas&&window.atualizarLojaOfertas()}catch(_){}irResultados();
   try{window.goatcounter&&window.goatcounter.count({path:'loja/'+loja,title:'filtro loja '+loja,event:true})}catch(_){}};
