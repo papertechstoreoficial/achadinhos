@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-11T17:33:41",
+"atualizado": "2026-12-11T17:48:35",
 "horas": 24,
 "relampago": [
+{
+"item": "22998694690",
+"cod": "R46",
+"nome": "Busy Book Feltro Girafa Quiet Book Interativo Livro de Atividades com várias páginas brinquedo infantil",
+"preco": 49.49,
+"de": 139.0,
+"desconto": 64,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-820lz-mwl6el6afj0jad",
+"link": "https://s.shopee.com.br/5fr1Fq6eGZ",
+"nota": 4.9,
+"vendas": 112,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-11T17:47:29",
+"loja": null,
+"status": "ativa",
+"cat": "Infantil"
+},
 {
 "item": "28044293165",
 "cod": "R43",
@@ -1654,30 +1673,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Organização e bolsas"
-},
-{
-"item": "58251393896",
-"cod": "R49",
-"nome": "Estrado de Metal para Cama solteiro Casal Colchão Cama Box Fácil Montar Ripas Aço Suporta 500kg",
-"preco": 206.91,
-"de": 500.0,
-"desconto": 59,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820ll-mtamui54vtoj17",
-"link": "https://s.shopee.com.br/2qWoGtuPr5",
-"nota": 5.0,
-"vendas": 919,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-10T17:35:55",
-"loja": null,
-"status": "ativa",
-"cat": "Achados"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB19603205",
+"cod": "R45",
+"nome": "Creatina Growth Supplements Monohidratada em pó Sem sabor x 250g",
+"preco": 34.9,
+"de": 64.9,
+"desconto": 46,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_662415-MLA97812910758_112025-AB.jpg",
+"link": "https://meli.la/11JVwZP",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-11T17:47:02",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Saúde e bem-estar"
+},
 {
 "item": "MLB3860454305",
 "cod": "R44",
@@ -3672,26 +3691,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "TVs e Vídeo"
-},
-{
-"item": "MLB44332013",
-"cod": "R50",
-"nome": "Jogo Com 8 Panelas Antiaderentes De Ceramica Terrara Bege - Oikos",
-"preco": 334.65,
-"de": 699.0,
-"desconto": 52,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_761516-MLA95663127812_102025-AB.jpg",
-"link": "https://meli.la/131is9D",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-10T17:37:20",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Cozinha"
 }
 ],
-"n_anteriores": 1300
+"n_anteriores": 1301
 }
