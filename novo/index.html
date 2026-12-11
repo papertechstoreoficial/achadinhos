@@ -333,7 +333,7 @@ const raiz=w=>{w=w.replace(/(oes|aes|aos)$/,'ao').replace(/ns$/,'m').replace(/(i
 const palavras=t=>norm(t).replace(/[^a-z0-9]+/g,' ').split(' ').filter(w=>w&&!PARADAS.has(w));
 const SINM={};SIN.forEach(g=>{const rs=g.map(x=>raiz(norm(x)));rs.forEach(r=>SINM[r]=rs)});
 function lev(a,b,max){if(Math.abs(a.length-b.length)>max)return max+1;let p=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const c=[i];let mn=i;for(let j=1;j<=b.length;j++){c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));mn=Math.min(mn,c[j])}if(mn>max)return max+1;p=c}return p[b.length]}
-function idx(p){if(!p._ix){p._nm=palavras(p.name).map(raiz);const fx=new Set(p._nm);p._fd=palavras(p.full||'').map(raiz).filter(w=>!fx.has(w));p._ou=palavras((p.cat||'')+' '+(p.loja||'')).map(raiz);p._ix=1}return p}
+function idx(p){if(!p._ix){p._nm=palavras(p.full||p.name).map(raiz);const fx=new Set(p._nm);p._fd=palavras((p.name||'')+' '+(p.desc||'')).map(raiz).filter(w=>!fx.has(w));p._ou=palavras((p.cat||'')+' '+(p.loja||'')).map(raiz);p._ix=1}return p}
 // 11/12: busca precisa. Passo 1 = palavra inteira, plural/singular, sinônimo ou palavra sendo digitada
 // (o termo é o começo da palavra do produto). Passo 2 (só se o 1 não achar nada) = erro de digitação.
 function notaT(t,ws,fuzzy){let m=0;for(const w of ws){if(w===t)return 10;
@@ -345,8 +345,8 @@ function passo(lista,termos,frase,fuzzy){const out=[];for(const p of lista){idx(
   for(const t of termos){const s=Math.max(notaT(t,p._nm,fuzzy)*3,notaT(t,p._fd,false),notaT(t,p._ou,false));if(!s){ok=false;break}n+=s}
   if(!ok)continue;const nm=norm(p.name);if(frase&&nm.includes(frase))n+=25;
   // o produto É o item buscado quando o termo aparece logo no começo do nome ("Amortecedor Dianteiro..." antes de "Bucha do Amortecedor")
-  for(const t of termos){const k=p._nm.findIndex(w=>w===t||(t.length>=3&&w.startsWith(t)));if(k>=0)n+=Math.max(0,40-12*k);else{const k2=p._nm.findIndex(w=>(SINM[t]||[]).includes(w));if(k2>=0)n+=Math.max(0,12-4*k2)}}
-  if(p.status==='encerrada')n-=40;p._sc=n;out.push(p)}return out}
+  let tier=0;for(const t of termos){const k=p._nm.findIndex(w=>w===t||(t.length>=3&&w.startsWith(t)));tier=Math.max(tier,k<0?2:k<=2?0:1);if(k>=0)n+=Math.max(0,60-15*k);else{const k2=p._nm.findIndex(w=>(SINM[t]||[]).includes(w));if(k2>=0)n+=Math.max(0,12-4*k2)}}
+  p._tier=tier;p._sc=n;out.push(p)}return out}
 function buscar(lista,qt){const frase=norm(qt).replace(/[^a-z0-9 ]+/g,' ').replace(/\s+/g,' ').trim(),termos=[...new Set(palavras(qt).map(raiz))];
   BUSCA={termos:palavras(qt),parecidos:false,sugestao:'',corrigido:''};
   const cod=qt.replace(/\s/g,'').toLowerCase();const porCod=lista.filter(p=>p.cod&&p.cod.toLowerCase()===cod);if(porCod.length)return porCod;if(!termos.length)return lista;
@@ -424,7 +424,9 @@ function render(manterFiltros){const r=ativo();document.body.classList.toggle('r
   const B=base();let L=B.filter(p=>passa(p));
   const by={rank:(a,b)=>a.rk-b.rk,novos:(a,b)=>String(b.entrou||b.data||'').localeCompare(String(a.entrou||a.data||''))||a.rk-b.rk,desc:(a,b)=>(b.desconto||0)-(a.desconto||0)||a.rk-b.rk,nota:(a,b)=>(b.nota||0)-(a.nota||0)||a.rk-b.rk,menor:(a,b)=>a.pr-b.pr,maior:(a,b)=>b.pr-a.pr,
     rel:(a,b)=>S.q?((b._sc||0)-(a._sc||0)||a.rk-b.rk):((OFK.relampago.has(String(b.id))?1:0)-(OFK.relampago.has(String(a.id))?1:0)||a.rk-b.rk)};
-  const fn=by[S.ord]||by.rel;L.sort((a,b)=>((a.status==='encerrada')-(b.status==='encerrada'))||fn(a,b));
+  const fn=by[S.ord]||by.rel,porRel=S.q&&(S.ord==='rel'||!by[S.ord]);
+  // relevância: 1º quem É o item (termo nas 3 primeiras palavras), 2º quem só cita no meio/fim, 3º só na descrição; encerradas no fim de cada grupo
+  L.sort((a,b)=>(porRel?((a._tier||0)-(b._tier||0)):0)||((a.status==='encerrada')-(b.status==='encerrada'))||fn(a,b));
   if(!manterFiltros||!document.activeElement||!document.activeElement.dataset||!document.activeElement.dataset.p)$('filtros').innerHTML=filtrosHTML();
   const ate=POR_PAG+mostrar;$('grade').innerHTML=L.slice(0,ate).map(card).join('')+(S.cat===AUTOCAT&&L.length&&L.length<=ate?`<div class="pedir"><b>Não achou a peça do seu carro?</b><span>Fale com a PaperTech no Grupo VIP e a gente garimpa para você.</span><a href="${esc(vipUrl())}" target="_blank" rel="noopener">Pedir no WhatsApp</a></div>`:'');
   const resto=L.length-ate;$('mais').hidden=resto<=0;$('mais').textContent=`Ver mais (${resto})`;
