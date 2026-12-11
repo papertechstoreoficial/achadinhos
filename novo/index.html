@@ -478,7 +478,7 @@ $('filtros').addEventListener('click',e=>{if(aplicarClique(e))render()});
 let pT=null;document.addEventListener('input',e=>{const i=e.target.closest('[data-p]');if(!i)return;clearTimeout(pT);pT=setTimeout(()=>{S[i.dataset.p]=i.value.trim();mostrar=0;render(true)},450)});
 
 // ===== render =====
-function render(manterFiltros){const r=ativo();document.body.classList.toggle('r',r);anotar(false);
+function render(manterFiltros){const r=ativo();if(S.q&&!ANT_OK)carregarAnteriores();document.body.classList.toggle('r',r);anotar(false);
   [...$('depts').children].forEach(b=>b.classList.toggle('on',!!((S.cat&&(b.dataset.c||'')===S.cat)||(S.ok&&b.dataset.ok===S.ok))));
   $('tInicio').classList.toggle('on',!r);$('tRel').classList.toggle('on',S.ok==='relampago');$('depts').querySelector('[data-home]').classList.toggle('on',!r);
   if(!r)return;
@@ -531,7 +531,7 @@ $('mais').onclick=()=>{mostrar+=POR_PAG;render(true)};
 $('fBusca').addEventListener('submit',e=>{e.preventDefault();fecharSug();const v=$('q').value.trim();if(!v){inicio();return}$('q').blur();ir({q:v});ev('busca/'+norm(v).slice(0,40),'busca')});
 let qT=null,SG=[],sgAt=-1;
 function fecharSug(){$('sugbox').classList.remove('on');sgAt=-1}
-function sugerir(){const v=$('q').value.trim();if(v.length<2){fecharSug();return}
+function sugerir(){const v=$('q').value.trim();if(v.length<2){fecharSug();return}if(!ANT_OK)carregarAnteriores();
   const salva=BUSCA;const res=buscar(ALL.concat(OFX),v);const termos=BUSCA.termos;const corr=BUSCA.corrigido;BUSCA=salva;
   res.sort((a,b)=>((a._tier||0)-(b._tier||0))||((a.status==='encerrada')-(b.status==='encerrada'))||((b._sc||0)-(a._sc||0))||a.rk-b.rk);
   const nv=norm(v);SG=[];
@@ -634,21 +634,28 @@ function relogio(){const d=new Date(),m=29-(d.getMinutes()%30),s=59-d.getSeconds
 setInterval(relogio,1000);relogio();
 
 // ===== ofertas do dia (ofertas.json, atualizado pelo radar) =====
-fetch('ofertas.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j)return;const lim=Date.now()-(j.horas||24)*3600e3;
-  D={};const KS=['relampago','cupom','frete','achado'];KS.forEach(k=>{D[k]=(j[k]||[]).filter(o=>!o.quando||new Date(o.quando).getTime()>=lim)});
-  const ativos=new Set(KS.flatMap(k=>D[k].map(o=>String(o.item))));
-  const ant=(j.anteriores||[]).slice();KS.forEach(k=>(j[k]||[]).forEach(o=>{if(!ativos.has(String(o.item))&&!ant.some(a=>String(a.item)===String(o.item)))ant.unshift(o)}));
-  D.anteriores=ant.filter(o=>!ativos.has(String(o.item))).map(o=>Object.assign({},o,{status:'encerrada'}));
-  const itemDe=p=>String(p.item||(/^\d{8,}$/.test(String(p.id))?p.id:'')||((String(p.url||'')).match(/(?:product\/\d+\/|-i\.\d+\.|\/i\.\d+\.)(\d+)/)||[])[1]||'');
-  const noCat={};ALL.forEach(p=>{const i=itemDe(p);if(i)noCat[i]=p});const vistos=new Set(ALL.map(p=>String(p.id)));
-  KS.concat(['anteriores']).forEach(k=>D[k].forEach(o=>{const enc=k==='anteriores';const id='of-'+o.item;const c=noCat[String(o.item)];
+// 11/12: as ofertas encerradas ficam em ofertas_anteriores.json e só carregam quando o cliente busca ou pede
+let NOCAT={},VISTOS=new Set(),ATIVOS=new Set(),ANT_OK=false,ANT_P=null;
+function addOferta(k,o){const noCat=NOCAT,vistos=VISTOS;const enc=k==='anteriores';const id='of-'+o.item;const c=noCat[String(o.item)];
     if(c){if(!enc){if(!c.oferta)Object.assign(c,{oferta:o.origem,status:'ativa',entrou:o.quando,pr:Number(o.preco)||c.pr,price:brl(o.preco)||c.price,de:o.de?brl(o.de):c.de,desconto:o.desconto||c.desconto,note:`Em oferta de novo (achada às ${hm(o.quando)}): preço e estoque podem mudar`});OFK[k].add(String(c.id));if(o.cupom)OFK.cupom.add(String(c.id));if(o.frete_gratis)OFK.frete.add(String(c.id))}return}
     let p=porId[id];
     if(!p){if(vistos.has(String(o.item)))return;vistos.add(id);
       p={id,name:o.nome,full:o.nome,cat:enc?'Ofertas anteriores':(catDe(o.nome,o.cat)||'Achados'),status:enc?'encerrada':'ativa',pr:Number(o.preco)||0,price:brl(o.preco),de:o.de?brl(o.de):'',url:o.link,img:o.img,desconto:o.desconto||0,nota:o.nota,sold:vend(o.vendas),v:o.vendas||0,rk:1e6,cod:o.cod,oferta:o.origem,entrou:o.quando,loja:o.loja||'Shopee',relampago_ate:null,
         note:enc?(o.conferido?`Oferta encerrada · preço conferido em ${dia(o.conferido)} às ${hm(o.conferido)}`:`Oferta encerrada (publicada em ${dia(o.quando)}): confira o preço atual na loja`):`Achada às ${hm(o.quando)} · preço e estoque podem mudar`};
       OFX.push(p);porId[id]=p}
-    if(!enc){OFK[k].add(id);if(o.cupom)OFK.cupom.add(id);if(o.frete_gratis)OFK.frete.add(id)}}));
+    if(!enc){OFK[k].add(id);if(o.cupom)OFK.cupom.add(id);if(o.frete_gratis)OFK.frete.add(id)}}
+function carregarAnteriores(){if(ANT_OK)return Promise.resolve();if(ANT_P)return ANT_P;
+  ANT_P=fetch('ofertas_anteriores.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(x=>{ANT_OK=true;if(!x)return;
+    (x.anteriores||[]).filter(o=>!ATIVOS.has(String(o.item))).forEach(o=>addOferta('anteriores',Object.assign({},o,{status:'encerrada'})));
+    if(ativo())render();if($('sugbox').classList.contains('on'))sugerir()}).catch(()=>{ANT_OK=true});return ANT_P}
+fetch('ofertas.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j)return;const lim=Date.now()-(j.horas||24)*3600e3;
+  D={};const KS=['relampago','cupom','frete','achado'];KS.forEach(k=>{D[k]=(j[k]||[]).filter(o=>!o.quando||new Date(o.quando).getTime()>=lim)});
+  const ativos=new Set(KS.flatMap(k=>D[k].map(o=>String(o.item))));
+  const ant=(j.anteriores||[]).slice();KS.forEach(k=>(j[k]||[]).forEach(o=>{if(!ativos.has(String(o.item))&&!ant.some(a=>String(a.item)===String(o.item)))ant.unshift(o)}));
+  D.anteriores=ant.filter(o=>!ativos.has(String(o.item))).map(o=>Object.assign({},o,{status:'encerrada'}));
+  const itemDe=p=>String(p.item||(/^\d{8,}$/.test(String(p.id))?p.id:'')||((String(p.url||'')).match(/(?:product\/\d+\/|-i\.\d+\.|\/i\.\d+\.)(\d+)/)||[])[1]||'');
+  NOCAT={};ALL.forEach(p=>{const i=itemDe(p);if(i)NOCAT[i]=p});VISTOS=new Set(ALL.map(p=>String(p.id)));ATIVOS=ativos;ANT_OK=!!j.anteriores;
+  KS.concat(['anteriores']).forEach(k=>D[k].forEach(o=>addOferta(k,o)));
   tickets();lojasHTML();refazCats();
   const rel=ALL.concat(OFX).filter(p=>OFK.relampago.has(String(p.id))).sort((a,b)=>(b.desconto||0)-(a.desconto||0));
   if(rel.length){$('blRel').hidden=false;$('trRel').innerHTML=rel.slice(0,18).map(card).join('');
@@ -659,7 +666,7 @@ fetch('ofertas.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():nul
 // ===== links diretos: ?busca=, #p123, #r45, #relampago =====
 function hashIr(){const h=(location.hash||'').slice(1).toLowerCase();if(!h)return;
   if(TIT[h]){ir({ok:h});return}
-  if(/^[pr]\d+$/.test(h)){const p=ALL.concat(OFX).find(x=>(x.cod||'').toLowerCase()===h);if(!p)return;$('q').value=p.cod;ir({q:p.cod});setTimeout(()=>{const el=document.getElementById(h);if(el){el.classList.add('alvo');el.scrollIntoView({behavior:'smooth',block:'center'})}},250)}}
+  if(/^[pr]\d+$/.test(h)){const p=ALL.concat(OFX).find(x=>(x.cod||'').toLowerCase()===h);if(!p){if(!ANT_OK)carregarAnteriores().then(hashIr);return}$('q').value=p.cod;ir({q:p.cod});setTimeout(()=>{const el=document.getElementById(h);if(el){el.classList.add('alvo');el.scrollIntoView({behavior:'smooth',block:'center'})}},250)}}
 try{const u=new URLSearchParams(location.search),b=u.get('busca');const m={q:b||'',cat:u.get('cat')||'',marca:u.get('marca')||'',modelo:u.get('modelo')||'',loja:u.get('loja')||'',ok:u.get('oferta')||''};
   if(m.cat==='Automotivo')m.cat=AUTOCAT;if(!TIT[m.ok])m.ok='';if(!LOJAS[m.loja])m.loja='';
   if(b||m.cat||m.loja||m.ok){Object.assign(S,m);$('q').value=S.q;render();setTimeout(irTopoRes,300)}else if(location.hash)setTimeout(hashIr,50)}catch(e){}
