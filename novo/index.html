@@ -442,7 +442,11 @@ document.addEventListener('click',e=>{const b=e.target.closest('.shr');if(!b)ret
   if(navigator.share)navigator.share({title:p.name,text:txt,url}).catch(()=>{});else window.open('https://wa.me/?text='+encodeURIComponent(txt+' '+url),'_blank')});
 
 // ===== estado e filtros =====
-const S={q:'',cat:'',loja:'',ok:'',marca:'',modelo:'',pmin:'',pmax:'',ord:'rel'};let mostrar=0;
+const S={q:'',cat:'',loja:'',ok:'',marca:'',modelo:'',tipo:'',pmin:'',pmax:'',ord:'rel'};
+// 11/12 (André): dentro de AUTO, tipo "Óleos e fluidos" separado das peças e acessórios
+const OLEO='Óleos e fluidos',PECAS='Peças e acessórios';
+const tipoAuto=p=>{if(p._ta)return p._ta;const t=' '+norm((p.full||'')+' '+p.name).replace(/[^a-z0-9]+/g,' ')+' ';
+  return p._ta=/ (oleo|oleos|lubrificante|lubrificantes|fluido|fluidos|aditivo|aditivos|arla|graxa|liquido de arrefecimento|agua de radiador|desengripante|wd 40|wd40|[0-9]{1,2}w ?[0-9]{2}) /.test(t)?OLEO:PECAS};let mostrar=0;
 const POR_PAG=matchMedia('(max-width:820px)').matches?24:36;
 const TIT={relampago:'⚡ Oferta relâmpago',cupom:'🎟 Com cupom',frete:'🚚 Frete grátis',achado:'🔥 Achados do dia'};
 const ativo=()=>!!(S.q||S.cat||S.loja||S.ok||S.pmin||S.pmax);
@@ -454,13 +458,15 @@ function passa(p,ign){const a=parseFloat(S.pmin),b=parseFloat(S.pmax);
   if(ign!=='loja'&&S.loja&&lojaDe(p)!==S.loja)return false;
   if(ign!=='ok'&&S.ok&&!OFK[S.ok].has(String(p.id)))return false;
   if(!isNaN(a)&&p.pr<a)return false;if(!isNaN(b)&&p.pr>b)return false;
-  if(S.cat===AUTOCAT){const i=autoInfo(p);if(ign!=='marca'&&S.marca&&i.marca!==S.marca)return false;if(ign!=='modelo'&&S.modelo&&i.modelo!==S.modelo)return false}
+  if(S.cat===AUTOCAT){if(ign!=='tipo'&&S.tipo&&tipoAuto(p)!==S.tipo)return false;const i=autoInfo(p);if(ign!=='marca'&&S.marca&&i.marca!==S.marca)return false;if(ign!=='modelo'&&S.modelo&&i.modelo!==S.modelo)return false}
   return true}
 function conta(lista,fn){const c={};lista.forEach(p=>{const k=fn(p);if(k)c[k]=(c[k]||0)+1});return Object.entries(c).sort((a,b)=>b[1]-a[1])}
 function filtrosHTML(){const B=base();
   const cats=conta(B.filter(p=>passa(p,'cat')),p=>p.cat);
   let h=`<div class="fg"><h4>CATEGORIA</h4><button class="op rad" type="button" data-f="cat" data-v="" aria-pressed="${!S.cat}"><span class="bx"></span>Todas</button>${cats.map(([c,n])=>`<button class="op rad" type="button" data-f="cat" data-v="${esc(c)}" aria-pressed="${S.cat===c}"><span class="bx"></span>${esc(c)}<span class="q">${n}</span></button>`).join('')}</div>`;
-  if(S.cat===AUTOCAT){const mar=conta(B.filter(p=>passa(p,'marca')),p=>autoInfo(p).marca);
+  if(S.cat===AUTOCAT){const tps=conta(B.filter(p=>passa(p,'tipo')),tipoAuto);
+    h+=`<div class="fg"><h4>TIPO</h4><div class="pills"><button class="pill" type="button" data-f="tipo" data-v="" aria-pressed="${!S.tipo}">Todos</button>${tps.map(([m,n])=>`<button class="pill" type="button" data-f="tipo" data-v="${esc(m)}" aria-pressed="${S.tipo===m}">${m===OLEO?'🛢️ ':'🔧 '}${esc(m)} · ${n}</button>`).join('')}</div></div>`;
+    const mar=conta(B.filter(p=>passa(p,'marca')),p=>autoInfo(p).marca);
     h+=`<div class="fg"><h4>MARCA DO CARRO</h4>${mar.map(([m,n])=>`<button class="op rad" type="button" data-f="marca" data-v="${esc(m)}" aria-pressed="${S.marca===m}"><span class="bx"></span>${esc(m)}<span class="q">${n}</span></button>`).join('')}</div>`;
     if(S.marca&&S.marca!=='Universal'){const mod=conta(B.filter(p=>passa(p,'modelo')),p=>autoInfo(p).modelo);
       if(mod.length)h+=`<div class="fg"><h4>MODELO</h4><div class="pills"><button class="pill" type="button" data-f="modelo" data-v="" aria-pressed="${!S.modelo}">Todos</button>${mod.map(([m,n])=>`<button class="pill" type="button" data-f="modelo" data-v="${esc(m)}" aria-pressed="${S.modelo===m}">${esc(m)} · ${n}</button>`).join('')}</div></div>`}}
@@ -473,7 +479,7 @@ function filtrosHTML(){const B=base();
   return h}
 function aplicarClique(e){const b=e.target.closest('[data-f],[data-fx]');if(!b)return false;
   if(b.dataset.fx!==undefined){const [a,c]=b.dataset.fx.split('|');const igual=S.pmin===a&&S.pmax===c;S.pmin=igual?'':a;S.pmax=igual?'':c}
-  else{const f=b.dataset.f,v=b.dataset.v;if(f==='cat'){S.cat=S.cat===v&&v?'':v;S.marca='';S.modelo=''}else if(f==='marca'){S.marca=S.marca===v?'':v;S.modelo=''}else S[f]=S[f]===v&&f!=='modelo'?'':v;
+  else{const f=b.dataset.f,v=b.dataset.v;if(f==='cat'){S.cat=S.cat===v&&v?'':v;S.marca='';S.modelo='';S.tipo=''}else if(f==='tipo'){S.tipo=S.tipo===v?'':v}else if(f==='marca'){S.marca=S.marca===v?'':v;S.modelo=''}else S[f]=S[f]===v&&f!=='modelo'?'':v;
     if(f!=='cat'&&f!=='modelo'&&f!=='marca')ev('filtro/'+f+'/'+v)}
   mostrar=0;return true}
 $('filtros').addEventListener('click',e=>{if(aplicarClique(e))render()});
@@ -500,10 +506,10 @@ function render(manterFiltros){const r=ativo();if(S.q&&!ANT_OK)carregarAnteriore
   const resto=L.length-ate;$('mais').hidden=resto<=0;$('mais').textContent=`Ver mais (${resto})`;
   $('vazio').hidden=!!L.length;if(!L.length)$('sug').innerHTML=(BUSCA.sugestao?[BUSCA.sugestao]:[]).concat(CATS.slice(0,5)).map(t=>`<button class="pill" type="button" data-s="${esc(t)}">${esc(t)}</button>`).join('');
   const partes=[];if(S.cat)partes.push(S.cat);if(S.marca)partes.push(S.marca);if(S.modelo)partes.push(S.modelo);
-  $('titulo').textContent=S.q?`Resultados para “${S.q}”`:S.modelo?`Peças e acessórios para ${S.marca} ${S.modelo}`:S.ok?TIT[S.ok]:S.cat||(S.loja?'Achadinhos '+LOJAS[S.loja]:'Achadinhos');
+  $('titulo').textContent=S.q?`Resultados para “${S.q}”`:S.modelo?`${S.tipo===OLEO?'Óleos e fluidos':'Peças e acessórios'} para ${S.marca} ${S.modelo}`:S.tipo&&S.cat===AUTOCAT&&!S.marca?S.tipo:S.ok?TIT[S.ok]:S.cat||(S.loja?'Achadinhos '+LOJAS[S.loja]:'Achadinhos');
   $('conta').textContent=`${L.length} ${L.length===1?'produto':'produtos'}${S.loja?' · '+LOJAS[S.loja]:''}`;
   $('migalha').innerHTML=`<button type="button" class="voltar" id="bVoltar">‹ Voltar</button><button type="button" data-home="1">Início</button>`+partes.map((t,i)=>`<span>›</span>${i<partes.length-1?`<button type="button" data-volta="${i}">${esc(t)}</button>`:`<b>${esc(t)}</b>`}`).join('');
-  const ch=[];if(S.q)ch.push(['q',`“${S.q}”`]);if(S.cat)ch.push(['cat',S.cat]);if(S.marca)ch.push(['marca',S.marca]);if(S.modelo)ch.push(['modelo',S.modelo]);if(S.loja)ch.push(['loja',LOJAS[S.loja]]);if(S.ok)ch.push(['ok',TIT[S.ok]]);
+  const ch=[];if(S.q)ch.push(['q',`“${S.q}”`]);if(S.cat)ch.push(['cat',S.cat]);if(S.tipo)ch.push(['tipo',S.tipo]);if(S.marca)ch.push(['marca',S.marca]);if(S.modelo)ch.push(['modelo',S.modelo]);if(S.loja)ch.push(['loja',LOJAS[S.loja]]);if(S.ok)ch.push(['ok',TIT[S.ok]]);
   if(S.pmin||S.pmax)ch.push(['preco',S.pmin&&S.pmax?`R$ ${S.pmin} a ${S.pmax}`:S.pmin?`a partir de R$ ${S.pmin}`:`até R$ ${S.pmax}`]);
   $('ativos').innerHTML=ch.map(([k,t])=>`<button class="chipf" type="button" data-tira="${k}">${esc(t)} ✕</button>`).join('')+(ch.length>1?'<button class="lim" type="button" data-tira="tudo">Limpar tudo</button>':'');
   $('dica').hidden=!(S.q&&(BUSCA.corrigido||BUSCA.sugestao));$('dica').innerHTML=(BUSCA.corrigido?`Não achamos “${esc(S.q)}”. Mostrando resultados para <b>${esc(BUSCA.corrigido)}</b>. `:'')+(BUSCA.sugestao?`Você quis dizer <button type="button" data-s="${esc(BUSCA.sugestao)}">${esc(BUSCA.sugestao)}</button>?`:'');
@@ -512,21 +518,21 @@ function render(manterFiltros){const r=ativo();if(S.q&&!ANT_OK)carregarAnteriore
 }
 const irTopoRes=()=>{const y=document.querySelector('.res').getBoundingClientRect().top+scrollY-$('topo').offsetHeight-10;scrollTo({top:Math.max(0,y),behavior:'smooth'})};
 // ===== histórico: o botão Voltar do celular/navegador volta para a tela anterior da vitrine =====
-function urlDe(){const u=new URLSearchParams();if(S.q)u.set('busca',S.q);if(S.cat)u.set('cat',S.cat);if(S.marca)u.set('marca',S.marca);if(S.modelo)u.set('modelo',S.modelo);if(S.loja)u.set('loja',S.loja);if(S.ok)u.set('oferta',S.ok);const t=u.toString();return location.pathname+(t?'?'+t:(/^#[pr]\d+$/i.test(location.hash)||TIT[(location.hash||'').slice(1)]?location.hash:''))}
+function urlDe(){const u=new URLSearchParams();if(S.q)u.set('busca',S.q);if(S.cat)u.set('cat',S.cat);if(S.marca)u.set('marca',S.marca);if(S.modelo)u.set('modelo',S.modelo);if(S.tipo)u.set('tipo',S.tipo);if(S.loja)u.set('loja',S.loja);if(S.ok)u.set('oferta',S.ok);const t=u.toString();return location.pathname+(t?'?'+t:(/^#[pr]\d+$/i.test(location.hash)||TIT[(location.hash||'').slice(1)]?location.hash:''))}
 function anotar(push){try{history[push?'pushState':'replaceState']({S:JSON.parse(JSON.stringify(S))},'',urlDe())}catch(e){}}
-function ir(mud){Object.assign(S,{q:'',cat:'',loja:'',ok:'',marca:'',modelo:'',pmin:'',pmax:''},mud);if(mud.q===undefined)$('q').value='';mostrar=0;fecharSug();anotar(true);render();irTopoRes()}
-function inicio(){const era=ativo();Object.assign(S,{q:'',cat:'',loja:'',ok:'',marca:'',modelo:'',pmin:'',pmax:''});$('q').value='';fecharSug();if(era)anotar(true);render();scrollTo({top:0,behavior:'smooth'})}
-addEventListener('popstate',e=>{const st=(e.state&&e.state.S)||{};Object.assign(S,{q:'',cat:'',loja:'',ok:'',marca:'',modelo:'',pmin:'',pmax:''},st);$('q').value=S.q||'';mostrar=0;fecharSug();fechar();render();if(ativo())irTopoRes();else scrollTo({top:0})});
+function ir(mud){Object.assign(S,{q:'',cat:'',loja:'',ok:'',marca:'',modelo:'',tipo:'',pmin:'',pmax:''},mud);if(mud.q===undefined)$('q').value='';mostrar=0;fecharSug();anotar(true);render();irTopoRes()}
+function inicio(){const era=ativo();Object.assign(S,{q:'',cat:'',loja:'',ok:'',marca:'',modelo:'',tipo:'',pmin:'',pmax:''});$('q').value='';fecharSug();if(era)anotar(true);render();scrollTo({top:0,behavior:'smooth'})}
+addEventListener('popstate',e=>{const st=(e.state&&e.state.S)||{};Object.assign(S,{q:'',cat:'',loja:'',ok:'',marca:'',modelo:'',tipo:'',pmin:'',pmax:''},st);$('q').value=S.q||'';mostrar=0;fecharSug();fechar();render();if(ativo())irTopoRes();else scrollTo({top:0})});
 document.addEventListener('click',e=>{if(e.target.closest('#bVoltar')){if(history.state&&history.length>1)history.back();else inicio()}});
 // ===== tema claro/escuro =====
 $('btnTema').onclick=()=>{const t=document.documentElement.dataset.tema==='escuro'?'claro':'escuro';document.documentElement.dataset.tema=t;try{localStorage.setItem('pt-tema',t)}catch(e){}ev('tema/'+t)};
 document.addEventListener('click',e=>{const t=e.target.closest('[data-tira],[data-home],[data-volta],[data-s],[data-c],[data-ok],[data-ir]');if(!t||t.closest('#filtros')||t.closest('#gavC .fil-in'))return;
   if(t.dataset.home){inicio();return}
   if(t.dataset.volta!==undefined){const i=+t.dataset.volta;if(i===0){S.marca='';S.modelo=''}else S.modelo='';mostrar=0;render();return}
-  if(t.dataset.tira){const k=t.dataset.tira;if(k==='tudo'){inicio();return}if(k==='preco'){S.pmin='';S.pmax=''}else{S[k]='';if(k==='q')$('q').value='';if(k==='cat'){S.marca='';S.modelo=''}if(k==='marca')S.modelo=''}mostrar=0;if(!ativo())inicio();else render();return}
+  if(t.dataset.tira){const k=t.dataset.tira;if(k==='tudo'){inicio();return}if(k==='preco'){S.pmin='';S.pmax=''}else{S[k]='';if(k==='q')$('q').value='';if(k==='cat'){S.marca='';S.modelo='';S.tipo=''}if(k==='marca')S.modelo=''}mostrar=0;if(!ativo())inicio();else render();return}
   if(t.dataset.s!==undefined){$('q').value=t.dataset.s;ir({q:t.dataset.s});return}
   if(t.dataset.ok){ir({ok:t.dataset.ok});ev('ofertas/'+t.dataset.ok);fechar();return}
-  if(t.dataset.c!==undefined){ir({cat:t.dataset.c,marca:t.dataset.m||'',modelo:t.dataset.mo||''});fechar();return}
+  if(t.dataset.c!==undefined){ir({cat:t.dataset.c,marca:t.dataset.m||'',modelo:t.dataset.mo||'',tipo:t.dataset.tp||''});fechar();return}
   if(t.dataset.ir){ir(JSON.parse(t.dataset.ir));return}});
 $('ord').onchange=e=>{S.ord=e.target.value;mostrar=0;render()};
 $('mais').onclick=()=>{mostrar+=POR_PAG;render(true)};
@@ -539,20 +545,23 @@ function sugerir(){const v=$('q').value.trim();if(v.length<2){fecharSug();return
   const nv=norm(v);SG=[];
   // modelos de carro (AUTO): "fluence" -> Peças para Renault Fluence
   for(const [m,mods] of Object.entries(AUTO_MARCAS)){for(const mo of mods){if(mo.length>=3&&(norm(mo).startsWith(nv)||nv.split(' ').includes(norm(mo)))){const MO=mo.replace(/\b\w/g,c=>c.toUpperCase()).replace(/^Hb20$/,'HB20');const n=ALL.concat(OFX).filter(p=>p.cat===AUTOCAT&&autoInfo(p).modelo===MO).length;if(n)SG.push({t:'auto',m,mo:MO,n})}}}
+  if(/^(ole|oleo|lubr|flui|10w|5w|15w|aditiv)/.test(nv)){const n=ALL.concat(OFX).filter(p=>p.cat===AUTOCAT&&tipoAuto(p)===OLEO).length;if(n)SG.push({t:'tipo',n})}
   CATS.filter(c=>norm(c).includes(nv)).slice(0,3).forEach(c=>SG.push({t:'cat',c}));
   res.slice(0,6).forEach(p=>SG.push({t:'p',p}));
   if(res.length)SG.push({t:'todos',n:res.length});
   const mk=t=>{const ts=[...new Set(termos)].filter(x=>x.length>=2);if(!ts.length)return esc(t);return esc(t).replace(new RegExp('('+ts.map(x=>x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')','gi'),'<mark>$1</mark>')};
   const h=[];let ult='';
   SG.forEach((x,i)=>{const g=x.t==='p'?'PRODUTOS':x.t==='todos'?'':'DEPARTAMENTOS';if(g&&g!==ult){h.push(`<h5>${g}</h5>`);ult=g}
-    if(x.t==='auto')h.push(`<button type="button" class="sg" data-i="${i}"><span class="ico">🚗</span><span class="tx"><b>Peças para ${esc(x.m)} ${esc(x.mo)}</b><small>${x.n} ${x.n===1?'produto':'produtos'} em AUTO</small></span></button>`);
+    if(x.t==='tipo')h.push(`<button type="button" class="sg" data-i="${i}"><span class="ico">🛢️</span><span class="tx"><b>Óleos e fluidos</b><small>${x.n} ${x.n===1?'produto':'produtos'} em AUTO</small></span></button>`);
+    else if(x.t==='auto')h.push(`<button type="button" class="sg" data-i="${i}"><span class="ico">🚗</span><span class="tx"><b>Peças para ${esc(x.m)} ${esc(x.mo)}</b><small>${x.n} ${x.n===1?'produto':'produtos'} em AUTO</small></span></button>`);
     else if(x.t==='cat')h.push(`<button type="button" class="sg" data-i="${i}"><span class="ico">${emo(x.c)}</span><span class="tx"><b>${mk(x.c)}</b><small>departamento</small></span></button>`);
     else if(x.t==='p'){const p=x.p,L=lojaDe(p);h.push(`<button type="button" class="sg" data-i="${i}"><img src="${esc(p.img)}" alt="" loading="lazy"><span class="tx"><b>${mk(p.name)}</b><small><span class="lj ${L}" style="font-size:9.5px">${LOJAS[L].toUpperCase()}</span> ${p.desconto>=5?'· -'+p.desconto+'%':''}</small></span><span class="pp">${esc(p.price)}</span></button>`)}
     else h.push(`<button type="button" class="sg todos" data-i="${i}">Ver todos os ${x.n} resultados para “${esc(corr||v)}” ›</button>`)});
   if(!h.length)h.push(`<div class="sg" style="cursor:default;color:var(--ink2)">Nada encontrado para “${esc(v)}”. Tente outra palavra.</div>`);
   $('sugbox').innerHTML=h.join('');$('sugbox').classList.add('on');sgAt=-1}
 function usarSug(i){const x=SG[i];if(!x)return;
-  if(x.t==='auto'){ir({cat:AUTOCAT,marca:x.m,modelo:x.mo})}
+  if(x.t==='tipo'){ir({cat:AUTOCAT,tipo:OLEO})}
+  else if(x.t==='auto'){ir({cat:AUTOCAT,marca:x.m,modelo:x.mo})}
   else if(x.t==='cat'){ir({cat:x.c})}
   else if(x.t==='p'){ev('sugestao/produto');fecharSug();window.open(x.p.url,'_blank','noopener')}
   else{const v=$('q').value.trim();$('q').blur();ir({q:v})}}
@@ -614,7 +623,8 @@ minis(null);
 if(hojeList.length){$('blHoje').hidden=false;$('trHoje').innerHTML=hojeList.slice(0,12).map(card).join('')}
 function prateleiras(){const cs=catsOrd.filter(c=>contaCat(c)>=4).slice(0,4);
   $('prateleiras').innerHTML=cs.map(c=>{const L=ALL.filter(p=>p.cat===c).sort((a,b)=>a.rk-b.rk);let chips='';
-    if(c===AUTOCAT){const mar=conta(L,p=>autoInfo(p).marca).filter(x=>x[0]!=='Universal').slice(0,1);if(mar.length){const m=mar[0][0];chips=`<button class="pill" type="button" data-c="${esc(c)}" data-m="${esc(m)}" aria-pressed="true">${esc(m)}</button>`+conta(L.filter(p=>autoInfo(p).marca===m),p=>autoInfo(p).modelo).slice(0,5).map(([mo,n])=>`<button class="pill" type="button" data-c="${esc(c)}" data-m="${esc(m)}" data-mo="${esc(mo)}">${esc(mo)} · ${n}</button>`).join('')}}
+    if(c===AUTOCAT){const mar=conta(L,p=>autoInfo(p).marca).filter(x=>x[0]!=='Universal').slice(0,1);if(mar.length){const m=mar[0][0];chips=`<button class="pill" type="button" data-c="${esc(c)}" data-m="${esc(m)}" aria-pressed="true">${esc(m)}</button>`+conta(L.filter(p=>autoInfo(p).marca===m),p=>autoInfo(p).modelo).slice(0,5).map(([mo,n])=>`<button class="pill" type="button" data-c="${esc(c)}" data-m="${esc(m)}" data-mo="${esc(mo)}">${esc(mo)} · ${n}</button>`).join('')}
+      const no=L.filter(p=>tipoAuto(p)===OLEO).length;if(no)chips+=`<button class="pill" type="button" data-c="${esc(c)}" data-tp="${OLEO}">🛢️ Óleos e fluidos · ${no}</button>`}
     return `<section class="bloco"><div class="bcab"><h2>${esc(c===AUTOCAT?'AUTO · Peças e Acessórios':c)}</h2><span class="pills">${chips}</span><button class="ver" type="button" data-c="${esc(c)}">Ver ${L.length} ›</button></div><div class="trilho">${L.slice(0,12).map(card).join('')}</div></section>`}).join('')}
 prateleiras();
 function lojasHTML(){const n=l=>ALL.concat(OFX).filter(p=>lojaDe(p)===l&&p.status!=='encerrada').length;
@@ -669,7 +679,7 @@ fetch('ofertas.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():nul
 function hashIr(){const h=(location.hash||'').slice(1).toLowerCase();if(!h)return;
   if(TIT[h]){ir({ok:h});return}
   if(/^[pr]\d+$/.test(h)){const p=ALL.concat(OFX).find(x=>(x.cod||'').toLowerCase()===h);if(!p){if(!ANT_OK)carregarAnteriores().then(hashIr);return}$('q').value=p.cod;ir({q:p.cod});setTimeout(()=>{const el=document.getElementById(h);if(el){el.classList.add('alvo');el.scrollIntoView({behavior:'smooth',block:'center'})}},250)}}
-try{const u=new URLSearchParams(location.search),b=u.get('busca');const m={q:b||'',cat:u.get('cat')||'',marca:u.get('marca')||'',modelo:u.get('modelo')||'',loja:u.get('loja')||'',ok:u.get('oferta')||''};
+try{const u=new URLSearchParams(location.search),b=u.get('busca');const m={q:b||'',cat:u.get('cat')||'',marca:u.get('marca')||'',modelo:u.get('modelo')||'',tipo:u.get('tipo')||'',loja:u.get('loja')||'',ok:u.get('oferta')||''};
   if(m.cat==='Automotivo')m.cat=AUTOCAT;if(!TIT[m.ok])m.ok='';if(!LOJAS[m.loja])m.loja='';
   if(b||m.cat||m.loja||m.ok){Object.assign(S,m);$('q').value=S.q;render();setTimeout(irTopoRes,300)}else if(location.hash)setTimeout(hashIr,50)}catch(e){}
 addEventListener('hashchange',hashIr);
