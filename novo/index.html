@@ -500,7 +500,7 @@ function render(manterFiltros){const r=ativo();document.body.classList.toggle('r
 }
 const irTopoRes=()=>{const y=document.querySelector('.res').getBoundingClientRect().top+scrollY-$('topo').offsetHeight-10;scrollTo({top:Math.max(0,y),behavior:'smooth'})};
 // ===== histórico: o botão Voltar do celular/navegador volta para a tela anterior da vitrine =====
-function urlDe(){const u=new URLSearchParams();if(S.q)u.set('busca',S.q);if(S.cat)u.set('cat',S.cat);if(S.marca)u.set('marca',S.marca);if(S.modelo)u.set('modelo',S.modelo);if(S.loja)u.set('loja',S.loja);if(S.ok)u.set('oferta',S.ok);const t=u.toString();return location.pathname+(t?'?'+t:'')}
+function urlDe(){const u=new URLSearchParams();if(S.q)u.set('busca',S.q);if(S.cat)u.set('cat',S.cat);if(S.marca)u.set('marca',S.marca);if(S.modelo)u.set('modelo',S.modelo);if(S.loja)u.set('loja',S.loja);if(S.ok)u.set('oferta',S.ok);const t=u.toString();return location.pathname+(t?'?'+t:(/^#[pr]\d+$/i.test(location.hash)||TIT[(location.hash||'').slice(1)]?location.hash:''))}
 function anotar(push){try{history[push?'pushState':'replaceState']({S:JSON.parse(JSON.stringify(S))},'',urlDe())}catch(e){}}
 function ir(mud){Object.assign(S,{q:'',cat:'',loja:'',ok:'',marca:'',modelo:'',pmin:'',pmax:''},mud);if(mud.q===undefined)$('q').value='';mostrar=0;fecharSug();anotar(true);render();irTopoRes()}
 function inicio(){const era=ativo();Object.assign(S,{q:'',cat:'',loja:'',ok:'',marca:'',modelo:'',pmin:'',pmax:''});$('q').value='';fecharSug();if(era)anotar(true);render();scrollTo({top:0,behavior:'smooth'})}
