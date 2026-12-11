@@ -328,20 +328,35 @@ function autoInfo(p){if(p._ai)return p._ai;const t=anorm((p.name||'')+' '+(p.ful
 
 // ===== busca inteligente (sem acento, plural, sinônimos, erro de digitação) =====
 const PARADAS=new Set('de da do das dos para pra p com e a o as os em no na nos nas um uma kit c/ p/ por pecas peca acessorios acessorio'.split(' '));
-const SIN=[['celular','smartphone','telefone','iphone','android'],['fone','headphone','headset','earbud','auricular','tws','ouvido'],['relogio','smartwatch','watch'],['carregador','fonte','cabo'],['garrafa','squeeze','termica','copo'],['marmita','lancheira','pote','vasilha'],['caixa som','speaker','som'],['lampada','luz','led','luminaria'],['mochila','bolsa'],['maquiagem','make','pincel'],['tenis','sapato','calcado'],['camera','webcam'],['tablet','ipad'],['notebook','laptop'],['organizador','organizacao','caixa'],['natal','natalino','arvore','pisca'],['brinquedo','infantil','crianca'],['ventilador','circulador'],['aspirador','limpeza'],['mofo','antimofo','umidade','desumidificador'],['carro','automotivo','veicular']];
+const SIN=[['celular','smartphone','telefone','iphone','android'],['fone','headphone','headset','earbud','auricular','tws'],['relogio','smartwatch'],['carregador','fonte'],['garrafa','squeeze','cantil'],['marmita','lancheira'],['caixa som','speaker'],['lampada','bulbo'],['luminaria','abajur','arandela'],['maquiagem','make'],['tenis','sapato','calcado'],['camera','webcam'],['tablet','ipad'],['notebook','laptop'],['organizador','organizacao'],['natal','natalino'],['brinquedo','brinquedos'],['ventilador','circulador'],['mofo','antimofo','desumidificador'],['carro','automotivo','veicular'],['palheta','limpador']];
 const raiz=w=>{w=w.replace(/(oes|aes|aos)$/,'ao').replace(/ns$/,'m').replace(/(is)$/,'l');return w.length>4?w.replace(/(es|s)$/,''):w.length>3?w.replace(/s$/,''):w};
 const palavras=t=>norm(t).replace(/[^a-z0-9]+/g,' ').split(' ').filter(w=>w&&!PARADAS.has(w));
 const SINM={};SIN.forEach(g=>{const rs=g.map(x=>raiz(norm(x)));rs.forEach(r=>SINM[r]=rs)});
 function lev(a,b,max){if(Math.abs(a.length-b.length)>max)return max+1;let p=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const c=[i];let mn=i;for(let j=1;j<=b.length;j++){c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));mn=Math.min(mn,c[j])}if(mn>max)return max+1;p=c}return p[b.length]}
-function idx(p){if(!p._ix){p._nm=palavras(p.name+' '+(p.full||'')).map(raiz);p._ou=palavras((p.cat||'')+' '+(p.loja||'')).map(raiz);p._ix=1}return p}
-function notaT(t,ws){let m=0;for(const w of ws){if(w===t)return 10;if(w.length>=3&&t.length>=3&&(w.startsWith(t)||t.startsWith(w)))m=Math.max(m,7);else if((SINM[t]||[]).includes(w))m=Math.max(m,6);else if(t.length>=4){const d=lev(t,w,t.length>=7?2:1);if(d<=(t.length>=7?2:1))m=Math.max(m,4)}}return m}
-let BUSCA={termos:[],parecidos:false,sugestao:''};
-function buscar(lista,qt){const frase=norm(qt).replace(/[^a-z0-9 ]+/g,' ').replace(/\s+/g,' ').trim(),termos=palavras(qt).map(raiz);BUSCA={termos:palavras(qt),parecidos:false,sugestao:''};
+function idx(p){if(!p._ix){p._nm=palavras(p.name).map(raiz);const fx=new Set(p._nm);p._fd=palavras(p.full||'').map(raiz).filter(w=>!fx.has(w));p._ou=palavras((p.cat||'')+' '+(p.loja||'')).map(raiz);p._ix=1}return p}
+// 11/12: busca precisa. Passo 1 = palavra inteira, plural/singular, sinônimo ou palavra sendo digitada
+// (o termo é o começo da palavra do produto). Passo 2 (só se o 1 não achar nada) = erro de digitação.
+function notaT(t,ws,fuzzy){let m=0;for(const w of ws){if(w===t)return 10;
+  if(t.length>=3&&w.length>t.length&&w.startsWith(t))m=Math.max(m,t.length>=4?8:6);
+  else if((SINM[t]||[]).includes(w))m=Math.max(m,7);
+  else if(fuzzy&&t.length>=5&&Math.abs(t.length-w.length)<=2){const mx=t.length>=8?2:1;if(lev(t,w,mx)<=mx)m=Math.max(m,4)}}return m}
+let BUSCA={termos:[],parecidos:false,sugestao:'',corrigido:''};
+function passo(lista,termos,frase,fuzzy){const out=[];for(const p of lista){idx(p);let n=0,ok=true;
+  for(const t of termos){const s=Math.max(notaT(t,p._nm,fuzzy)*3,notaT(t,p._fd,false),notaT(t,p._ou,false));if(!s){ok=false;break}n+=s}
+  if(!ok)continue;const nm=norm(p.name);if(frase&&nm.includes(frase))n+=25;
+  // o produto É o item buscado quando o termo aparece logo no começo do nome ("Amortecedor Dianteiro..." antes de "Bucha do Amortecedor")
+  for(const t of termos){const k=p._nm.findIndex(w=>w===t||(t.length>=3&&w.startsWith(t)));if(k>=0)n+=Math.max(0,40-12*k);else{const k2=p._nm.findIndex(w=>(SINM[t]||[]).includes(w));if(k2>=0)n+=Math.max(0,12-4*k2)}}
+  if(p.status==='encerrada')n-=40;p._sc=n;out.push(p)}return out}
+function buscar(lista,qt){const frase=norm(qt).replace(/[^a-z0-9 ]+/g,' ').replace(/\s+/g,' ').trim(),termos=[...new Set(palavras(qt).map(raiz))];
+  BUSCA={termos:palavras(qt),parecidos:false,sugestao:'',corrigido:''};
   const cod=qt.replace(/\s/g,'').toLowerCase();const porCod=lista.filter(p=>p.cod&&p.cod.toLowerCase()===cod);if(porCod.length)return porCod;if(!termos.length)return lista;
-  const r=lista.map(p=>{idx(p);let n=0,todos=true;for(const t of termos){const s=Math.max(notaT(t,p._nm)*2,notaT(t,p._ou));if(!s)todos=false;n+=s}const nm=norm(p.name);if(frase&&nm.includes(frase))n+=15;p._sc=n;return[p,todos,n]});
-  let ok=r.filter(x=>x[1]).map(x=>x[0]);
-  if(!ok.length){ok=r.filter(x=>x[2]>=8).map(x=>x[0]);BUSCA.parecidos=ok.length>0;const v=new Set();ALL.concat(OFX).forEach(p=>{idx(p);p._nm.forEach(w=>w.length>3&&v.add(w))});let best='',bd=9;v.forEach(w=>{const d=lev(termos[0],w,2);if(d<bd&&d>0){bd=d;best=w}});if(bd<=2)BUSCA.sugestao=best}
-  return ok}
+  let ok=passo(lista,termos,frase,false);if(ok.length)return ok;
+  ok=passo(lista,termos,frase,true);
+  if(ok.length){const v=new Set();ok.forEach(p=>p._nm.forEach(w=>v.add(w)));
+    BUSCA.corrigido=termos.map(t=>{if(v.has(t))return t;let b=t,bd=9;v.forEach(w=>{const d=lev(t,w,2);if(d<bd){bd=d;b=w}});return b}).join(' ');
+    BUSCA.termos=BUSCA.termos.concat(BUSCA.corrigido.split(' '));return ok}
+  const v=new Set();ALL.concat(OFX).forEach(p=>{idx(p);p._nm.forEach(w=>w.length>3&&v.add(w))});let best='',bd=9;v.forEach(w=>{const d=lev(termos[0],w,2);if(d<bd&&d>0){bd=d;best=w}});if(bd<=2)BUSCA.sugestao=best;
+  return []}
 function marcar(txt){if(!BUSCA.termos.length)return esc(txt);const ts=[...new Set(BUSCA.termos)].filter(t=>t.length>=3).sort((a,b)=>b.length-a.length);if(!ts.length)return esc(txt);
   return esc(txt).replace(new RegExp(ts.map(t=>t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|'),'gi'),m=>`<mark>${m}</mark>`)}
 
@@ -409,7 +424,7 @@ function render(manterFiltros){const r=ativo();document.body.classList.toggle('r
   const B=base();let L=B.filter(p=>passa(p));
   const by={rank:(a,b)=>a.rk-b.rk,novos:(a,b)=>String(b.entrou||b.data||'').localeCompare(String(a.entrou||a.data||''))||a.rk-b.rk,desc:(a,b)=>(b.desconto||0)-(a.desconto||0)||a.rk-b.rk,nota:(a,b)=>(b.nota||0)-(a.nota||0)||a.rk-b.rk,menor:(a,b)=>a.pr-b.pr,maior:(a,b)=>b.pr-a.pr,
     rel:(a,b)=>S.q?((b._sc||0)-(a._sc||0)||a.rk-b.rk):((OFK.relampago.has(String(b.id))?1:0)-(OFK.relampago.has(String(a.id))?1:0)||a.rk-b.rk)};
-  L.sort(by[S.ord]||by.rel);
+  const fn=by[S.ord]||by.rel;L.sort((a,b)=>((a.status==='encerrada')-(b.status==='encerrada'))||fn(a,b));
   if(!manterFiltros||!document.activeElement||!document.activeElement.dataset||!document.activeElement.dataset.p)$('filtros').innerHTML=filtrosHTML();
   const ate=POR_PAG+mostrar;$('grade').innerHTML=L.slice(0,ate).map(card).join('')+(S.cat===AUTOCAT&&L.length&&L.length<=ate?`<div class="pedir"><b>Não achou a peça do seu carro?</b><span>Fale com a PaperTech no Grupo VIP e a gente garimpa para você.</span><a href="${esc(vipUrl())}" target="_blank" rel="noopener">Pedir no WhatsApp</a></div>`:'');
   const resto=L.length-ate;$('mais').hidden=resto<=0;$('mais').textContent=`Ver mais (${resto})`;
@@ -421,7 +436,7 @@ function render(manterFiltros){const r=ativo();document.body.classList.toggle('r
   const ch=[];if(S.q)ch.push(['q',`“${S.q}”`]);if(S.cat)ch.push(['cat',S.cat]);if(S.marca)ch.push(['marca',S.marca]);if(S.modelo)ch.push(['modelo',S.modelo]);if(S.loja)ch.push(['loja',LOJAS[S.loja]]);if(S.ok)ch.push(['ok',TIT[S.ok]]);
   if(S.pmin||S.pmax)ch.push(['preco',S.pmin&&S.pmax?`R$ ${S.pmin} a ${S.pmax}`:S.pmin?`a partir de R$ ${S.pmin}`:`até R$ ${S.pmax}`]);
   $('ativos').innerHTML=ch.map(([k,t])=>`<button class="chipf" type="button" data-tira="${k}">${esc(t)} ✕</button>`).join('')+(ch.length>1?'<button class="lim" type="button" data-tira="tudo">Limpar tudo</button>':'');
-  $('dica').hidden=!(S.q&&(BUSCA.parecidos||BUSCA.sugestao));$('dica').innerHTML=(BUSCA.parecidos?'Não achamos exatamente isso. Veja produtos parecidos. ':'')+(BUSCA.sugestao?`Você quis dizer <button type="button" data-s="${esc(BUSCA.sugestao)}">${esc(BUSCA.sugestao)}</button>?`:'');
+  $('dica').hidden=!(S.q&&(BUSCA.corrigido||BUSCA.sugestao));$('dica').innerHTML=(BUSCA.corrigido?`Não achamos “${esc(S.q)}”. Mostrando resultados para <b>${esc(BUSCA.corrigido)}</b>. `:'')+(BUSCA.sugestao?`Você quis dizer <button type="button" data-s="${esc(BUSCA.sugestao)}">${esc(BUSCA.sugestao)}</button>?`:'');
   $('btnFil').textContent='';$('btnFil').insertAdjacentHTML('beforeend',`<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Filtros${ch.length?' ('+ch.length+')':''}`);
   if(document.body.classList.contains('gaveta')&&$('gavT').textContent==='Filtros')$('gavC').innerHTML=$('filtros').innerHTML+gavBotoes(L.length);
 }
