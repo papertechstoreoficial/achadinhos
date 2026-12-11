@@ -382,7 +382,8 @@ const AUTO_AMBIGUO=new Set(['master','fit','city','idea','classic','sonic','edge
 const AUTO_ALIAS={Chevrolet:['chevrolet','gm','chevy'],Volkswagen:['volkswagen','vw'],'Caoa Chery':['chery','caoa'],Citroën:['citroen','citroën']};
 const anorm=t=>' '+norm(t).replace(/[^a-z0-9]+/g,' ').trim()+' ';
 const atem=(t,w)=>t.includes(' '+anorm(w).trim()+' ');
-function autoInfo(p){if(p._ai)return p._ai;const t=anorm((p.name||'')+' '+(p.full||''));let marca='',modelo='';
+function autoInfo(p){if(p._ai)return p._ai;if(p.marca_hub)return p._ai={marca:p.marca_hub,modelo:p.modelo_hub||''};   // escolhido à mão no post avulso
+  const t=anorm((p.name||'')+' '+(p.full||''));let marca='',modelo='';
   for(const m of Object.keys(AUTO_MARCAS)){if((AUTO_ALIAS[m]||[m]).some(a=>atem(t,a))){marca=m;break}}
   const lst=marca?[[marca,AUTO_MARCAS[marca]]]:Object.entries(AUTO_MARCAS);
   for(const [m,mods] of lst){const ach=mods.find(x=>atem(t,x)&&(marca||!/^\d+$/.test(x))&&(marca||(x.length>3&&!AUTO_AMBIGUO.has(x))));if(ach){marca=m;modelo=ach;break}}
@@ -445,7 +446,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('.shr');if(!b)ret
 const S={q:'',cat:'',loja:'',ok:'',marca:'',modelo:'',tipo:'',pmin:'',pmax:'',ord:'rel'};
 // 11/12 (André): dentro de AUTO, tipo "Óleos e fluidos" separado das peças e acessórios
 const OLEO='Óleos e fluidos',PECAS='Peças e acessórios';
-const tipoAuto=p=>{if(p._ta)return p._ta;const t=' '+norm((p.full||'')+' '+p.name).replace(/[^a-z0-9]+/g,' ')+' ';
+const tipoAuto=p=>{if(p._ta)return p._ta;if(p.tipo_hub)return p._ta=p.tipo_hub;const t=' '+norm((p.full||'')+' '+p.name).replace(/[^a-z0-9]+/g,' ')+' ';
   return p._ta=/ (oleo|oleos|lubrificante|lubrificantes|fluido|fluidos|aditivo|aditivos|arla|graxa|liquido de arrefecimento|agua de radiador|desengripante|wd 40|wd40|[0-9]{1,2}w ?[0-9]{2}) /.test(t)?OLEO:PECAS};let mostrar=0;
 const POR_PAG=matchMedia('(max-width:820px)').matches?24:36;
 const TIT={relampago:'⚡ Oferta relâmpago',cupom:'🎟 Com cupom',frete:'🚚 Frete grátis',achado:'🔥 Achados do dia'};
