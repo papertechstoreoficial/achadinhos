@@ -25,7 +25,7 @@ header.top{background:var(--card);border-bottom:1px solid var(--line);position:s
 .marca{display:flex;align-items:center;gap:10px;flex:none}.marca img{width:42px;height:42px;object-fit:contain}.marca b{font:700 21px 'Space Grotesk';letter-spacing:.01em}.marca small{display:block;font-size:11px;color:var(--ink2);font-weight:500;margin-top:-3px}
 .busca{flex:1;display:flex;border:2px solid var(--pri);border-radius:12px;overflow:hidden;min-width:0;background:var(--card)}
 .busca input{flex:1;border:0;padding:12px 14px;font:15px Inter;min-width:0;outline:none;background:transparent}
-.busca button{border:0;background:var(--nav);color:#fff;padding:0 20px;font-weight:700;display:flex;align-items:center;gap:8px}
+.busca>button{border:0;background:var(--nav);color:#fff;padding:0 20px;font-weight:700;display:flex;align-items:center;gap:8px}
 .vip{flex:none;display:flex;align-items:center;gap:8px;background:#1BAF7A;color:#fff;font-weight:800;font-size:14px;padding:11px 16px;border-radius:12px}
 .depts{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding-bottom:10px}.depts::-webkit-scrollbar{display:none}
 .depts button{flex:none;border:0;background:none;padding:8px 12px;border-radius:8px;font-size:13.5px;font-weight:600;white-space:nowrap}
@@ -76,7 +76,7 @@ footer .redes{margin:12px 0}
 .tk.sem{opacity:.55}
 /* relâmpago faixa */
 .rel-cab b{font:900 22px 'Space Grotesk';color:var(--rel);font-style:italic}
-.relogio{display:flex;gap:4px;font-weight:800}.relogio span{background:var(--ink);color:#fff;padding:3px 7px;border-radius:5px;font-variant-numeric:tabular-nums}
+.relogio{display:flex;gap:4px;font-weight:800}.relogio span{background:var(--ink);color:var(--bg);padding:3px 7px;border-radius:5px;font-variant-numeric:tabular-nums}
 .trilho{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 60px)/6);gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;padding-bottom:6px}
 .trilho>*{scroll-snap-align:start}
 /* departamentos */
@@ -167,7 +167,7 @@ body.gaveta .fundo{opacity:1;pointer-events:auto}body.gaveta .gav{transform:none
   .faixa .s2{display:none}.wrap{padding:0 12px}
   .lin1{flex-wrap:wrap;gap:10px;padding-top:10px;padding-bottom:10px}.marca b{font-size:18px}.marca img{width:34px;height:34px}.marca small{display:none}
   .vip{padding:8px 12px;font-size:13px;margin-left:auto}.vip .t2{display:none}
-  .busca{order:3;flex:1 1 100%;border-width:1.5px}.busca input{padding:11px 12px}.busca button{padding:0 14px}.busca button span{display:none}
+  .busca{order:3;flex:1 1 100%;border-width:1.5px}.busca input{padding:11px 12px}.busca>button{padding:0 14px}.busca>button span{display:none}
   .depts{display:none}
   header.top.compacto .lin1>:not(.busca){display:none}
   main{padding-top:10px}
@@ -195,6 +195,7 @@ body.gaveta .fundo{opacity:1;pointer-events:auto}body.gaveta .gav{transform:none
 /* ===== tema escuro ===== */
 html[data-tema="escuro"]{--bg:#0D121C;--card:#161D2B;--ink:#E9ECF1;--ink2:#A6AEBB;--mut:#7D8696;--line:#273043;--line2:#3A4458;--soft:#1F2738;--nav:#2E4F92;--nav2:#3A60AD;--link:#A9C2F5;--pri:#3A60AD;--chip:#22345A;--chiptx:#CFE0FF;--sombra:0 10px 28px rgba(0,0,0,.45);color-scheme:dark}
 html[data-tema="escuro"] .mini{background:var(--card)!important}
+html[data-tema="escuro"] .marca img{filter:invert(1) brightness(1.1)}
 html[data-tema="escuro"] .faixa{background:#080C14}
 html[data-tema="escuro"] .card .im,html[data-tema="escuro"] .hbig .im{background:#fff}
 html[data-tema="escuro"] .tk{border-color:#4A3A30}
@@ -205,7 +206,7 @@ body,header.top,.card,.bloco,aside.fil,.barra,footer,.tab,.vant div,.tk{transiti
 /* ===== botões vivos ===== */
 .tema{flex:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);display:flex;align-items:center;justify-content:center;transition:transform .2s,background .2s}
 .tema:hover{transform:rotate(-18deg) scale(1.06)}.tema svg{width:21px;height:21px}.tema .lua{display:none}html[data-tema="escuro"] .tema .sol{display:none}html[data-tema="escuro"] .tema .lua{display:block}
-.btn,.cta,.vip,.lojaB,.tk,.mini,.pill,.chipf,.mais,.shr,.op,.depts button,.busca button,.vipb a,.circ button{transition:transform .16s ease,box-shadow .2s,background .2s,filter .2s}
+.btn,.cta,.vip,.lojaB,.tk,.mini,.pill,.chipf,.mais,.shr,.op,.depts button,.busca>button,.vipb a,.circ button{transition:transform .16s ease,box-shadow .2s,background .2s,filter .2s}
 .btn:hover,.cta:hover,.vip:hover,.vipb a:hover,.mais:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.18)}
 .btn:active,.cta:active,.vip:active,.lojaB:active,.tk:active,.mini:active,.pill:active,.shr:active,.circ button:active,.mais:active{transform:scale(.96)}
 .btn svg,.cta svg{transition:transform .2s}.btn:hover svg,.cta:hover svg{transform:translate(2px,-2px)}
@@ -225,7 +226,7 @@ body,header.top,.card,.bloco,aside.fil,.barra,footer,.tab,.vant div,.tk{transiti
 .depts button .e{margin-right:5px}
 .op .bx{transition:background .15s,border-color .15s,box-shadow .15s}
 /* ===== sugestões da busca ===== */
-.busca{position:relative;overflow:visible}.busca input{border-radius:12px 0 0 12px}.busca button{border-radius:0 9px 9px 0}
+.busca{position:relative;overflow:visible}.busca input{border-radius:12px 0 0 12px}.busca>button{border-radius:0 9px 9px 0}
 .sugbox{position:absolute;left:-2px;right:-2px;top:calc(100% + 6px);background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--sombra);z-index:40;overflow:hidden;display:none;max-height:70vh;overflow-y:auto}
 .sugbox.on{display:block}.sugbox h5{margin:0;padding:10px 14px 4px;font-size:11px;letter-spacing:.1em;color:var(--mut)}
 .sg{display:flex;gap:12px;align-items:center;padding:8px 14px;cursor:pointer;width:100%;border:0;background:none;text-align:left;color:var(--ink)}
