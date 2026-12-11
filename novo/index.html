@@ -377,13 +377,15 @@ const AUTO_MARCAS={Renault:['fluence','sandero','logan','duster','kwid','captur'
   Jeep:['renegade','compass','commander'],Peugeot:['208','2008','3008','206','207','307','308','408','partner'],Citroën:['c3','c4','aircross','cactus','xsara'],
   Mitsubishi:['l200','pajero','outlander','asx','lancer'],Kia:['sportage','cerato','picanto','soul','sorento'],'Caoa Chery':['tiggo','arrizo','qq'],
   BYD:['dolphin','seal','song','yuan'],Suzuki:['jimny','vitara','swift']};
+// 11/12: nomes de modelo que também são palavras comuns (ex.: óleo "F1 Master"): só contam se a marca do carro estiver no nome
+const AUTO_AMBIGUO=new Set(['master','fit','city','idea','classic','sonic','edge','soul','seal','song','joy','swift','pulse','fox','golf','polo','spin','agile','focus','fusion','territory','partner','commander','compass','captur','clio','kicks','march','versa','up']);
 const AUTO_ALIAS={Chevrolet:['chevrolet','gm','chevy'],Volkswagen:['volkswagen','vw'],'Caoa Chery':['chery','caoa'],Citroën:['citroen','citroën']};
 const anorm=t=>' '+norm(t).replace(/[^a-z0-9]+/g,' ').trim()+' ';
 const atem=(t,w)=>t.includes(' '+anorm(w).trim()+' ');
 function autoInfo(p){if(p._ai)return p._ai;const t=anorm((p.name||'')+' '+(p.full||''));let marca='',modelo='';
   for(const m of Object.keys(AUTO_MARCAS)){if((AUTO_ALIAS[m]||[m]).some(a=>atem(t,a))){marca=m;break}}
   const lst=marca?[[marca,AUTO_MARCAS[marca]]]:Object.entries(AUTO_MARCAS);
-  for(const [m,mods] of lst){const ach=mods.find(x=>atem(t,x)&&(marca||!/^\d+$/.test(x))&&(marca||x.length>3));if(ach){marca=m;modelo=ach;break}}
+  for(const [m,mods] of lst){const ach=mods.find(x=>atem(t,x)&&(marca||!/^\d+$/.test(x))&&(marca||(x.length>3&&!AUTO_AMBIGUO.has(x))));if(ach){marca=m;modelo=ach;break}}
   return p._ai={marca:marca||'Universal',modelo:modelo?modelo.replace(/\b\w/g,c=>c.toUpperCase()).replace(/^Hb20$/,'HB20'):''}}
 
 // ===== busca inteligente (sem acento, plural, sinônimos, erro de digitação) =====
