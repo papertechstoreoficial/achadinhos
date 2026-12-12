@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-12T08:11:39",
+"atualizado": "2026-12-12T08:27:08",
 "horas": 24,
 "relampago": [
 {
@@ -2319,25 +2319,6 @@
 "loja": null,
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "58255934443",
-"cod": "R55",
-"nome": "Compressor de Ar 12V Automotivo 150PSI 14.8V Digital Portátil Inflador de Pneus com USB e Luz LED",
-"preco": 175.08,
-"de": 600.0,
-"desconto": 71,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820lx-ml7jkx9wgxz8a7",
-"link": "https://s.shopee.com.br/BW44wnDqo",
-"nota": 4.9,
-"vendas": 584,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-11T08:22:43",
-"loja": null,
-"status": "ativa",
-"cat": "AUTO - Peças e Acessórios"
 }
 ],
 "cupom": [],
@@ -4166,26 +4147,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "MLB40182325",
-"cod": "R54",
-"nome": "Whey Protein Concentrado 1kg Morango Dark Lab",
-"preco": 136.9,
-"de": 349.9,
-"desconto": 60,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_927988-MLA99469885866_112025-AB.jpg",
-"link": "https://meli.la/2j3QaCd",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-11T08:22:02",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Saúde e bem-estar"
 }
 ],
-"n_anteriores": 1336
+"n_anteriores": 1338
 }
