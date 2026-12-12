@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-12T01:51:22",
+"atualizado": "2026-12-12T02:08:08",
 "horas": 24,
 "relampago": [
+{
+"item": "58262303008",
+"cod": "R68",
+"nome": "Colchão Inflável Queen Casal com Encosto e Bomba Elétrica Embutida Cama De Campanha Suporta 300kg",
+"preco": 246.05,
+"de": 1399.0,
+"desconto": 82,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-820lq-mpc0e4ip48ar48",
+"link": "https://s.shopee.com.br/8fUdNUTDZT",
+"nota": 4.9,
+"vendas": 109,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-12T02:04:34",
+"loja": null,
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "58218879284",
 "cod": "R66",
@@ -2325,6 +2344,25 @@
 "frete": [],
 "achado": [
 {
+"item": "MLB22530387",
+"cod": "R69",
+"nome": "Fritadeira sem óleo air fryer 4L Mondial 1500W AFN-40-BFT",
+"preco": 215.1,
+"de": 716.9,
+"desconto": 69,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_775407-MLA99776749612_122025-AB.jpg",
+"link": "https://meli.la/2bVJ48S",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-12T02:05:21",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
+{
 "item": "MLB19628776",
 "cod": "R67",
 "nome": "Lava-Louças Brastemp 8 Serviços Inox - BLF08BS",
@@ -4147,25 +4185,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "MLB52934752",
-"cod": "R47",
-"nome": "Creatina Integralmédica Monohidratada Hardcore em pó sabor Limão x 350g",
-"preco": 43.32,
-"de": 79.9,
-"desconto": 45,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_850696-MLA99470524832_112025-AB.jpg",
-"link": "https://meli.la/2ecFXHC",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-11T02:03:08",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Saúde e bem-estar"
 }
 ],
 "n_anteriores": 1331
