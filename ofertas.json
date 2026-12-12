@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-12T10:25:10",
+"atualizado": "2026-12-12T10:47:03",
 "horas": 24,
 "relampago": [
+{
+"item": "58213106491",
+"cod": "R83",
+"nome": "Colchão Inflável Queen Casal JOYFOX Elétrico 203x154x44cm com Bomba Embutida Cama De Campanha",
+"preco": 246.05,
+"de": 799.0,
+"desconto": 69,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-820li-mpuiisw2xq0y25",
+"link": "https://s.shopee.com.br/8AYNM9XdXx",
+"nota": 4.9,
+"vendas": 78,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-12T10:42:42",
+"loja": null,
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "58213102311",
 "cod": "R80",
@@ -2325,6 +2344,25 @@
 "frete": [],
 "achado": [
 {
+"item": "MLB73225147",
+"cod": "R82",
+"nome": "Drone Profissional GT8 4K Ultra HD Câmera Dupla FPV Controle Com Display 2 Baterias Recarregáveis GPS Sensor Obstáculos ",
+"preco": 599.9,
+"de": 2499.0,
+"desconto": 75,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_652294-MLA116382175089_082026-AB.jpg",
+"link": "https://meli.la/2coGAFq",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-12T10:42:05",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Fotos e vídeos"
+},
+{
 "item": "MLB51908441",
 "cod": "R81",
 "nome": "Caminhão Dinossauro Pista Com Carrinhos Maleta Transporte Cor Azul",
@@ -4149,5 +4187,5 @@
 "cat": "Moda"
 }
 ],
-"n_anteriores": 1341
+"n_anteriores": 1340
 }
