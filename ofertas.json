@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-12T03:41:30",
+"atualizado": "2026-12-12T03:55:59",
 "horas": 24,
 "relampago": [
 {
@@ -4147,26 +4147,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "MLB4690602941",
-"cod": "R49",
-"nome": "Tênis Masculino Asics Revelation Academia Treino macio + off",
-"preco": 99.9,
-"de": 333.0,
-"desconto": 70,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_920880-MLB123415770273_122026-AB-tnis-masculino-asics-revelation-academia-treinomaciooff.jpg",
-"link": "https://meli.la/2bjP7r6",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-11T03:42:14",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Moda"
 }
 ],
-"n_anteriores": 1332
+"n_anteriores": 1333
 }
