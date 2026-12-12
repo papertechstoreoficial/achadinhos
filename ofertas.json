@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-12T00:19:57",
+"atualizado": "2026-12-12T00:36:59",
 "horas": 24,
 "relampago": [
+{
+"item": "58218879284",
+"cod": "R66",
+"nome": "Colchão Inflável Queen Size Com Bomba Inflável De Bateria De Lítio 200*150*22cm Com Encosto Removível Para Proteção",
+"preco": 284.05,
+"de": 1999.0,
+"desconto": 86,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-820lm-mtq8yd9lnh8jb5",
+"link": "https://s.shopee.com.br/8po3TblJAh",
+"nota": 4.8,
+"vendas": 163,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-12T00:34:27",
+"loja": null,
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "23399182821",
 "cod": "R63",
@@ -2306,6 +2325,25 @@
 "frete": [],
 "achado": [
 {
+"item": "MLB19628776",
+"cod": "R67",
+"nome": "Lava-Louças Brastemp 8 Serviços Inox - BLF08BS",
+"preco": 1608.0,
+"de": 3500.0,
+"desconto": 54,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_820519-MLA99529786356_122025-AB.jpg",
+"link": "https://meli.la/2tcD3te",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-12T00:34:50",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
+{
 "item": "MLB75638608",
 "cod": "R65",
 "nome": "Smartphone Samsung Galaxy A27 5G 128GB 6GB, Super Amoled 6.7'', Câmera Tripla 50MP Selfie 12MP, 5000 mAh, Ip67, NFC, Dua",
@@ -4147,25 +4185,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Celulares"
-},
-{
-"item": "MLB4188994271",
-"cod": "R45",
-"nome": "Câmera Segurança Ip Externa Wifi A28 App Icsee À Prova Dágua Ip66 Dome Lente Dupla Lentes 2 Em 1 Vigilancia Visão Noturn",
-"preco": 116.99,
-"de": 300.0,
-"desconto": 61,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_862995-MLB120698020936_112026-AB.jpg",
-"link": "https://meli.la/2R7cv3e",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-11T00:27:20",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Fotos e vídeos"
 }
 ],
 "n_anteriores": 1330
