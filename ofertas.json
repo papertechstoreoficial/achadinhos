@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-12T14:52:50",
+"atualizado": "2026-12-12T15:09:52",
 "horas": 24,
 "relampago": [
 {
@@ -2300,30 +2300,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "AUTO - Peças e Acessórios"
-},
-{
-"item": "58254192819",
-"cod": "R33",
-"nome": "Lápis de boca SACE LADY Batom Liquido 2em 1 infallible Peptídeos de ácido hialurônico Vitamina E",
-"preco": 36.99,
-"de": 149.0,
-"desconto": 75,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820lr-mwfl0nzsx2ps12",
-"link": "https://s.shopee.com.br/8fUcdVoUJ9",
-"nota": 4.9,
-"vendas": 450,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-11T14:55:04",
-"loja": null,
-"status": "ativa",
-"cat": "Saúde e bem-estar"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB68202122",
+"cod": "R63",
+"nome": "Celular Samsung Galaxy A37 5g 128gb, 6gb Ram, Câmera 50mp Lavanda",
+"preco": 1394.0,
+"de": 3499.0,
+"desconto": 60,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_646657-MLA109665736110_042026-AB.jpg",
+"link": "https://meli.la/2GcYjUJ",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-12T15:04:23",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Celulares"
+},
 {
 "item": "MLB9900673",
 "cod": "R62",
@@ -4318,26 +4318,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB5826749660",
-"cod": "R34",
-"nome": "Kit 10 Cueca Boxer Microfibra Sem Costura Adulto Usee Brasil",
-"preco": 59.99,
-"de": 129.99,
-"desconto": 53,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_764265-MLB95975419796_102025-AB-kit-10-cueca-boxer-microfibra-sem-costura-adulto-usee-brasil.jpg",
-"link": "https://meli.la/2US8PqG",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-11T14:55:26",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Moda"
 }
 ],
-"n_anteriores": 1378
+"n_anteriores": 1380
 }
