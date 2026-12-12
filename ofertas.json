@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-12T08:42:25",
+"atualizado": "2026-12-12T09:01:03",
 "horas": 24,
 "relampago": [
+{
+"item": "23496419195",
+"cod": "R76",
+"nome": "Relogio LIGE de pulso LED digital masculino com exibição dupla à prova d'água cronógrafo relógios de quartzo",
+"preco": 85.41,
+"de": 299.0,
+"desconto": 71,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/cn-11134207-820l4-ml63xkp16v4803",
+"link": "https://s.shopee.com.br/4qHvGbyU5u",
+"nota": 4.7,
+"vendas": 143,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-12T08:55:32",
+"loja": null,
+"status": "ativa",
+"cat": "Relógios"
+},
 {
 "item": "58212664022",
 "cod": "R74",
@@ -2324,6 +2343,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB79769127",
+"cod": "R77",
+"nome": "Smartphone JOVI Y21s 256GB 4GB RAM + 4GB RAM Expansível NFC Câmera 50mp Bateria 6500mah - Lilás",
+"preco": 773.4,
+"de": 1799.0,
+"desconto": 57,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_669384-MLA116609777276_092026-AB.jpg",
+"link": "https://meli.la/2LomPfk",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-12T08:55:59",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Celulares"
+},
 {
 "item": "MLB32551422",
 "cod": "R75",
