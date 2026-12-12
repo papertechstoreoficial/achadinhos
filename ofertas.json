@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-12T09:01:03",
+"atualizado": "2026-12-12T09:18:04",
 "horas": 24,
 "relampago": [
 {
@@ -2319,25 +2319,6 @@
 "loja": null,
 "status": "ativa",
 "cat": "Papelaria"
-},
-{
-"item": "58267992952",
-"cod": "R56",
-"nome": "Gaabor Processador Multislice 2L 300W Compacto Cozinha Triturador MG-15M02A",
-"preco": 151.05,
-"de": 499.0,
-"desconto": 70,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820m7-mwl54k6h1q809a",
-"link": "https://s.shopee.com.br/7AfoSrtjsz",
-"nota": 4.9,
-"vendas": 270,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-11T09:07:53",
-"loja": null,
-"status": "ativa",
-"cat": "Cozinha"
 }
 ],
 "cupom": [],
@@ -4166,26 +4147,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Casa e decoração"
-},
-{
-"item": "MLB3240424598",
-"cod": "R57",
-"nome": "Kit 9 Pares Meias Puma Algodão Sapatilha Invisível Original",
-"preco": 59.99,
-"de": 199.98,
-"desconto": 70,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_872253-MLB96642336275_102025-AB-kit-9-pares-meias-puma-algodo-sapatilha-invisivel-original.jpg",
-"link": "https://meli.la/1Grk1Dx",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-11T09:09:18",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Moda"
 }
 ],
-"n_anteriores": 1338
+"n_anteriores": 1340
 }
