@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-12T09:18:04",
+"atualizado": "2026-12-12T09:37:48",
 "horas": 24,
 "relampago": [
+{
+"item": "52806999748",
+"cod": "R79",
+"nome": "Carrinho 4x4 Off Road Controle Remoto Recarregável USB Resistente Impacto Brinquedo Criança Menino",
+"preco": 66.96,
+"de": 200.0,
+"desconto": 67,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/sg-11134201-825ac-mthrfd7me96qfc",
+"link": "https://s.shopee.com.br/4fyV6qjgzm",
+"nota": 4.8,
+"vendas": 127,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-12T09:31:46",
+"loja": null,
+"status": "ativa",
+"cat": "Infantil"
+},
 {
 "item": "23496419195",
 "cod": "R76",
@@ -2325,6 +2344,25 @@
 "frete": [],
 "achado": [
 {
+"item": "MLB59251129",
+"cod": "R78",
+"nome": "Aparador e Barbeador Elétrico All-in-One Série 3000 8 em 1 : Visual completo para rosto, cabelo e corpo | 60 min sem fio",
+"preco": 110.31,
+"de": 257.38,
+"desconto": 57,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_946682-MLA99987371267_112025-AB.jpg",
+"link": "https://meli.la/1U2stDt",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-12T09:30:56",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Beleza"
+},
+{
 "item": "MLB79769127",
 "cod": "R77",
 "nome": "Smartphone JOVI Y21s 256GB 4GB RAM + 4GB RAM Expansível NFC Câmera 50mp Bateria 6500mah - Lilás",
@@ -4149,5 +4187,5 @@
 "cat": "Casa e decoração"
 }
 ],
-"n_anteriores": 1340
+"n_anteriores": 1339
 }
