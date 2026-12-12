@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-12T09:45:04",
+"atualizado": "2026-12-12T10:01:25",
 "horas": 24,
 "relampago": [
 {
@@ -2319,25 +2319,6 @@
 "loja": null,
 "status": "ativa",
 "cat": "Fotos e vídeos"
-},
-{
-"item": "25897443835",
-"cod": "R59",
-"nome": "[Kit de ferramentas de arte diamante] Caneta de diamante ponto + pinças + bandeja de cola acessórios de pintura de",
-"preco": 41.99,
-"de": 129.0,
-"desconto": 67,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/sg-11134201-8259m-mftbnadxj0uh3f",
-"link": "https://s.shopee.com.br/1W1RlCD35j",
-"nota": 5.0,
-"vendas": 50,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-11T09:47:09",
-"loja": null,
-"status": "ativa",
-"cat": "Papelaria"
 }
 ],
 "cupom": [],
@@ -4166,26 +4147,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "MLB80317448",
-"cod": "R58",
-"nome": "Cascata Natal 20m 800 Leds Fixa Branco Quente A Prova D'agua Conector Macho e Femea Decoração para Casa Apartamento Siti",
-"preco": 119.9,
-"de": 399.9,
-"desconto": 70,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_809103-MLA117380709070_102026-AB.jpg",
-"link": "https://meli.la/2Y8QfMq",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-11T09:46:50",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Casa e decoração"
 }
 ],
-"n_anteriores": 1339
+"n_anteriores": 1341
 }
