@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-12T15:48:32",
+"atualizado": "2026-12-12T16:05:58",
 "horas": 24,
 "relampago": [
 {
@@ -2262,25 +2262,6 @@
 "loja": null,
 "status": "ativa",
 "cat": "Infantil"
-},
-{
-"item": "50362394762",
-"cod": "R38",
-"nome": "Brastoy Escavadeira de Controle Remoto, Caçamba Metálica 2.4Ghz, 11 Funções, Brinquedo RC",
-"preco": 161.99,
-"de": 499.0,
-"desconto": 68,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820ly-mpllmrdrg6irfd",
-"link": "https://s.shopee.com.br/1Li1yQ7nIJ",
-"nota": 4.9,
-"vendas": 508,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-11T15:58:55",
-"loja": null,
-"status": "ativa",
-"cat": "Infantil"
 }
 ],
 "cupom": [],
@@ -4299,26 +4280,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Casa e decoração"
-},
-{
-"item": "MLB1027172667",
-"cod": "R37",
-"nome": "Apple iPhone 15 (128 GB) - Azul - Distribuidor Autorizado",
-"preco": 3636.0,
-"de": 7209.0,
-"desconto": 49,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_831434-MLA96401363339_102025-AB.jpg",
-"link": "https://meli.la/31AjFvg",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-11T15:58:31",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
 }
 ],
-"n_anteriores": 1382
+"n_anteriores": 1384
 }
