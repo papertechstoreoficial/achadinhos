@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-12T13:52:09",
+"atualizado": "2026-12-12T14:10:13",
 "horas": 24,
 "relampago": [
 {
@@ -2325,6 +2325,25 @@
 "frete": [],
 "achado": [
 {
+"item": "MLB1837525408",
+"cod": "R60",
+"nome": "Kit Com 10 Cuecas Boxer Masculina Microfibra Original",
+"preco": 77.59,
+"de": 138.0,
+"desconto": 43,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_882952-MLB106804965837_022026-AB-kit-com-10-cuecas-boxer-masculina-microfibra-original.jpg",
+"link": "https://meli.la/1skk5Qd",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-12T14:05:04",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Moda"
+},
+{
 "item": "MLB41883375",
 "cod": "R59",
 "nome": "Lavadora de Alta Pressão Electrolux 1850PSI 1500W Potência com Canhão de Espuma PowerWash EWS1850P Preta Lava Jato Lava ",
@@ -4299,64 +4318,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "58255159172",
-"cod": "R31",
-"nome": "Fones de ouvido sem fio Bluetooth compactos Xiaomi Redmi Airdots com Estojo Recarregável",
-"preco": 21.47,
-"de": 55.05,
-"desconto": 61,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/br-11134207-820la-mltkawis4qo439",
-"link": "https://s.shopee.com.br/4qHu0mpFDP",
-"nota": 4.8,
-"vendas": 5240,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-11T14:01:28",
-"loja": null,
-"status": "ativa",
-"cat": "Celulares"
-},
-{
-"item": "58217601055",
-"cod": "R30",
-"nome": "Parafusadeira Furadeira 1X Bateria 25V Nakasaki Sem Fio Profissional Kit Completo com Maleta",
-"preco": 95.99,
-"de": 299.97,
-"desconto": 68,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/br-11134207-820m5-mv3iib53t4owb4",
-"link": "https://s.shopee.com.br/3B9g1fWocd",
-"nota": 4.9,
-"vendas": 7007,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-11T14:01:15",
-"loja": null,
-"status": "ativa",
-"cat": "Achados"
-},
-{
-"item": "MLB54514525",
-"cod": "R29",
-"nome": "Balança Digital Bioimpedância Profissional smart imc Bluetooth Corporal Aparelho Alta Capacidade aplicativo App para And",
-"preco": 26.91,
-"de": 84.9,
-"desconto": 68,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_750371-MLA116617370667_082026-AB.jpg",
-"link": "https://meli.la/1c9ekrX",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-11T14:00:20",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Saúde e bem-estar"
 }
 ],
-"n_anteriores": 1374
+"n_anteriores": 1377
 }
