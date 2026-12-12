@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-12T17:03:29",
+"atualizado": "2026-12-12T17:20:04",
 "horas": 24,
 "relampago": [
 {
@@ -2281,25 +2281,6 @@
 "loja": null,
 "status": "ativa",
 "cat": "Infantil"
-},
-{
-"item": "28044293165",
-"cod": "R43",
-"nome": "Brastoy Brinquedo Máquina Escavadeira Recarregável Com Controle Remoto",
-"preco": 165.87,
-"de": 499.0,
-"desconto": 67,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820l6-mt6dkf0tm8zof4",
-"link": "https://s.shopee.com.br/A000NKHA5T",
-"nota": 4.9,
-"vendas": 178,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-11T17:11:28",
-"loja": null,
-"status": "ativa",
-"cat": "Infantil"
 }
 ],
 "cupom": [],
@@ -4337,26 +4318,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Saúde e bem-estar"
-},
-{
-"item": "MLB3860454305",
-"cod": "R44",
-"nome": "Tech T-shirt Insider Heavy Slim Masculino",
-"preco": 129.0,
-"de": 249.0,
-"desconto": 48,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_672961-MLB85730797238_062025-AB-tech-t-shirt-insider-heavy-slim-masculino.jpg",
-"link": "https://meli.la/2SuB3oY",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-11T17:13:05",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 1385
+"n_anteriores": 1387
 }
