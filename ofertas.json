@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-12T17:40:11",
+"atualizado": "2026-12-12T17:59:08",
 "horas": 24,
 "relampago": [
+{
+"item": "21350082583",
+"cod": "R76",
+"nome": "Niimbot B1/B1Pro/B21/B21Pro/B2/B2Pro Etiqueta adesiva redonda à prova d'água e resistente a óleo",
+"preco": 27.99,
+"de": 65.0,
+"desconto": 57,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/cn-11134207-820l4-mnjlhvq6d6h0b6",
+"link": "https://s.shopee.com.br/2Vu15OtQ9G",
+"nota": 5.0,
+"vendas": 162,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-12T17:54:35",
+"loja": null,
+"status": "ativa",
+"cat": "Papelaria"
+},
 {
 "item": "57358539921",
 "cod": "R75",
@@ -2281,30 +2300,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Tech e informática"
-},
-{
-"item": "22998694690",
-"cod": "R46",
-"nome": "Busy Book Feltro Girafa Quiet Book Interativo Livro de Atividades com várias páginas brinquedo infantil",
-"preco": 49.49,
-"de": 139.0,
-"desconto": 64,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820lz-mwl6el6afj0jad",
-"link": "https://s.shopee.com.br/5fr1Fq6eGZ",
-"nota": 4.9,
-"vendas": 112,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-11T17:47:29",
-"loja": null,
-"status": "ativa",
-"cat": "Infantil"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB54551834",
+"cod": "R77",
+"nome": "Kit Relógio Colar E Brincos Ponto De Luz Dourado Feminino Luxo Golden Saint Germain Presente Original Joias Elegante Clá",
+"preco": 108.0,
+"de": 316.22,
+"desconto": 65,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_601349-MLA96148711367_102025-AB.jpg",
+"link": "https://meli.la/1yBRDqY",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-12T17:54:54",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Relógios"
+},
 {
 "item": "MLB84721396",
 "cod": "R74",
@@ -4337,26 +4356,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "MLB19603205",
-"cod": "R45",
-"nome": "Creatina Growth Supplements Monohidratada em pó Sem sabor x 250g",
-"preco": 34.9,
-"de": 64.9,
-"desconto": 46,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_662415-MLA97812910758_112025-AB.jpg",
-"link": "https://meli.la/11JVwZP",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-11T17:47:02",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Saúde e bem-estar"
 }
 ],
-"n_anteriores": 1386
+"n_anteriores": 1388
 }
