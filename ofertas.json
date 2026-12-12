@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-11T23:09:43",
+"atualizado": "2026-12-11T23:26:37",
 "horas": 24,
 "relampago": [
 {
@@ -2281,25 +2281,6 @@
 "loja": null,
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "23493069659",
-"cod": "R42",
-"nome": "Maternidade Legging Flare Gestante Cós Alto Calça Sustenta Barriga Plus Size",
-"preco": 53.99,
-"de": 89.9,
-"desconto": 40,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820l4-mvezyvov3sw0c5",
-"link": "https://s.shopee.com.br/9AQsC4fEr4",
-"nota": 4.7,
-"vendas": 378,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-10T23:17:55",
-"loja": null,
-"status": "ativa",
-"cat": "Moda"
 }
 ],
 "cupom": [],
@@ -4166,26 +4147,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "AUTO - Peças e Acessórios"
-},
-{
-"item": "MLB63279922",
-"cod": "R41",
-"nome": "Fechadura Digital De Sobrepor Fr 101 V Preta Intelbras",
-"preco": 192.0,
-"de": 309.9,
-"desconto": 38,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_916058-MLA109588424588_042026-AB.jpg",
-"link": "https://meli.la/1uQYpd9",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-10T23:17:19",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 1327
+"n_anteriores": 1329
 }
