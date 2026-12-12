@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-11T23:56:00",
+"atualizado": "2026-12-12T00:13:08",
 "horas": 24,
 "relampago": [
 {
@@ -2306,6 +2306,25 @@
 "frete": [],
 "achado": [
 {
+"item": "MLB75638608",
+"cod": "R65",
+"nome": "Smartphone Samsung Galaxy A27 5G 128GB 6GB, Super Amoled 6.7'', Câmera Tripla 50MP Selfie 12MP, 5000 mAh, Ip67, NFC, Dua",
+"preco": 1279.0,
+"de": 2855.0,
+"desconto": 55,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_713228-MLA113635732236_072026-AB.jpg",
+"link": "https://meli.la/13pthaS",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-12T00:10:20",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Celulares"
+},
+{
 "item": "MLB4149333934",
 "cod": "R64",
 "nome": "Tênis New Balance Flash V7 Masculino Preto Treino",
@@ -4147,26 +4166,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Fotos e vídeos"
-},
-{
-"item": "MLB78083127",
-"cod": "R44",
-"nome": "Bicicleta Ergométrica Bike Spinning 6kg de inércia Fitness Preto Ltx Fit Para Cardio E Musculação PANTHER-X",
-"preco": 480.0,
-"de": 1500.0,
-"desconto": 68,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_756677-MLA115183841774_082026-AB.jpg",
-"link": "https://meli.la/2g2Bfac",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-11T00:12:51",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Esporte"
 }
 ],
-"n_anteriores": 1329
+"n_anteriores": 1330
 }
