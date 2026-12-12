@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-12T16:13:57",
+"atualizado": "2026-12-12T16:31:42",
 "horas": 24,
 "relampago": [
 {
@@ -2300,25 +2300,6 @@
 "loja": null,
 "status": "ativa",
 "cat": "Relógios"
-},
-{
-"item": "47512885982",
-"cod": "R40",
-"nome": "Escavadeira com controle remoto: 11 funções. Brinquedo RC profissional para adultos e crianças",
-"preco": 161.99,
-"de": 499.0,
-"desconto": 68,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820lh-mpx4b0fnii9t69",
-"link": "https://s.shopee.com.br/5VXayDHsGi",
-"nota": 5.0,
-"vendas": 82,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-11T16:30:01",
-"loja": null,
-"status": "ativa",
-"cat": "Infantil"
 }
 ],
 "cupom": [],
@@ -4375,26 +4356,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Saúde e bem-estar"
-},
-{
-"item": "MLB76323083",
-"cod": "R39",
-"nome": "Maleta Container Com 48 Carrinhos Inclui Tapete Pista E Estacionamento Brinquedo Infantil Presente Criança",
-"preco": 48.76,
-"de": 149.9,
-"desconto": 67,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_820189-MLA118084702022_102026-AB.jpg",
-"link": "https://meli.la/28KKKvZ",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-11T16:29:38",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Casa e decoração"
 }
 ],
-"n_anteriores": 1382
+"n_anteriores": 1384
 }
