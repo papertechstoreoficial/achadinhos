@@ -1,7 +1,45 @@
 {
-"atualizado": "2026-12-12T19:46:19",
+"atualizado": "2026-12-12T19:48:28",
 "horas": 24,
 "relampago": [
+{
+"item": "57114002833",
+"cod": "R18",
+"nome": "Vestido Mídi Manga Transpassado com Fivela Premium Tendência",
+"preco": 38.0,
+"de": 69.99,
+"desconto": 46,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-820lg-mqnqid7car5v60",
+"link": "https://s.shopee.com.br/5qATBEPycl",
+"nota": 4.4,
+"vendas": 3033,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-12T19:46:47",
+"loja": null,
+"status": "ativa",
+"cat": "Moda"
+},
+{
+"item": "57053884590",
+"cod": "R17",
+"nome": "Kit 2 Pijamas Americanos Femininos Plus Size Manga Curta em Malha Premium com Botões Funcionais",
+"preco": 74.4,
+"de": 189.9,
+"desconto": 61,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-820m4-mvxet56dn30h8d",
+"link": "https://s.shopee.com.br/AKcsXTVn13",
+"nota": 4.8,
+"vendas": 568,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-12T19:46:25",
+"loja": null,
+"status": "ativa",
+"cat": "Moda"
+},
 {
 "item": "57113764077",
 "cod": "R11",
@@ -2249,6 +2287,63 @@
 "frete": [],
 "achado": [
 {
+"item": "58202095705",
+"cod": "R20",
+"nome": "Kit Cabeceira Modular + Painel Ripado MDF Cama Box Casal King Queen Estofada Premium",
+"preco": 20.86,
+"de": 50.88,
+"desconto": 59,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-820mb-mnbpq18k59mqad",
+"link": "https://s.shopee.com.br/8Krl2d6ahU",
+"nota": 4.6,
+"vendas": 1278,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-12T19:47:31",
+"loja": null,
+"status": "ativa",
+"cat": "Achados"
+},
+{
+"item": "58200253216",
+"cod": "R19",
+"nome": "Kit C/2 e KitC/4 Travesseiro Pluma de Ganso Confortavel e Macio Antiacaro 50x70cm",
+"preco": 30.9,
+"de": 90.88,
+"desconto": 66,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgjve1j1ueww5a",
+"link": "https://s.shopee.com.br/5AujDwXDPY",
+"nota": 4.6,
+"vendas": 26333,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-12T19:47:04",
+"loja": null,
+"status": "ativa",
+"cat": "Cama mesa e banho"
+},
+{
+"item": "MLB34219371",
+"cod": "R16",
+"nome": "Bicicleta Spinning Com Roda De Inércia De 13kg Wct Fitness Original Cor Preto Preto/amarelo",
+"preco": 960.0,
+"de": 2290.0,
+"desconto": 58,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_874975-MLA103430021763_012026-AB.jpg",
+"link": "https://meli.la/16eho48",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-12T19:46:07",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Esporte"
+},
+{
 "item": "MLB5532075156",
 "cod": "R15",
 "nome": "Tênis Kappa Pulse Rx Unissex Corrida Conforto",
@@ -4339,5 +4434,5 @@
 "cat": "Fotos e vídeos"
 }
 ],
-"n_anteriores": 1407
+"n_anteriores": 1403
 }
