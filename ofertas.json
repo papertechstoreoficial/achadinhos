@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-12T14:10:13",
+"atualizado": "2026-12-12T14:29:48",
 "horas": 24,
 "relampago": [
 {
@@ -2324,6 +2324,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB64083531",
+"cod": "R61",
+"nome": "Câmera de Segurança Mercusys MC510 Wi-Fi 2K 3MP Externa",
+"preco": 135.92,
+"de": 239.0,
+"desconto": 43,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_840426-MLA104261970721_012026-AB.jpg",
+"link": "https://meli.la/2hd3UTB",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-12T14:24:52",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Fotos e vídeos"
+},
 {
 "item": "MLB1837525408",
 "cod": "R60",
