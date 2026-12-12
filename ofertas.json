@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-12T00:51:55",
+"atualizado": "2026-12-12T01:06:39",
 "horas": 24,
 "relampago": [
 {
@@ -4166,26 +4166,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Saúde e bem-estar"
-},
-{
-"item": "MLB65465783",
-"cod": "R46",
-"nome": "Smartphone Motorola Moto G67 5g - 256gb 4gb Ram + 8gb Ram Boost, Camera 50mp Sony Lytia 600, Tela 1.5k Extreme Amoled 12",
-"preco": 1359.0,
-"de": 3299.0,
-"desconto": 58,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_744638-MLA110475970297_042026-AB.jpg",
-"link": "https://meli.la/11sWP1Z",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-11T01:01:46",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
 }
 ],
-"n_anteriores": 1330
+"n_anteriores": 1331
 }
