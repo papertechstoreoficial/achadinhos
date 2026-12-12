@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-12T14:29:48",
+"atualizado": "2026-12-12T14:52:50",
 "horas": 24,
 "relampago": [
 {
@@ -2325,6 +2325,25 @@
 "frete": [],
 "achado": [
 {
+"item": "MLB9900673",
+"cod": "R62",
+"nome": "Piscina Infantil Quadrada Estrutural Pvc 400 Litros - Mor",
+"preco": 63.06,
+"de": 169.0,
+"desconto": 62,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_827280-MLA95700991574_102025-AB.jpg",
+"link": "https://meli.la/1ZjeRLH",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-12T14:45:41",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Infantil"
+},
+{
 "item": "MLB64083531",
 "cod": "R61",
 "nome": "Câmera de Segurança Mercusys MC510 Wi-Fi 2K 3MP Externa",
@@ -4318,26 +4337,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "MLB4081012173",
-"cod": "R32",
-"nome": "Kit 6 Camisetas Mais Procuradas Alpha",
-"preco": 133.9,
-"de": 299.4,
-"desconto": 55,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_947330-MLB109370482257_032026-AB-kit-6-camisetas-mais-procuradas-alpha.jpg",
-"link": "https://meli.la/1L9pzYW",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-11T14:44:28",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Moda"
 }
 ],
-"n_anteriores": 1377
+"n_anteriores": 1378
 }
