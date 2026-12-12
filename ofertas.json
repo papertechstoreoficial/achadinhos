@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-11T23:26:37",
+"atualizado": "2026-12-11T23:42:35",
 "horas": 24,
 "relampago": [
+{
+"item": "23399182821",
+"cod": "R63",
+"nome": "Colchonete para Bebê conforto 100% ALGODÃO - MODELO UNIVERSAL - CORES",
+"preco": 67.19,
+"de": 99.9,
+"desconto": 33,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh6l3hdyg550bd",
+"link": "https://s.shopee.com.br/9AQtoScxsf",
+"nota": 4.9,
+"vendas": 332,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-11T23:39:43",
+"loja": null,
+"status": "ativa",
+"cat": "Infantil"
+},
 {
 "item": "29431887079",
 "cod": "R62",
@@ -2287,6 +2306,25 @@
 "frete": [],
 "achado": [
 {
+"item": "MLB4149333934",
+"cod": "R64",
+"nome": "Tênis New Balance Flash V7 Masculino Preto Treino",
+"preco": 269.99,
+"de": 599.99,
+"desconto": 55,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_943506-MLB113459942739_062026-AB-tnis-new-balance-flash-v7-masculino-preto-treino.jpg",
+"link": "https://meli.la/2BzYstP",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-11T23:40:04",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Moda"
+},
+{
 "item": "MLB50181290",
 "cod": "R61",
 "nome": "Parafusadeira Furadeira C/ 2 Baterias Maleta Kit Completo Led Eixo Flexível Vários Níveis Torque Simake",
@@ -4149,5 +4187,5 @@
 "cat": "AUTO - Peças e Acessórios"
 }
 ],
-"n_anteriores": 1329
+"n_anteriores": 1328
 }
