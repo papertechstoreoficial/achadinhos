@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-12T15:09:52",
+"atualizado": "2026-12-12T15:29:57",
 "horas": 24,
 "relampago": [
 {
@@ -2281,30 +2281,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Infantil"
-},
-{
-"item": "58255777072",
-"cod": "R35",
-"nome": "JMJN Compressor de Ar Portátil 150PSI Digital 12000mAh LCD Recarregável para Carro Moto Bike",
-"preco": 184.3,
-"de": 666.0,
-"desconto": 72,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134201-820m6-ml8vhyvot24k82",
-"link": "https://s.shopee.com.br/8AYM4tKgJy",
-"nota": 4.9,
-"vendas": 487,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-11T15:29:12",
-"loja": null,
-"status": "ativa",
-"cat": "AUTO - Peças e Acessórios"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB5365327772",
+"cod": "R64",
+"nome": "Tênis Rbd Game Low Puma",
+"preco": 209.99,
+"de": 499.99,
+"desconto": 58,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_732930-MLB121485469199_112026-AB-tnis-rbd-game-low-puma.jpg",
+"link": "https://meli.la/2d6XydY",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-12T15:24:44",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Gamers"
+},
 {
 "item": "MLB68202122",
 "cod": "R63",
@@ -4299,26 +4299,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Celulares"
-},
-{
-"item": "MLB47220983",
-"cod": "R36",
-"nome": "Garrafa Térmica Stanley Aerolight Flip Straw Heat Wave Frost 1.1L",
-"preco": 177.41,
-"de": 369.0,
-"desconto": 51,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_916165-MLA113821039455_062026-AB.jpg",
-"link": "https://meli.la/1e8LCw6",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-11T15:29:36",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Cozinha"
 }
 ],
-"n_anteriores": 1380
+"n_anteriores": 1382
 }
