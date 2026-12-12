@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-12T07:52:47",
+"atualizado": "2026-12-12T08:11:39",
 "horas": 24,
 "relampago": [
+{
+"item": "58212664022",
+"cod": "R74",
+"nome": "Máquina de Cortar Cabelo Profissional HWN-LT909 Recarregável com Pentes USB-C Visor LED",
+"preco": 34.99,
+"de": 120.0,
+"desconto": 71,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-820li-mpkmbtv9s00309",
+"link": "https://s.shopee.com.br/115Ce9Nv4q",
+"nota": 4.8,
+"vendas": 512,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-12T08:05:34",
+"loja": null,
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "58203469078",
 "cod": "R72",
@@ -2325,6 +2344,25 @@
 "frete": [],
 "achado": [
 {
+"item": "MLB32551422",
+"cod": "R75",
+"nome": "Jogo de Jantar e Chá Oxford Mendi Marfim de Cerâmica com 20 Peças",
+"preco": 174.7,
+"de": 449.9,
+"desconto": 61,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_636799-MLA95689845192_102025-AB.jpg",
+"link": "https://meli.la/29tfqAk",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-12T08:06:21",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
+{
 "item": "MLB5408593708",
 "cod": "R73",
 "nome": "Tênis Casual Kappa Zenit Masculino Unissex Conforto",
@@ -4149,5 +4187,5 @@
 "cat": "Saúde e bem-estar"
 }
 ],
-"n_anteriores": 1337
+"n_anteriores": 1336
 }
