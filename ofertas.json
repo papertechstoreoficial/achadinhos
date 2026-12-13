@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-13T16:22:10",
+"atualizado": "2026-12-13T16:39:35",
 "horas": 24,
 "relampago": [
+{
+"item": "58210554229",
+"cod": "R93",
+"nome": "Power Bank 20000/30000/50000mAh Carga Rápida Display Digital 33W~66W USB Type-C",
+"preco": 66.99,
+"de": 250.0,
+"desconto": 73,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/sg-11134201-820mc-mo4k5ncqmwhx80",
+"link": "https://s.shopee.com.br/1BObvT6uZO",
+"nota": 4.8,
+"vendas": 327,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-13T16:35:30",
+"loja": null,
+"status": "ativa",
+"cat": "Acessórios para celular"
+},
 {
 "item": "43461706557",
 "cod": "R91",
@@ -2001,6 +2020,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB29018262",
+"cod": "R94",
+"nome": "Máquina de Solda Multiprocesso MIG Flex 150a Pró Euro Bivolt MIG sem gás MMA TIG",
+"preco": 604.17,
+"de": 1300.0,
+"desconto": 53,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_790599-MLA108486991448_032026-AB.jpg",
+"link": "https://meli.la/21E6Mzh",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-13T16:35:48",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB4081012173",
 "cod": "R92",
@@ -4149,5 +4187,5 @@
 "cat": "Achados"
 }
 ],
-"n_anteriores": 1495
+"n_anteriores": 1494
 }
