@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-13T08:42:10",
+"atualizado": "2026-12-13T09:01:10",
 "horas": 24,
 "relampago": [
+{
+"item": "41077945952",
+"cod": "R73",
+"nome": "Luva De Mão De Pacificação Automática-Auxílio Para Dormir De Bebê 0-3 Crianças-Brinquedo Calmante Bebês-Palma Com Contro",
+"preco": 43.79,
+"de": 228.45,
+"desconto": 81,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/cn-11134207-820l4-mvb5h3la2lmwc8",
+"link": "https://s.shopee.com.br/2qWsTsMzdN",
+"nota": 4.8,
+"vendas": 248,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-13T08:55:48",
+"loja": null,
+"status": "ativa",
+"cat": "Esporte"
+},
 {
 "item": "49253383279",
 "cod": "R69",
@@ -1445,30 +1464,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Infantil"
-},
-{
-"item": "23496419195",
-"cod": "R76",
-"nome": "Relogio LIGE de pulso LED digital masculino com exibição dupla à prova d'água cronógrafo relógios de quartzo",
-"preco": 85.41,
-"de": 299.0,
-"desconto": 71,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/cn-11134207-820l4-ml63xkp16v4803",
-"link": "https://s.shopee.com.br/4qHvGbyU5u",
-"nota": 4.7,
-"vendas": 143,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-12T08:55:32",
-"loja": null,
-"status": "ativa",
-"cat": "Relógios"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB45906387",
+"cod": "R74",
+"nome": "Câmera Wi-fi Full Hd Intelbras Im7+ Zoom Full Color Cor Branco",
+"preco": 390.0,
+"de": 754.9,
+"desconto": 48,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_760361-MLA99511425212_112025-AB.jpg",
+"link": "https://meli.la/1zB9akr",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-13T08:57:22",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Fotos e vídeos"
+},
 {
 "item": "MLB4277171251",
 "cod": "R72",
@@ -3672,26 +3691,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Beleza"
-},
-{
-"item": "MLB79769127",
-"cod": "R77",
-"nome": "Smartphone JOVI Y21s 256GB 4GB RAM + 4GB RAM Expansível NFC Câmera 50mp Bateria 6500mah - Lilás",
-"preco": 773.4,
-"de": 1799.0,
-"desconto": 57,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_669384-MLA116609777276_092026-AB.jpg",
-"link": "https://meli.la/2LomPfk",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-12T08:55:59",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
 }
 ],
-"n_anteriores": 1461
+"n_anteriores": 1463
 }
