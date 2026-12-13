@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-13T17:38:33",
+"atualizado": "2026-12-13T17:52:32",
 "horas": 24,
 "relampago": [
+{
+"item": "58255934443",
+"cod": "R99",
+"nome": "Compressor de Ar 12V Automotivo 150PSI 14.8V Digital Portátil Inflador de Pneus com USB e Luz LED",
+"preco": 175.08,
+"de": 600.0,
+"desconto": 71,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-820lx-ml7jkx9wgxz8a7",
+"link": "https://s.shopee.com.br/BW44wnDqo",
+"nota": 4.9,
+"vendas": 584,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-13T17:50:20",
+"loja": null,
+"status": "ativa",
+"cat": "AUTO - Peças e Acessórios"
+},
 {
 "item": "58255777072",
 "cod": "R97",
@@ -2020,6 +2039,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB37698352",
+"cod": "R01",
+"nome": "Wap Aspirador De Pó Vertical Highspeed Max Cinza/azul 1350w Cor Azul",
+"preco": 135.9,
+"de": 279.0,
+"desconto": 51,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_934030-MLA96422483181_102025-AB.jpg",
+"link": "https://meli.la/2HDpav5",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-13T17:50:38",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Casa e decoração"
+},
 {
 "item": "MLB68697596",
 "cod": "R98",
@@ -4187,5 +4225,5 @@
 "cat": "Relógios"
 }
 ],
-"n_anteriores": 1496
+"n_anteriores": 1495
 }
