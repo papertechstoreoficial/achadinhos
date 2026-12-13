@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-13T10:07:01",
+"atualizado": "2026-12-13T10:21:38",
 "horas": 24,
 "relampago": [
 {
@@ -1464,25 +1464,6 @@
 "loja": null,
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "58213102311",
-"cod": "R80",
-"nome": "Barraca Camping Acampamento 4/5 Pessoas Automatica barraca de acampamento",
-"preco": 160.55,
-"de": 599.0,
-"desconto": 73,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820m3-muh7addv18g23e",
-"link": "https://s.shopee.com.br/8po47S4IwT",
-"nota": 4.9,
-"vendas": 204,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-12T10:15:22",
-"loja": null,
-"status": "ativa",
-"cat": "Esporte"
 }
 ],
 "cupom": [],
@@ -3710,26 +3691,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Fotos e vídeos"
-},
-{
-"item": "MLB51908441",
-"cod": "R81",
-"nome": "Caminhão Dinossauro Pista Com Carrinhos Maleta Transporte Cor Azul",
-"preco": 64.9,
-"de": 309.0,
-"desconto": 78,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_983572-MLA99489106572_112025-AB.jpg",
-"link": "https://meli.la/2e7R3Mr",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-12T10:16:14",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 1463
+"n_anteriores": 1465
 }
