@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-13T09:18:41",
+"atualizado": "2026-12-13T09:35:35",
 "horas": 24,
 "relampago": [
+{
+"item": "22397659876",
+"cod": "R76",
+"nome": "Kit Gamer 5 em 1: Teclado Semi Mecânico Iluminado RGB + Mouse para Jogos + Mouse Pad + Caixa de Som",
+"preco": 93.94,
+"de": 500.0,
+"desconto": 81,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf8f48cbjjet78",
+"link": "https://s.shopee.com.br/7AfrgQPOMK",
+"nota": 4.8,
+"vendas": 104,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-13T09:33:04",
+"loja": null,
+"status": "ativa",
+"cat": "Fones e áudio"
+},
 {
 "item": "41077945952",
 "cod": "R73",
@@ -1445,30 +1464,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Esporte"
-},
-{
-"item": "52806999748",
-"cod": "R79",
-"nome": "Carrinho 4x4 Off Road Controle Remoto Recarregável USB Resistente Impacto Brinquedo Criança Menino",
-"preco": 66.96,
-"de": 200.0,
-"desconto": 67,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/sg-11134201-825ac-mthrfd7me96qfc",
-"link": "https://s.shopee.com.br/4fyV6qjgzm",
-"nota": 4.8,
-"vendas": 127,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-12T09:31:46",
-"loja": null,
-"status": "ativa",
-"cat": "Infantil"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB75732433",
+"cod": "R75",
+"nome": "Escorredor De Louça Inoxidável 2 Andares Drenagem Automática Bandeja Grande 360o Organizador Pia Com Porta Talheres Tige",
+"preco": 97.39,
+"de": 189.99,
+"desconto": 48,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_664647-MLA113791834006_072026-AB.jpg",
+"link": "https://meli.la/1ZMm4Jv",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-13T09:32:46",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "MLB45906387",
 "cod": "R74",
@@ -3672,26 +3691,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB59251129",
-"cod": "R78",
-"nome": "Aparador e Barbeador Elétrico All-in-One Série 3000 8 em 1 : Visual completo para rosto, cabelo e corpo | 60 min sem fio",
-"preco": 110.31,
-"de": 257.38,
-"desconto": 57,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_946682-MLA99987371267_112025-AB.jpg",
-"link": "https://meli.la/1U2stDt",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-12T09:30:56",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Beleza"
 }
 ],
-"n_anteriores": 1463
+"n_anteriores": 1464
 }
