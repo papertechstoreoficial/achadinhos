@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-12T23:12:40",
+"atualizado": "2026-12-12T23:30:18",
 "horas": 24,
 "relampago": [
 {
@@ -1526,6 +1526,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB4002993741",
+"cod": "R60",
+"nome": "Kit 10 Cuecas Mash Boxer Original Masculino Algodão Atacado",
+"preco": 149.99,
+"de": 483.83,
+"desconto": 68,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_948844-MLB109166314848_042026-AB-kit-10-cuecas-mash-boxer-original-masculino-algodo-atacado.jpg",
+"link": "https://meli.la/1FTqkiN",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-12T23:26:04",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Moda"
+},
 {
 "item": "53616416772",
 "cod": "R59",
@@ -3693,5 +3712,5 @@
 "cat": "Moda"
 }
 ],
-"n_anteriores": 1455
+"n_anteriores": 1454
 }
