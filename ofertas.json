@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-13T05:21:49",
+"atualizado": "2026-12-13T05:37:50",
 "horas": 24,
 "relampago": [
+{
+"item": "58206157905",
+"cod": "R67",
+"nome": "Máquina de cortar cabelo elétrica profissional masculina com visor digital, recarregável e colorida",
+"preco": 30.88,
+"de": 200.0,
+"desconto": 85,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-820lt-mlgbdaek6gateb",
+"link": "https://s.shopee.com.br/7VIhoiEsHz",
+"nota": 4.7,
+"vendas": 88,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-13T05:35:20",
+"loja": null,
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "26831733224",
 "cod": "R65",
@@ -1488,6 +1507,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB7898237028",
+"cod": "R68",
+"nome": "Tênis Vans Knu Skool Navy True White",
+"preco": 99.9,
+"de": 449.9,
+"desconto": 77,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_949538-MLB118659796676_102026-AB-tnis-vans-knu-skool-navy-true-white.jpg",
+"link": "https://meli.la/276Pz1a",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-13T05:36:00",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Moda"
+},
 {
 "item": "MLB5225236028",
 "cod": "R66",
@@ -3693,5 +3731,5 @@
 "cat": "Achados"
 }
 ],
-"n_anteriores": 1459
+"n_anteriores": 1458
 }
