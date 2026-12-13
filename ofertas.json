@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-13T15:18:10",
+"atualizado": "2026-12-13T15:34:41",
 "horas": 24,
 "relampago": [
+{
+"item": "40222242951",
+"cod": "R90",
+"nome": "Colchão Inflável King 200*180*44cm Vem Com Uma Bomba Inflável De Bateria De Lítio Embutida E Removível JOYFOX",
+"preco": 284.05,
+"de": 1299.0,
+"desconto": 78,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-820m0-moqs50icnfuu53",
+"link": "https://s.shopee.com.br/30qG6mjXsw",
+"nota": 4.8,
+"vendas": 146,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-13T15:33:01",
+"loja": null,
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "40060621130",
 "cod": "R87",
@@ -2020,6 +2039,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB68698318",
+"cod": "R89",
+"nome": "Smartphone Motorola Moto G47 5G 128GB 6.7 120Hz Câmera 50MP Bateria 5200mAh",
+"preco": 1098.0,
+"de": 2499.0,
+"desconto": 56,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_910969-MLA110956893065_042026-AB.jpg",
+"link": "https://meli.la/1spipK9",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-13T15:32:41",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Celulares"
+},
 {
 "item": "MLB6727746594",
 "cod": "R88",
@@ -4204,25 +4242,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Saúde e bem-estar"
-},
-{
-"item": "MLB5365327772",
-"cod": "R64",
-"nome": "Tênis Rbd Game Low Puma",
-"preco": 209.99,
-"de": 499.99,
-"desconto": 58,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_732930-MLB121485469199_112026-AB-tnis-rbd-game-low-puma.jpg",
-"link": "https://meli.la/2d6XydY",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-12T15:24:44",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Gamers"
 }
 ],
 "n_anteriores": 1489
