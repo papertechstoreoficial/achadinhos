@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-13T15:52:37",
+"atualizado": "2026-12-13T16:06:56",
 "horas": 24,
 "relampago": [
+{
+"item": "43461706557",
+"cod": "R91",
+"nome": "MECOLOUR Plastificadora Nova Laminadora Refiladora A4 Quente Aquecimento Rápido De 3 Minutos",
+"preco": 114.95,
+"de": 499.0,
+"desconto": 77,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-7r98o-md2w4s5jh14x0f",
+"link": "https://s.shopee.com.br/3B9jM0qNmG",
+"nota": 4.9,
+"vendas": 590,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-13T16:05:39",
+"loja": null,
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "40222242951",
 "cod": "R90",
@@ -2039,6 +2058,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB4081012173",
+"cod": "R92",
+"nome": "Kit 6 Camisetas Mais Procuradas Alpha",
+"preco": 133.9,
+"de": 299.4,
+"desconto": 55,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_947330-MLB109370482257_032026-AB-kit-6-camisetas-mais-procuradas-alpha.jpg",
+"link": "https://meli.la/1L9pzYW",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-13T16:05:57",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Moda"
+},
 {
 "item": "MLB68698318",
 "cod": "R89",
@@ -4225,5 +4263,5 @@
 "cat": "Cozinha"
 }
 ],
-"n_anteriores": 1490
+"n_anteriores": 1489
 }
