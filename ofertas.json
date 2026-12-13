@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-13T15:34:41",
+"atualizado": "2026-12-13T15:52:37",
 "horas": 24,
 "relampago": [
 {
@@ -4223,26 +4223,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB5221490621",
-"cod": "R65",
-"nome": "Creatina Monohidratada 500g Pouch - Growth Supplements Sem Sabor",
-"preco": 59.9,
-"de": 139.9,
-"desconto": 57,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_923658-MLB117765624789_092026-AB.jpg",
-"link": "https://meli.la/2eWCpnD",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-12T15:44:23",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Saúde e bem-estar"
 }
 ],
-"n_anteriores": 1489
+"n_anteriores": 1490
 }
