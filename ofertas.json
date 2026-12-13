@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-13T00:17:27",
+"atualizado": "2026-12-13T00:35:33",
 "horas": 24,
 "relampago": [
 {
@@ -1483,30 +1483,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "58218879284",
-"cod": "R66",
-"nome": "Colchão Inflável Queen Size Com Bomba Inflável De Bateria De Lítio 200*150*22cm Com Encosto Removível Para Proteção",
-"preco": 284.05,
-"de": 1999.0,
-"desconto": 86,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820lm-mtq8yd9lnh8jb5",
-"link": "https://s.shopee.com.br/8po3TblJAh",
-"nota": 4.8,
-"vendas": 163,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-12T00:34:27",
-"loja": null,
-"status": "ativa",
-"cat": "Achados"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB74962073",
+"cod": "R63",
+"nome": "Smart TV PRO LG 50'' 4K Ultra HD AI 50UN85C",
+"preco": 2254.0,
+"de": 4750.0,
+"desconto": 52,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_976988-MLA121224480752_122026-AB.jpg",
+"link": "https://meli.la/23164f1",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-13T00:33:37",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "TVs e Vídeo"
+},
 {
 "item": "MLB3240424598",
 "cod": "R62",
@@ -3672,26 +3672,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB19628776",
-"cod": "R67",
-"nome": "Lava-Louças Brastemp 8 Serviços Inox - BLF08BS",
-"preco": 1608.0,
-"de": 3500.0,
-"desconto": 54,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_820519-MLA99529786356_122025-AB.jpg",
-"link": "https://meli.la/2tcD3te",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-12T00:34:50",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 1456
+"n_anteriores": 1458
 }
