@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-13T00:01:42",
+"atualizado": "2026-12-13T00:17:27",
 "horas": 24,
 "relampago": [
 {
@@ -1507,6 +1507,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB3240424598",
+"cod": "R62",
+"nome": "Kit 9 Pares Meias Puma Algodão Sapatilha Invisível Original",
+"preco": 59.99,
+"de": 199.98,
+"desconto": 70,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_872253-MLB96642336275_102025-AB-kit-9-pares-meias-puma-algodo-sapatilha-invisivel-original.jpg",
+"link": "https://meli.la/1Grk1Dx",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-13T00:15:43",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Moda"
+},
 {
 "item": "MLB5186402308",
 "cod": "R61",
@@ -3672,25 +3691,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB75638608",
-"cod": "R65",
-"nome": "Smartphone Samsung Galaxy A27 5G 128GB 6GB, Super Amoled 6.7'', Câmera Tripla 50MP Selfie 12MP, 5000 mAh, Ip67, NFC, Dua",
-"preco": 1279.0,
-"de": 2855.0,
-"desconto": 55,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_713228-MLA113635732236_072026-AB.jpg",
-"link": "https://meli.la/13pthaS",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-12T00:10:20",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
 }
 ],
 "n_anteriores": 1456
