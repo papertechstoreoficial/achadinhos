@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-13T06:52:10",
+"atualizado": "2026-12-13T07:10:15",
 "horas": 24,
 "relampago": [
+{
+"item": "49253383279",
+"cod": "R69",
+"nome": "15/20 peças Saco de presente fosca transparente com alça, reutilizável, usado para embalar biscoitos e doces",
+"preco": 39.99,
+"de": 222.0,
+"desconto": 82,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/sg-11134201-8258t-mt0pqigrmpzb2a",
+"link": "https://s.shopee.com.br/40imKg7iYj",
+"nota": 5.0,
+"vendas": 90,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-13T07:06:03",
+"loja": null,
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "58206157905",
 "cod": "R67",
@@ -1488,6 +1507,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB81044809",
+"cod": "R70",
+"nome": "Travesseiro Ortopédico Cervical Ajustável Ergonômico de Espuma Viscoelástica Inodoro para Alívio da Pressão no Pescoço, ",
+"preco": 99.99,
+"de": 299.0,
+"desconto": 66,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_756222-MLA121224724407_112026-AB.jpg",
+"link": "https://meli.la/2NAWtBy",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-13T07:06:22",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cama mesa e banho"
+},
 {
 "item": "MLB7898237028",
 "cod": "R68",
@@ -3693,5 +3731,5 @@
 "cat": "Moda"
 }
 ],
-"n_anteriores": 1460
+"n_anteriores": 1459
 }
