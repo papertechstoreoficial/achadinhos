@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-12T23:30:18",
+"atualizado": "2026-12-12T23:47:54",
 "horas": 24,
 "relampago": [
 {
@@ -1502,30 +1502,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "23399182821",
-"cod": "R63",
-"nome": "Colchonete para Bebê conforto 100% ALGODÃO - MODELO UNIVERSAL - CORES",
-"preco": 67.19,
-"de": 99.9,
-"desconto": 33,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh6l3hdyg550bd",
-"link": "https://s.shopee.com.br/9AQtoScxsf",
-"nota": 4.9,
-"vendas": 332,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-11T23:39:43",
-"loja": null,
-"status": "ativa",
-"cat": "Infantil"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB5186402308",
+"cod": "R61",
+"nome": "Kit Com 4 Cuecas Boxer Microfibra Mash Box Sem Costura",
+"preco": 59.99,
+"de": 154.3,
+"desconto": 61,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_665902-MLB98192698656_112025-AB-kit-com-4-cuecas-boxer-microfibra-mash-box-sem-costura.jpg",
+"link": "https://meli.la/1pUNqGr",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-12T23:45:51",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Moda"
+},
 {
 "item": "MLB4002993741",
 "cod": "R60",
@@ -3691,26 +3691,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Celulares"
-},
-{
-"item": "MLB4149333934",
-"cod": "R64",
-"nome": "Tênis New Balance Flash V7 Masculino Preto Treino",
-"preco": 269.99,
-"de": 599.99,
-"desconto": 55,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_943506-MLB113459942739_062026-AB-tnis-new-balance-flash-v7-masculino-preto-treino.jpg",
-"link": "https://meli.la/2BzYstP",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-11T23:40:04",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Moda"
 }
 ],
-"n_anteriores": 1454
+"n_anteriores": 1456
 }
