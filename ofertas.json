@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-13T00:35:33",
+"atualizado": "2026-12-13T00:52:56",
 "horas": 24,
 "relampago": [
 {
@@ -1488,6 +1488,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB19765771",
+"cod": "R64",
+"nome": "Panificadora Automática Master Bread Mondial Branco 700W - NPF-54",
+"preco": 479.9,
+"de": 944.9,
+"desconto": 49,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_948787-MLA99458994524_112025-AB.jpg",
+"link": "https://meli.la/2bGXjXq",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-13T00:50:57",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB74962073",
 "cod": "R63",
