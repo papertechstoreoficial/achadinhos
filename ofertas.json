@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-14T00:07:38",
+"atualizado": "2026-12-14T00:21:46",
 "horas": 24,
 "relampago": [
 {
@@ -4641,26 +4641,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "TVs e Vídeo"
-},
-{
-"item": "MLB3240424598",
-"cod": "R62",
-"nome": "Kit 9 Pares Meias Puma Algodão Sapatilha Invisível Original",
-"preco": 59.99,
-"de": 199.98,
-"desconto": 70,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_872253-MLB96642336275_102025-AB-kit-9-pares-meias-puma-algodo-sapatilha-invisivel-original.jpg",
-"link": "https://meli.la/1Grk1Dx",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-13T00:15:43",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Moda"
 }
 ],
-"n_anteriores": 1507
+"n_anteriores": 1508
 }
