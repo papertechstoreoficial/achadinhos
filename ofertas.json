@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-14T07:26:54",
+"atualizado": "2026-12-14T07:46:08",
 "horas": 24,
 "relampago": [
+{
+"item": "58262303008",
+"cod": "R17",
+"nome": "Colchão Inflável Queen Casal com Encosto e Bomba Elétrica Embutida Cama De Campanha Suporta 300kg",
+"preco": 246.05,
+"de": 1399.0,
+"desconto": 82,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-820lq-mpc0e4ip48ar48",
+"link": "https://s.shopee.com.br/8fUdNUTDZT",
+"nota": 4.9,
+"vendas": 114,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-14T07:41:15",
+"loja": null,
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "23493895373",
 "cod": "R15",
@@ -2477,6 +2496,25 @@
 "frete": [],
 "achado": [
 {
+"item": "MLB2091285118",
+"cod": "R18",
+"nome": "Cesta De Natal Bauducco Pp",
+"preco": 65.89,
+"de": 159.9,
+"desconto": 58,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_622882-MLB118169326189_092026-AB.jpg",
+"link": "https://meli.la/1YowmAc",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-14T07:41:33",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Casa e decoração"
+},
+{
 "item": "MLB54523528",
 "cod": "R16",
 "nome": "Ventilador de Torre Hivento Silencioso 45W, Com Controle Remoto e Oscilação 70°",
@@ -4624,5 +4662,5 @@
 "cat": "Tech e informática"
 }
 ],
-"n_anteriores": 1513
+"n_anteriores": 1512
 }
