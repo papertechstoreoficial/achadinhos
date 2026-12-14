@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-14T00:21:46",
+"atualizado": "2026-12-14T00:37:45",
 "horas": 24,
 "relampago": [
 {
@@ -2477,6 +2477,25 @@
 "frete": [],
 "achado": [
 {
+"item": "MLB66722525",
+"cod": "R10",
+"nome": "Copo Térmico Stanley Everyday Tumbler 473 mL na Cor Dried Pine",
+"preco": 96.89,
+"de": 271.9,
+"desconto": 64,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_993033-MLA114542713388_082026-AB.jpg",
+"link": "https://meli.la/2A9wSHb",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-14T00:36:02",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
+{
 "item": "MLB5202903800",
 "cod": "R09",
 "nome": "Kit 4 Cueca Mash Boxer Masculina Box Algodão Macio Original",
@@ -4622,26 +4641,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB74962073",
-"cod": "R63",
-"nome": "Smart TV PRO LG 50'' 4K Ultra HD AI 50UN85C",
-"preco": 2254.0,
-"de": 4750.0,
-"desconto": 52,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_976988-MLA121224480752_122026-AB.jpg",
-"link": "https://meli.la/23164f1",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-13T00:33:37",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "TVs e Vídeo"
 }
 ],
-"n_anteriores": 1508
+"n_anteriores": 1509
 }
