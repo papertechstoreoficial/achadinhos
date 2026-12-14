@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-14T16:27:32",
+"atualizado": "2026-12-14T16:45:26",
 "horas": 24,
 "relampago": [
+{
+"item": "50002628414",
+"cod": "R84",
+"nome": "Kemei 1593 1595 Aparadores De Cabelo Profissional Barbeiro Máquina De Cortar F1-Super Motor Externo Sem Escova Corte",
+"preco": 136.8,
+"de": 364.0,
+"desconto": 62,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/cn-11134207-820l4-mhvmrpfskd8k17",
+"link": "https://s.shopee.com.br/8AYPSrJkvP",
+"nota": 4.8,
+"vendas": 83,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-14T16:41:13",
+"loja": null,
+"status": "ativa",
+"cat": "Beleza"
+},
 {
 "item": "24417083584",
 "cod": "R82",
@@ -1071,6 +1090,25 @@
 "frete": [],
 "achado": [
 {
+"item": "MLB24730243",
+"cod": "R85",
+"nome": "Cloro para Piscina Genco Multipla Ação 3 em 1 Balde 10kg",
+"preco": 208.31,
+"de": 500.0,
+"desconto": 58,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_858470-MLA111239724696_052026-AB.jpg",
+"link": "https://meli.la/21xj4hN",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-14T16:41:34",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
+{
 "item": "MLB52053098",
 "cod": "R83",
 "nome": "Samsung Galaxy Watch8 Smartwatch 40mm BT, Galaxy AI - Grafite",
@@ -1584,5 +1622,5 @@
 "cat": "Moda"
 }
 ],
-"n_anteriores": 1586
+"n_anteriores": 1588
 }
