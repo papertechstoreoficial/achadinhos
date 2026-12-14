@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-14T15:04:37",
+"atualizado": "2026-12-14T15:06:55",
 "horas": 24,
 "relampago": [
+{
+"item": "17056622526",
+"cod": "R79",
+"nome": "Fadvan 10PCS YY eyelashes Extensão De Cílios Postiços Em Formato De Premium Maquiagem Y shape 8-15",
+"preco": 111.52,
+"de": 547.13,
+"desconto": 80,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/cn-11134207-7ras8-md42zzc8ljzd31",
+"link": "https://s.shopee.com.br/AKcuypbcar",
+"nota": 4.9,
+"vendas": 967,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-14T15:05:16",
+"loja": null,
+"status": "ativa",
+"cat": "Beleza"
+},
 {
 "item": "51212554668",
 "cod": "R76",
@@ -1013,6 +1032,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB37698352",
+"cod": "R78",
+"nome": "Wap Aspirador De Pó Vertical Highspeed Max Cinza/azul 1350w Cor Azul",
+"preco": 135.9,
+"de": 279.0,
+"desconto": 51,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_934030-MLA96422483181_102025-AB.jpg",
+"link": "https://meli.la/2HDpav5",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-14T15:04:59",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Casa e decoração"
+},
 {
 "item": "MLB60082375",
 "cod": "R77",
