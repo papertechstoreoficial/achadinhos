@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-14T09:56:05",
+"atualizado": "2026-12-14T10:13:29",
 "horas": 24,
 "relampago": [
 {
@@ -2490,25 +2490,6 @@
 "loja": null,
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "23198986851",
-"cod": "R77",
-"nome": "Escova Pet Secadora Elétrica para Secar e Remover Pelos de Gato e Cachorro Envio Rápido 110V",
-"preco": 43.99,
-"de": 200.0,
-"desconto": 78,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/sg-11134201-824im-mfkaemy8ehhp10",
-"link": "https://s.shopee.com.br/8fUc4vf4n7",
-"nota": 4.9,
-"vendas": 973,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-13T10:05:41",
-"loja": null,
-"status": "ativa",
-"cat": "Pet"
 }
 ],
 "cupom": [],
@@ -4641,26 +4622,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Beleza"
-},
-{
-"item": "MLB15532115",
-"cod": "R78",
-"nome": "Panela De Arroz Mondial Fast Rice 5 Premium Npe-08-5x Preto 220v",
-"preco": 129.2,
-"de": 244.9,
-"desconto": 47,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_898716-MLA97390384536_112025-AB.jpg",
-"link": "https://meli.la/2yUVZfx",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-13T10:06:00",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Cozinha"
 }
 ],
-"n_anteriores": 1514
+"n_anteriores": 1516
 }
