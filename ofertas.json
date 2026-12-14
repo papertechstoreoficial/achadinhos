@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-14T17:53:39",
+"atualizado": "2026-12-14T18:13:01",
 "horas": 24,
 "relampago": [
 {
@@ -1147,6 +1147,63 @@
 "frete": [],
 "achado": [
 {
+"item": "MLB54523528",
+"cod": "R94",
+"nome": "Ventilador de Torre Hivento Silencioso 45W, Com Controle Remoto e Oscilação 70°",
+"preco": 281.2,
+"de": 760.0,
+"desconto": 63,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_812573-MLA117943793331_092026-AB.jpg",
+"link": "https://meli.la/1eUL92V",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-14T18:08:09",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Casa e decoração"
+},
+{
+"item": "22698377160",
+"cod": "R93",
+"nome": "Kit 10 Petisqueira Barquinha Canoa Petiscos Churrasco Festa Frios Para Servir Amendoim Caldo Branca",
+"preco": 19.96,
+"de": 117.41,
+"desconto": 83,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg45udk2lyio40",
+"link": "https://s.shopee.com.br/7fcARTliCd",
+"nota": 4.8,
+"vendas": 23364,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-14T18:06:17",
+"loja": null,
+"status": "ativa",
+"cat": "Achados"
+},
+{
+"item": "22892833180",
+"cod": "R92",
+"nome": "40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas para Reparo de Carros / Conjuntos de Chaves",
+"preco": 29.9,
+"de": 90.61,
+"desconto": 67,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-820l9-mqt86n8incape7",
+"link": "https://s.shopee.com.br/8AYR2L6wRB",
+"nota": 4.8,
+"vendas": 16292,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-14T18:06:00",
+"loja": null,
+"status": "ativa",
+"cat": "AUTO - Peças e Acessórios"
+},
+{
 "item": "MLB5225236028",
 "cod": "R91",
 "nome": "Opk Relógio Masculino Original Prata À Prova D'água 6010",
@@ -1736,5 +1793,5 @@
 "cat": "Moda"
 }
 ],
-"n_anteriores": 1589
+"n_anteriores": 1595
 }
