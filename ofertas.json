@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-14T08:52:00",
+"atualizado": "2026-12-14T09:07:24",
 "horas": 24,
 "relampago": [
+{
+"item": "58204513889",
+"cod": "R22",
+"nome": "Nobreak Portátil AITEK ANB-036 10400mAh - 36W para Roteadores e Câmeras",
+"preco": 166.91,
+"de": 720.0,
+"desconto": 77,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-81zu7-mktnhga7gsn7ee",
+"link": "https://s.shopee.com.br/5qAVf0bh4b",
+"nota": 4.9,
+"vendas": 140,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-14T09:06:02",
+"loja": null,
+"status": "ativa",
+"cat": "Fotos e vídeos"
+},
 {
 "item": "17056622526",
 "cod": "R19",
@@ -2490,30 +2509,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Fones e áudio"
-},
-{
-"item": "41077945952",
-"cod": "R73",
-"nome": "Luva De Mão De Pacificação Automática-Auxílio Para Dormir De Bebê 0-3 Crianças-Brinquedo Calmante Bebês-Palma Com Contro",
-"preco": 43.79,
-"de": 228.45,
-"desconto": 81,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/cn-11134207-820l4-mvb5h3la2lmwc8",
-"link": "https://s.shopee.com.br/2qWsTsMzdN",
-"nota": 4.8,
-"vendas": 248,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-13T08:55:48",
-"loja": null,
-"status": "ativa",
-"cat": "Esporte"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB70041765",
+"cod": "R21",
+"nome": "Frigideira Profissional 24 cm de Cerâmica Premium Grande Antiaderente com Fundo Triplo Cabo Antitérmico de Baquelite Sof",
+"preco": 49.99,
+"de": 121.37,
+"desconto": 58,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_637830-MLA111944885957_052026-AB.jpg",
+"link": "https://meli.la/27eDkBD",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-14T09:05:45",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "MLB22898174",
 "cod": "R20",
@@ -4641,26 +4660,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB45906387",
-"cod": "R74",
-"nome": "Câmera Wi-fi Full Hd Intelbras Im7+ Zoom Full Color Cor Branco",
-"preco": 390.0,
-"de": 754.9,
-"desconto": 48,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_760361-MLA99511425212_112025-AB.jpg",
-"link": "https://meli.la/1zB9akr",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-13T08:57:22",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Fotos e vídeos"
 }
 ],
-"n_anteriores": 1513
+"n_anteriores": 1514
 }
