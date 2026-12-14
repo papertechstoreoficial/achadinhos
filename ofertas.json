@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-14T15:46:51",
+"atualizado": "2026-12-14T16:11:14",
 "horas": 24,
 "relampago": [
+{
+"item": "24417083584",
+"cod": "R82",
+"nome": "NIBOSI Relógio Masculino De Moda Simples De Quartzo Luminoso À Prova D'água 2632",
+"preco": 55.88,
+"de": 159.0,
+"desconto": 65,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/cn-11134207-7r98o-lsl0vf5992ot81",
+"link": "https://s.shopee.com.br/9fNEMu7mDM",
+"nota": 4.9,
+"vendas": 229,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-14T16:08:18",
+"loja": null,
+"status": "ativa",
+"cat": "Relógios"
+},
 {
 "item": "21294309199",
 "cod": "R81",
@@ -1052,6 +1071,25 @@
 "frete": [],
 "achado": [
 {
+"item": "MLB52053098",
+"cod": "R83",
+"nome": "Samsung Galaxy Watch8 Smartwatch 40mm BT, Galaxy AI - Grafite",
+"preco": 1079.0,
+"de": 2707.0,
+"desconto": 60,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_783024-MLA110125232386_042026-AB.jpg",
+"link": "https://meli.la/2Shwz9j",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-14T16:08:39",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Relógios"
+},
+{
 "item": "MLB4112461965",
 "cod": "R80",
 "nome": "Calça Jeans Feminina Wide Leg Reta Cintura Alta",
@@ -1546,5 +1584,5 @@
 "cat": "Moda"
 }
 ],
-"n_anteriores": 1584
+"n_anteriores": 1586
 }
