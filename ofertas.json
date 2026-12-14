@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-13T23:16:58",
+"atualizado": "2026-12-13T23:34:51",
 "horas": 24,
 "relampago": [
 {
@@ -2439,6 +2439,25 @@
 "frete": [],
 "achado": [
 {
+"item": "MLB63279922",
+"cod": "R04",
+"nome": "Fechadura Digital De Sobrepor Fr 101 V Preta Intelbras",
+"preco": 192.0,
+"de": 309.9,
+"desconto": 38,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_916058-MLA109588424588_042026-AB.jpg",
+"link": "https://meli.la/1uQYpd9",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-13T23:30:46",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
+{
 "item": "23693727464",
 "cod": "R03",
 "nome": "Coqueiro artificial de 60/80/120CM de altura e 12/18/24 folhas, o coqueiro artificial traz estilo tropical para sua deco",
@@ -4562,25 +4581,6 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-12T23:45:51",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Moda"
-},
-{
-"item": "MLB4002993741",
-"cod": "R60",
-"nome": "Kit 10 Cuecas Mash Boxer Original Masculino Algodão Atacado",
-"preco": 149.99,
-"de": 483.83,
-"desconto": 68,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_948844-MLB109166314848_042026-AB-kit-10-cuecas-mash-boxer-original-masculino-algodo-atacado.jpg",
-"link": "https://meli.la/1FTqkiN",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-12T23:26:04",
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Moda"
