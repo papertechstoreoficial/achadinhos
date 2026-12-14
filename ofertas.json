@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-14T10:13:29",
+"atualizado": "2026-12-14T10:31:06",
 "horas": 24,
 "relampago": [
+{
+"item": "58212664022",
+"cod": "R25",
+"nome": "Máquina de Cortar Cabelo Profissional HWN-LT909 Recarregável com Pentes USB-C Visor LED",
+"preco": 34.99,
+"de": 120.0,
+"desconto": 71,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-820li-mpkmbtv9s00309",
+"link": "https://s.shopee.com.br/115Ce9Nv4q",
+"nota": 4.8,
+"vendas": 663,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-14T10:25:51",
+"loja": null,
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "58213102311",
 "cod": "R24",
@@ -4624,5 +4643,5 @@
 "cat": "Beleza"
 }
 ],
-"n_anteriores": 1516
+"n_anteriores": 1515
 }
