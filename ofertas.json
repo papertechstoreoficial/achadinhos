@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-14T15:23:56",
+"atualizado": "2026-12-14T15:46:51",
 "horas": 24,
 "relampago": [
+{
+"item": "21294309199",
+"cod": "R81",
+"nome": "10 pcs FADVAN 5D W Pestanas Extensão De Atacado",
+"preco": 190.95,
+"de": 593.9,
+"desconto": 68,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/cn-11134207-7ras8-mauxy2u1g8u161",
+"link": "https://s.shopee.com.br/5Auns4JR2g",
+"nota": 4.8,
+"vendas": 1560,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-14T15:44:00",
+"loja": null,
+"status": "ativa",
+"cat": "Tech e informática"
+},
 {
 "item": "17056622526",
 "cod": "R79",
@@ -1033,6 +1052,25 @@
 "frete": [],
 "achado": [
 {
+"item": "MLB4112461965",
+"cod": "R80",
+"nome": "Calça Jeans Feminina Wide Leg Reta Cintura Alta",
+"preco": 49.99,
+"de": 129.9,
+"desconto": 61,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_652768-MLB121375026293_112026-AB-calca-jeans-feminina-wide-leg-reta-cintura-alta.jpg",
+"link": "https://meli.la/1SgBuBq",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-14T15:43:32",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Moda"
+},
+{
 "item": "MLB37698352",
 "cod": "R78",
 "nome": "Wap Aspirador De Pó Vertical Highspeed Max Cinza/azul 1350w Cor Azul",
@@ -1508,5 +1546,5 @@
 "cat": "Moda"
 }
 ],
-"n_anteriores": 1583
+"n_anteriores": 1584
 }
