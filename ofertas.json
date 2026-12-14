@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-14T17:36:12",
+"atualizado": "2026-12-14T17:53:39",
 "horas": 24,
 "relampago": [
+{
+"item": "27864130569",
+"cod": "R90",
+"nome": "10 Peças Fadvan Lashes Real 6D W Extensões De Cílios Preço De Atacado Do Fabricante",
+"preco": 209.1,
+"de": 479.6,
+"desconto": 56,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/cn-11134211-7ras8-m62b2qnkvpjlef",
+"link": "https://s.shopee.com.br/115GU9tkrp",
+"nota": 4.9,
+"vendas": 104,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-14T17:50:43",
+"loja": null,
+"status": "ativa",
+"cat": "Beleza"
+},
 {
 "item": "54553106324",
 "cod": "R88",
@@ -1127,6 +1146,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB5225236028",
+"cod": "R91",
+"nome": "Opk Relógio Masculino Original Prata À Prova D'água 6010",
+"preco": 73.14,
+"de": 240.0,
+"desconto": 69,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_907844-MLB82669186517_022025-AB-opk-relogio-masculino-original-prata-prova-dagua-6010.jpg",
+"link": "https://meli.la/1PaSrJi",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-14T17:51:26",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Relógios"
+},
 {
 "item": "MLB10923645",
 "cod": "R89",
