@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-14T08:16:03",
+"atualizado": "2026-12-14T08:35:14",
 "horas": 24,
 "relampago": [
+{
+"item": "17056622526",
+"cod": "R19",
+"nome": "Fadvan 10PCS YY eyelashes Extensão De Cílios Postiços Em Formato De Premium Maquiagem Y shape 8-15",
+"preco": 111.52,
+"de": 547.13,
+"desconto": 80,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/cn-11134207-7ras8-md42zzc8ljzd31",
+"link": "https://s.shopee.com.br/AKcuypbcar",
+"nota": 4.9,
+"vendas": 967,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-14T08:30:47",
+"loja": null,
+"status": "ativa",
+"cat": "Beleza"
+},
 {
 "item": "58262303008",
 "cod": "R17",
@@ -2496,6 +2515,25 @@
 "frete": [],
 "achado": [
 {
+"item": "MLB22898174",
+"cod": "R20",
+"nome": "Relógio Masculino Saint Germain Murray Full Black de Couro Sintético Preto",
+"preco": 104.0,
+"de": 246.79,
+"desconto": 57,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_992537-MLA119509432640_112026-AB.jpg",
+"link": "https://meli.la/26Pru7S",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-14T08:31:25",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Relógios"
+},
+{
 "item": "MLB2091285118",
 "cod": "R18",
 "nome": "Cesta De Natal Bauducco Pp",
@@ -4624,5 +4662,5 @@
 "cat": "Fotos e vídeos"
 }
 ],
-"n_anteriores": 1514
+"n_anteriores": 1513
 }
