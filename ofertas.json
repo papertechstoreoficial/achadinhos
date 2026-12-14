@@ -1,7 +1,83 @@
 {
-"atualizado": "2026-12-14T18:48:50",
+"atualizado": "2026-12-14T19:14:23",
 "horas": 24,
 "relampago": [
+{
+"item": "19499311893",
+"cod": "R14",
+"nome": "SHINY DIARY Mochila Feminina Bolsa de Ombro Casual Elegante para Trabalho Faculdade e Viagem",
+"preco": 82.87,
+"de": 168.0,
+"desconto": 51,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/cn-11134207-820l4-mvr6stube493d3",
+"link": "https://s.shopee.com.br/4B2ILGpVxG",
+"nota": 4.9,
+"vendas": 104,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-14T19:07:47",
+"loja": null,
+"status": "ativa",
+"cat": "Organização e bolsas"
+},
+{
+"item": "58267380520",
+"cod": "R13",
+"nome": "Escova Elétrica a Vapor 3 em 1 para Cabelo com Nano Névoa, Luz Vermelha e Função Desembaraçante para Cuidados Capilares",
+"preco": 34.59,
+"de": 69.99,
+"desconto": 51,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-820ma-msle4q9lbtol18",
+"link": "https://s.shopee.com.br/3qPRwdHzQI",
+"nota": 4.5,
+"vendas": 2516,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-14T19:07:24",
+"loja": null,
+"status": "ativa",
+"cat": "Achados"
+},
+{
+"item": "58262387784",
+"cod": "R12",
+"nome": "Tênis O2x Feminino Esportivo Confortável Leve Treino Caminhada Fitness",
+"preco": 47.5,
+"de": 99.9,
+"desconto": 52,
+"origem": "relampago",
+"img": "https://down-br.img.susercontent.com/file/id-11134258-81ztc-me3yjy0bgg02c5",
+"link": "https://s.shopee.com.br/3g61kHXRrO",
+"nota": 4.9,
+"vendas": 2013,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-14T19:06:46",
+"loja": null,
+"status": "ativa",
+"cat": "Moda"
+},
+{
+"item": "23299183734",
+"cod": "R11",
+"nome": "Bomba de leite elétrica de dupla sucção Portátil Dupla Elétrica Mãos-Livres Função de LCD",
+"preco": 57.9,
+"de": 120.0,
+"desconto": 52,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/sg-11134201-8227l-mhitokwzzg9010",
+"link": "https://s.shopee.com.br/9KkOUfPoVg",
+"nota": 4.8,
+"vendas": 497,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-14T19:06:21",
+"loja": null,
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "58252137124",
 "cod": "R07",
@@ -1299,6 +1375,25 @@
 "frete": [],
 "achado": [
 {
+"item": "MLB21961481",
+"cod": "R10",
+"nome": "Ômega 3 Omegafor Plus 240 Cápsulas Óleo de peixe - Vitafor",
+"preco": 213.99,
+"de": 416.0,
+"desconto": 48,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_833529-MLA99522251584_122025-AB.jpg",
+"link": "https://meli.la/1WmEwui",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-14T19:05:56",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
+{
 "item": "58203263616",
 "cod": "R09",
 "nome": "Headset Gamer 7.1 Surround Rgb Delta-f7140 Com Microfone Para Pc E Console",
@@ -2059,5 +2154,5 @@
 "cat": "Moda"
 }
 ],
-"n_anteriores": 1596
+"n_anteriores": 1600
 }
