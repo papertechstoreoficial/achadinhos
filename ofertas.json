@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-14T00:37:45",
+"atualizado": "2026-12-14T00:53:08",
 "horas": 24,
 "relampago": [
+{
+"item": "23397325047",
+"cod": "R11",
+"nome": "Boneca Reborn Recem Nascida Bebe Realista 100% Silicone Linda",
+"preco": 73.9,
+"de": 179.99,
+"desconto": 59,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-820md-mng2ls08e0w2c1",
+"link": "https://s.shopee.com.br/2BHCkH0pN0",
+"nota": 4.7,
+"vendas": 1484,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-14T00:50:58",
+"loja": null,
+"status": "ativa",
+"cat": "Infantil"
+},
 {
 "item": "58257506478",
 "cod": "R06",
@@ -2477,6 +2496,25 @@
 "frete": [],
 "achado": [
 {
+"item": "MLB65319818",
+"cod": "R12",
+"nome": "Smartphone Motorola Moto G67 5g - 128gb 4gb Ram + 8gb Ram Boost, Camera 50mp Sony Lytia 600, Tela 1.5k Extreme Amoled 12",
+"preco": 1198.0,
+"de": 2699.0,
+"desconto": 55,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_635893-MLA106048486992_022026-AB.jpg",
+"link": "https://meli.la/1BVp1iq",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-14T00:51:16",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Celulares"
+},
+{
 "item": "MLB66722525",
 "cod": "R10",
 "nome": "Copo Térmico Stanley Everyday Tumbler 473 mL na Cor Dried Pine",
@@ -4622,25 +4660,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Relógios"
-},
-{
-"item": "MLB19765771",
-"cod": "R64",
-"nome": "Panificadora Automática Master Bread Mondial Branco 700W - NPF-54",
-"preco": 479.9,
-"de": 944.9,
-"desconto": 49,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_948787-MLA99458994524_112025-AB.jpg",
-"link": "https://meli.la/2bGXjXq",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-13T00:50:57",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
 "n_anteriores": 1509
