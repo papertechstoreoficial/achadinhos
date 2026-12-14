@@ -48,6 +48,7 @@ main{padding:18px 0 40px}
 .hbig .im::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--nav),rgba(20,33,61,0) 22%);z-index:1}
 .cta{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;background:var(--ouro);color:#14213D;padding:12px 20px;border-radius:10px;font-weight:800;border:0}
 .hmini{display:flex;flex-direction:column;gap:16px}
+.hero.semhero{grid-template-columns:1fr}.semhero .hbig{display:none!important}.semhero .hmini{flex-direction:row}
 .mini{flex:1;border-radius:18px;padding:18px;display:flex;gap:12px;align-items:center;border:0;text-align:left;width:100%}
 .mini b{font-size:17px;display:block}.mini p{margin:4px 0 0;font-size:13px;color:var(--ink2)}.mini span.sel{display:inline-block;margin-top:8px;font-weight:800;font-size:13.5px}
 .mini img{width:104px;height:104px;object-fit:cover;border-radius:12px;flex:none;background:#fff}
@@ -257,7 +258,7 @@ body,header.top,.card,.bloco,aside.fil,.barra,footer,.tab,.vant div,.tk{transiti
 <main class="wrap" id="inicio">
   <!-- ===== HOME (modelos 1 + 2) ===== -->
   <div class="home">
-    <section class="hero"><div class="hbig" id="hero"></div><div class="hmini" id="hmini"></div></section>
+    <section class="hero semhero"><div class="hbig" id="hero" hidden></div><div class="hmini" id="hmini"></div></section>
     <section class="vant" aria-label="Vantagens">
       <div><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg><span><b>Frete grátis</b>em muitos produtos</span></div>
       <div><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 2l7 4v6c0 5-3 8-7 10-4-2-7-5-7-10V6z"/></svg><span><b>Compra segura</b>na própria loja</span></div>
