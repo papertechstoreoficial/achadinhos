@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-13T23:52:56",
+"atualizado": "2026-12-14T00:07:38",
 "horas": 24,
 "relampago": [
 {
@@ -2476,6 +2476,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB5202903800",
+"cod": "R09",
+"nome": "Kit 4 Cueca Mash Boxer Masculina Box Algodão Macio Original",
+"preco": 63.9,
+"de": 179.07,
+"desconto": 64,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_834274-MLB116857892015_082026-AB-kit-4-cueca-mash-boxer-masculina-box-algodo-macio-original.jpg",
+"link": "https://meli.la/2nCzp86",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-14T00:05:43",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Moda"
+},
 {
 "item": "MLB3756911067",
 "cod": "R08",
