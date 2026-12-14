@@ -138,7 +138,7 @@ aside.fil{flex:0 0 270px;background:var(--card);border:1px solid var(--line);bor
 .btnFil{display:none}
 .rgrade{grid-template-columns:repeat(4,minmax(0,1fr))}
 .dica{font-size:13.5px;color:var(--ink2);margin:0 0 12px}.dica button{border:0;background:#FDE68A;border-radius:6px;padding:2px 6px;font-weight:700}
-.mais{display:block;margin:18px auto 0;border:1px solid var(--nav);background:var(--card);color:var(--link);font-weight:800;padding:12px 34px;border-radius:10px}
+.mais[hidden]{display:none}.mais{display:block;margin:18px auto 0;border:1px solid var(--nav);background:var(--card);color:var(--link);font-weight:800;padding:12px 34px;border-radius:10px}
 .vazio{background:var(--card);border-radius:14px;padding:30px;text-align:center;color:var(--ink2)}.vazio .pills{justify-content:center;margin-top:12px}
 .pedir{background:var(--nav);color:#fff;border-radius:var(--r);padding:20px;display:flex;flex-direction:column;gap:10px;justify-content:center}
 .pedir b{font-size:17px;line-height:1.3}.pedir span{font-size:13px;opacity:.85}.pedir a{background:#1BAF7A;border-radius:10px;padding:11px;text-align:center;font-weight:800}
@@ -504,7 +504,7 @@ function render(manterFiltros){const r=ativo();if(S.q&&!ANT_OK)carregarAnteriore
   L.sort((a,b)=>(a._g-b._g)||((a.status==='encerrada')-(b.status==='encerrada'))||fn(a,b));
   if(!manterFiltros||!document.activeElement||!document.activeElement.dataset||!document.activeElement.dataset.p)$('filtros').innerHTML=filtrosHTML();
   const ate=POR_PAG+mostrar;$('grade').innerHTML=L.slice(0,ate).map(card).join('')+(S.cat===AUTOCAT&&L.length&&L.length<=ate?`<div class="pedir"><b>Não achou a peça do seu carro?</b><span>Fale com a PaperTech no Grupo VIP e a gente garimpa para você.</span><a href="${esc(vipUrl())}" target="_blank" rel="noopener">Pedir no WhatsApp</a></div>`:'');
-  const resto=L.length-ate;$('mais').hidden=resto<=0;$('mais').textContent=`Ver mais (${resto})`;
+  const resto=Math.max(0,L.length-ate);$('mais').hidden=resto<=0;$('mais').textContent=`Ver mais (${resto})`;   // 14/12: sem mais produtos o botão some (antes mostrava número negativo)
   $('vazio').hidden=!!L.length;if(!L.length)$('sug').innerHTML=(BUSCA.sugestao?[BUSCA.sugestao]:[]).concat(CATS.slice(0,5)).map(t=>`<button class="pill" type="button" data-s="${esc(t)}">${esc(t)}</button>`).join('');
   const partes=[];if(S.cat)partes.push(S.cat);if(S.marca)partes.push(S.marca);if(S.modelo)partes.push(S.modelo);
   $('titulo').textContent=S.q?`Resultados para “${S.q}”`:S.modelo?`${S.tipo===OLEO?'Óleos e fluidos':'Peças e acessórios'} para ${S.marca} ${S.modelo}`:S.tipo&&S.cat===AUTOCAT&&!S.marca?S.tipo:S.ok?TIT[S.ok]:S.cat||(S.loja?'Achadinhos '+LOJAS[S.loja]:'Achadinhos');
