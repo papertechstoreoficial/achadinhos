@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-14T09:34:43",
+"atualizado": "2026-12-14T09:56:05",
 "horas": 24,
 "relampago": [
+{
+"item": "58213102311",
+"cod": "R24",
+"nome": "Barraca Camping Acampamento 4/5 Pessoas Automatica barraca de acampamento",
+"preco": 170.05,
+"de": 599.0,
+"desconto": 72,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-820m3-muh7addv18g23e",
+"link": "https://s.shopee.com.br/8po47S4IwT",
+"nota": 4.9,
+"vendas": 198,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-14T09:52:02",
+"loja": null,
+"status": "ativa",
+"cat": "Esporte"
+},
 {
 "item": "58204513889",
 "cod": "R22",
@@ -2496,6 +2515,25 @@
 "frete": [],
 "achado": [
 {
+"item": "MLB60082375",
+"cod": "R23",
+"nome": "Kit 2 Câmeras de Segurança Woosh A28B Full HD Dupla Lente com Visão Noturna Colorida",
+"preco": 242.4,
+"de": 500.0,
+"desconto": 51,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_684399-MLA113374355923_062026-AB.jpg",
+"link": "https://meli.la/2F4oViQ",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-14T09:50:46",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Fotos e vídeos"
+},
+{
 "item": "MLB70041765",
 "cod": "R21",
 "nome": "Frigideira Profissional 24 cm de Cerâmica Premium Grande Antiaderente com Fundo Triplo Cabo Antitérmico de Baquelite Sof",
@@ -4624,5 +4662,5 @@
 "cat": "Cozinha"
 }
 ],
-"n_anteriores": 1516
+"n_anteriores": 1514
 }
