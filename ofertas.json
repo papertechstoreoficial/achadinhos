@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-14T23:53:05",
+"atualizado": "2026-12-15T00:09:01",
 "horas": 24,
 "relampago": [
 {
@@ -2001,6 +2001,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB5386365271",
+"cod": "R89",
+"nome": "Esteira Ergométrica Elétrica Dobrável Residencial Cardio Preto 127v",
+"preco": 616.99,
+"de": 1299.0,
+"desconto": 52,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_769957-MLB118295932344_102026-AB.jpg",
+"link": "https://meli.la/1GU7KxJ",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-15T00:06:11",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB5003197912",
 "cod": "R88",
