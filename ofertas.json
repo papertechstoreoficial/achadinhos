@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-15T16:22:33",
+"atualizado": "2026-12-15T16:36:28",
 "horas": 24,
 "relampago": [
+{
+"item": "21698313724",
+"cod": "R86",
+"nome": "Tapete Higiênico Pet Alta Absorção Cachorro 80x60 30 Un",
+"preco": 49.4,
+"de": 99.99,
+"desconto": 51,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-820l9-mt9wnnj8zzsx19",
+"link": "https://s.shopee.com.br/8KrpIeXTrS",
+"nota": 4.9,
+"vendas": 494,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-15T16:33:42",
+"loja": null,
+"status": "ativa",
+"cat": "Pet"
+},
 {
 "item": "27393044417",
 "cod": "R83",
@@ -1887,6 +1906,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB17360828",
+"cod": "R87",
+"nome": "Whisky Escocês 12 Anos 1 Litro Chivas Regal",
+"preco": 99.9,
+"de": 178.9,
+"desconto": 44,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_948403-MLA114081080692_072026-AB.jpg",
+"link": "https://meli.la/2Lw5XXb",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-15T16:34:02",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB63335606",
 "cod": "R85",
@@ -3807,5 +3845,5 @@
 "cat": "Achados"
 }
 ],
-"n_anteriores": 1639
+"n_anteriores": 1638
 }
