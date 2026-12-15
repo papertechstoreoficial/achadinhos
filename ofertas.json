@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-15T19:33:06",
+"atualizado": "2026-12-15T19:44:37",
 "horas": 24,
 "relampago": [
 {
@@ -1564,6 +1564,63 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB45352729",
+"cod": "R07",
+"nome": "Tablet Infantil Positivo Vision Tab 7 Minions - Octa-Core 3GB RAM 64GB Armazenamento, Tela 7\" IPS, Bateria 3100mAh, Andr",
+"preco": 467.1,
+"de": 792.06,
+"desconto": 41,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_976627-MLA117006971314_102026-AB.jpg",
+"link": "https://meli.la/2CBgnnr",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-15T19:40:24",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Tech e informática"
+},
+{
+"item": "22099046331",
+"cod": "R06",
+"nome": "1/2 Peças Suporte de Canto e Reta Porta Shampoo Prateleira Para Banheiro Organizador com Adesivo",
+"preco": 11.45,
+"de": 42.41,
+"desconto": 73,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfvb2gx4p34791",
+"link": "https://s.shopee.com.br/4B2JyHGdzy",
+"nota": 4.7,
+"vendas": 23113,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-15T19:38:35",
+"loja": null,
+"status": "ativa",
+"cat": "Beleza"
+},
+{
+"item": "21598077638",
+"cod": "R05",
+"nome": "KIT De 100 á 300 Tampas De Plástico Descartável Para Alimento Com 100 Ate 300 Unidades",
+"preco": 8.99,
+"de": 25.69,
+"desconto": 65,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-820m9-mqxhlznhjvnq4b",
+"link": "https://s.shopee.com.br/70MVLPh4hk",
+"nota": 4.4,
+"vendas": 74345,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-15T19:38:06",
+"loja": null,
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB47251829",
 "cod": "R04",
@@ -3408,5 +3465,5 @@
 "cat": "Celulares"
 }
 ],
-"n_anteriores": 1669
+"n_anteriores": 1667
 }
