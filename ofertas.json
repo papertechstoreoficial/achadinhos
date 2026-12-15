@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-15T10:24:07",
+"atualizado": "2026-12-15T10:38:59",
 "horas": 24,
 "relampago": [
+{
+"item": "58208874836",
+"cod": "R08",
+"nome": "Cadeira de Escritório Ergonômica Com Apoio Lombar e Apoio de Cabeça Cinza com estofado de mesh",
+"preco": 388.55,
+"de": 1200.0,
+"desconto": 68,
+"origem": "relampago",
+"img": "https://down-br.img.susercontent.com/file/id-11134258-81ztc-me3yjy0bgg02c5",
+"link": "https://s.shopee.com.br/70MUkKuCEq",
+"nota": 4.9,
+"vendas": 337,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-15T10:37:40",
+"loja": null,
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "58255934443",
 "cod": "R05",
@@ -2135,6 +2154,25 @@
 "frete": [],
 "achado": [
 {
+"item": "MLB2124293289",
+"cod": "R07",
+"nome": "Kit Hidrabene K-glass Sérum Completo Tratamento Facial",
+"preco": 268.99,
+"de": 895.9,
+"desconto": 69,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_769268-MLB122211069577_112026-AB.jpg",
+"link": "https://meli.la/2bgEmjS",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-15T10:37:18",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Beleza"
+},
+{
 "item": "MLB26454796",
 "cod": "R06",
 "nome": "Whey Protein Concentrado 100% 900g Refil Dark Lab Sabor Morango",
@@ -3883,5 +3921,5 @@
 "cat": "Moda"
 }
 ],
-"n_anteriores": 1606
+"n_anteriores": 1605
 }
