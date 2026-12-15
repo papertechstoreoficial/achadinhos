@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-14T23:17:19",
+"atualizado": "2026-12-14T23:37:45",
 "horas": 24,
 "relampago": [
 {
@@ -2002,6 +2002,25 @@
 "frete": [],
 "achado": [
 {
+"item": "MLB75083898",
+"cod": "R87",
+"nome": "Bicicleta Spinning Sagatini Bike Premium, de Aço Reforçado, para Treino Cardio em Casa",
+"preco": 438.35,
+"de": 1347.0,
+"desconto": 67,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_838058-MLA118848000637_102026-AB.jpg",
+"link": "https://meli.la/2j7uWDj",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-14T23:32:21",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Esporte"
+},
+{
 "item": "MLB4690602941",
 "cod": "R86",
 "nome": "Tênis Masculino Asics Revelation Academia Treino macio + off",
@@ -3522,5 +3541,5 @@
 "cat": "Moda"
 }
 ],
-"n_anteriores": 1604
+"n_anteriores": 1605
 }
