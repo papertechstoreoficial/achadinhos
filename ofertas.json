@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-15T00:22:05",
+"atualizado": "2026-12-15T00:39:10",
 "horas": 24,
 "relampago": [
 {
@@ -2001,6 +2001,44 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB20800538",
+"cod": "R91",
+"nome": "Monitor AOC E970SWHNL de 18.5\" com LED HD e HDMI",
+"preco": 299.0,
+"de": 599.0,
+"desconto": 50,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_909837-MLA120441319265_102026-AB.jpg",
+"link": "https://meli.la/2SCmB9y",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-15T00:35:46",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Tech e informática"
+},
+{
+"item": "22394343234",
+"cod": "R90",
+"nome": "Kit 4 Rolos de Sacos de Lixo 10L – 160 Unidades | Neutraliza Odores | Ideal para Pia e Banheiro",
+"preco": 26.99,
+"de": 69.21,
+"desconto": 61,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh5k70jhwveo39",
+"link": "https://s.shopee.com.br/1W1XWs3itG",
+"nota": 4.9,
+"vendas": 19135,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-15T00:35:25",
+"loja": null,
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB5386365271",
 "cod": "R89",
