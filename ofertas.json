@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-15T15:01:20",
+"atualizado": "2026-12-15T15:15:57",
 "horas": 24,
 "relampago": [
+{
+"item": "22697099204",
+"cod": "R81",
+"nome": "Kit Com 5 Camisetas Masculinas Básicas Slim Hering",
+"preco": 152.91,
+"de": 249.99,
+"desconto": 39,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-7r98o-ma08oe6ticzd8a",
+"link": "https://s.shopee.com.br/qlrhzCzp1",
+"nota": 4.9,
+"vendas": 362,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-15T15:14:03",
+"loja": null,
+"status": "ativa",
+"cat": "Moda"
+},
 {
 "item": "45862904320",
 "cod": "R79",
@@ -1882,30 +1901,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Tech e informática"
-},
-{
-"item": "17056622526",
-"cod": "R79",
-"nome": "Fadvan 10PCS YY eyelashes Extensão De Cílios Postiços Em Formato De Premium Maquiagem Y shape 8-15",
-"preco": 111.52,
-"de": 547.13,
-"desconto": 80,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/cn-11134207-7ras8-md42zzc8ljzd31",
-"link": "https://s.shopee.com.br/AKcuypbcar",
-"nota": 4.9,
-"vendas": 967,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-14T15:05:16",
-"loja": null,
-"status": "ativa",
-"cat": "Beleza"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB5587033927",
+"cod": "R80",
+"nome": "Esteira Ergométrica Elétrica Dobrável Residencial Cardio Preto 220v",
+"preco": 699.0,
+"de": 1499.0,
+"desconto": 53,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_773728-MLB116246249633_082026-AB.jpg",
+"link": "https://meli.la/1zvTRZ3",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-15T15:13:32",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB25929487",
 "cod": "R78",
@@ -3786,26 +3805,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "MLB37698352",
-"cod": "R78",
-"nome": "Wap Aspirador De Pó Vertical Highspeed Max Cinza/azul 1350w Cor Azul",
-"preco": 135.9,
-"de": 279.0,
-"desconto": 51,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_934030-MLA96422483181_102025-AB.jpg",
-"link": "https://meli.la/2HDpav5",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-14T15:04:59",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Casa e decoração"
 }
 ],
-"n_anteriores": 1635
+"n_anteriores": 1637
 }
