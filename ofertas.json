@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-15T15:49:37",
+"atualizado": "2026-12-15T16:05:47",
 "horas": 24,
 "relampago": [
 {
@@ -1906,6 +1906,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB18308589",
+"cod": "R84",
+"nome": "Espumante Salton Branco Doce Moscatel 750ml",
+"preco": 28.9,
+"de": 53.3,
+"desconto": 45,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_652803-MLA113450868908_072026-AB.jpg",
+"link": "https://meli.la/11a4wFL",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-15T16:04:03",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB65276331",
 "cod": "R82",
