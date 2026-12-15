@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-14T22:00:50",
+"atualizado": "2026-12-14T22:21:03",
 "horas": 24,
 "relampago": [
 {
@@ -2002,6 +2002,63 @@
 "frete": [],
 "achado": [
 {
+"item": "22294726823",
+"cod": "R83",
+"nome": "Gancho Adesivo para Parede Transparente Cozinha Sem Costura Gancho Adesivos Banheiro Organizado Pegajoso Ganchos",
+"preco": 1.69,
+"de": 12.07,
+"desconto": 86,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi3umum6ax35df",
+"link": "https://s.shopee.com.br/AKcvtaov4P",
+"nota": 4.8,
+"vendas": 5097,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-14T22:16:55",
+"loja": null,
+"status": "ativa",
+"cat": "Cozinha"
+},
+{
+"item": "23699180343",
+"cod": "R82",
+"nome": "KIT BOLINHA NATAL COMPLETO COM 101 ITENS DOURADA VERMELHA ÁRVORE NATA OU KIT 50 BOLINHASLINA DECORAÇÃO PONTEIRA GRANDE",
+"preco": 69.98,
+"de": 184.16,
+"desconto": 62,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-820l4-mvqfcosd4r9f17",
+"link": "https://s.shopee.com.br/2BHDR9a0Db",
+"nota": 4.9,
+"vendas": 404,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-14T22:16:38",
+"loja": null,
+"status": "ativa",
+"cat": "Casa e decoração"
+},
+{
+"item": "MLB45513356",
+"cod": "R81",
+"nome": "Samsung Galaxy S25 5G, 256GB, 12GB, Câmera Tripla - Azul claro",
+"preco": 3499.0,
+"de": 5999.0,
+"desconto": 41,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_715921-MLA109035229828_032026-AB.jpg",
+"link": "https://meli.la/27H7vr8",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-14T22:16:00",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Celulares"
+},
+{
 "item": "MLB40003893",
 "cod": "R80",
 "nome": "Cama Elástica Infantil Pula Pula 1,8m Trampolim Com Zíper",
@@ -3408,5 +3465,5 @@
 "cat": "Moda"
 }
 ],
-"n_anteriores": 1603
+"n_anteriores": 1604
 }
