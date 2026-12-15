@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-15T14:12:55",
+"atualizado": "2026-12-15T14:32:30",
 "horas": 24,
 "relampago": [
 {
@@ -3805,64 +3805,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Fotos e vídeos"
-},
-{
-"item": "MLB22336595",
-"cod": "R75",
-"nome": "Whey Fort 3w 900g Protein Sabor Baunilha - Vitafor",
-"preco": 180.4,
-"de": 373.0,
-"desconto": 51,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_703319-MLA123071626071_122026-AB.jpg",
-"link": "https://meli.la/2jdLDeN",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-14T14:13:12",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Saúde e bem-estar"
-},
-{
-"item": "MLB50200257",
-"cod": "R74",
-"nome": "Monitor gamer Aoc Série B30 21.5'' Full Hd Gaming 120hz 1ms 22b30hm23 cor preto",
-"preco": 406.0,
-"de": 849.9,
-"desconto": 52,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_789104-MLA109558252012_042026-AB.jpg",
-"link": "https://meli.la/1M1Nk7h",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-14T14:13:08",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Gamers"
-},
-{
-"item": "MLB3676440389",
-"cod": "R73",
-"nome": "Polo Masculina Lacoste - Original",
-"preco": 229.99,
-"de": 487.9,
-"desconto": 52,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_765079-MLB87929969346_072025-AB-polo-masculina-lacoste-original.jpg",
-"link": "https://meli.la/1Q53Fjb",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-14T14:13:04",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 1631
+"n_anteriores": 1634
 }
