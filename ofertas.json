@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-15T13:10:59",
+"atualizado": "2026-12-15T13:28:00",
 "horas": 24,
 "relampago": [
 {
@@ -2268,6 +2268,63 @@
 "frete": [],
 "achado": [
 {
+"item": "23099658391",
+"cod": "R58",
+"nome": "2 ou 4 Ganchos adesivos para varão de cortina que não precisa furar suporte de parede",
+"preco": 7.99,
+"de": 26.63,
+"desconto": 70,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/sg-11134201-825ax-ms4e8xuwkhza09",
+"link": "https://s.shopee.com.br/6q34jadz1n",
+"nota": 4.7,
+"vendas": 11559,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-15T13:25:58",
+"loja": null,
+"status": "ativa",
+"cat": "Cama mesa e banho"
+},
+{
+"item": "58202095705",
+"cod": "R57",
+"nome": "Kit Cabeceira Modular + Painel Ripado MDF Cama Box Casal King Queen Estofada Premium",
+"preco": 20.86,
+"de": 50.88,
+"desconto": 59,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-820mb-mnbpq18k59mqad",
+"link": "https://s.shopee.com.br/2qWvyDgl8V",
+"nota": 4.6,
+"vendas": 1254,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-15T13:25:41",
+"loja": null,
+"status": "ativa",
+"cat": "Achados"
+},
+{
+"item": "MLB2134529106",
+"cod": "R56",
+"nome": "Casa Da Gabby Com Acessorios, Gabbys Dollhouse Filme, Sunny",
+"preco": 506.94,
+"de": 999.99,
+"desconto": 49,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_678516-MLB89884601179_082025-AB.jpg",
+"link": "https://meli.la/1HcPpp3",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-15T13:25:24",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
+{
 "item": "22294648786",
 "cod": "R55",
 "nome": "Balões Ano Novo Balão 2027 + 10 Bexigas + 2 Cortinas Metalizadas - Decoração Reveillon",
@@ -4206,5 +4263,5 @@
 "cat": "Casa e decoração"
 }
 ],
-"n_anteriores": 1604
+"n_anteriores": 1601
 }
