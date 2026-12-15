@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-15T16:50:15",
+"atualizado": "2026-12-15T17:12:29",
 "horas": 24,
 "relampago": [
+{
+"item": "58216113693",
+"cod": "R88",
+"nome": "【Abranuv PRO2.0】Kit3/2/1 Travesseiro Ergonômico Cervical Memória Espuma Apoio Pescoço Qualidade Alemã S-5431 AB",
+"preco": 186.2,
+"de": 369.0,
+"desconto": 50,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/sg-11134201-8258i-mrtmdqtliqkl69",
+"link": "https://s.shopee.com.br/5qAXmhQBnx",
+"nota": 4.9,
+"vendas": 5175,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-15T17:04:08",
+"loja": null,
+"status": "ativa",
+"cat": "Cama mesa e banho"
+},
 {
 "item": "21698313724",
 "cod": "R86",
@@ -1863,30 +1882,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Beleza"
-},
-{
-"item": "23387313772",
-"cod": "R87",
-"nome": "10pcs FADVAN 4D W Pestanas Fornecedores De Extensão De Profissionais Por Atacado cílios",
-"preco": 171.95,
-"de": 438.78,
-"desconto": 61,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/cn-11134207-7ras8-mauxzkkitdfp04",
-"link": "https://s.shopee.com.br/6fjdBqNFqP",
-"nota": 4.8,
-"vendas": 419,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-14T17:10:59",
-"loja": null,
-"status": "ativa",
-"cat": "Beleza"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB3779386055",
+"cod": "R89",
+"nome": "Kit 10 Cueca Boxer Lupo Algodão Masculina Original Box Macia",
+"preco": 178.92,
+"de": 499.99,
+"desconto": 64,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_930284-MLB122882527433_122026-AB-kit-10-cueca-boxer-lupo-algodo-masculina-original-box-macia.jpg",
+"link": "https://meli.la/2YhAwwL",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-15T17:04:54",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Moda"
+},
 {
 "item": "MLB17360828",
 "cod": "R87",
@@ -3786,26 +3805,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB75638608",
-"cod": "R86",
-"nome": "Smartphone Samsung Galaxy A27 5G 128GB 6GB, Super Amoled 6.7'', Câmera Tripla 50MP Selfie 12MP, 5000 mAh, Ip67, NFC, Dua",
-"preco": 1279.0,
-"de": 2855.0,
-"desconto": 55,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_713228-MLA113635732236_072026-AB.jpg",
-"link": "https://meli.la/13pthaS",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-14T17:10:31",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
 }
 ],
-"n_anteriores": 1640
+"n_anteriores": 1641
 }
