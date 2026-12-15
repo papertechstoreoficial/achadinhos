@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-15T05:33:03",
+"atualizado": "2026-12-15T05:48:46",
 "horas": 24,
 "relampago": [
+{
+"item": "22295682437",
+"cod": "R94",
+"nome": "2 Potes Colágeno Tipo 2 para Ossos e Cartilagens - Renova Be",
+"preco": 84.46,
+"de": 269.99,
+"desconto": 69,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-820m3-mr7gr8syyc5j23",
+"link": "https://s.shopee.com.br/1Li7fuBa7g",
+"nota": 4.9,
+"vendas": 79,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-15T05:46:11",
+"loja": null,
+"status": "ativa",
+"cat": "Saúde e bem-estar"
+},
 {
 "item": "22994175731",
 "cod": "R92",
@@ -2021,6 +2040,25 @@
 "frete": [],
 "achado": [
 {
+"item": "MLB50181290",
+"cod": "R95",
+"nome": "Parafusadeira Furadeira C/ 2 Baterias Maleta Kit Completo Led Eixo Flexível Vários Níveis Torque Simake",
+"preco": 95.92,
+"de": 299.0,
+"desconto": 67,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_835659-MLA116548375638_092026-AB.jpg",
+"link": "https://meli.la/2vX2taU",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-15T05:46:55",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
+{
 "item": "MLB7006107748",
 "cod": "R93",
 "nome": "Conjunto Feminino Linho Calça Pantalona E Blusa Regata",
@@ -3655,5 +3693,5 @@
 "cat": "Moda"
 }
 ],
-"n_anteriores": 1609
+"n_anteriores": 1608
 }
