@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-15T15:31:20",
+"atualizado": "2026-12-15T15:49:37",
 "horas": 24,
 "relampago": [
+{
+"item": "27393044417",
+"cod": "R83",
+"nome": "KIT 02 Calças Feminina Jeans 46 ao 56 plus size Direto Da Fabrica Skinny Cintura Alta com Elastano",
+"preco": 94.91,
+"de": 146.9,
+"desconto": 35,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfxbemy93shx79",
+"link": "https://s.shopee.com.br/907ZT5vOBY",
+"nota": 4.8,
+"vendas": 868,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-15T15:44:38",
+"loja": null,
+"status": "ativa",
+"cat": "Moda"
+},
 {
 "item": "22697099204",
 "cod": "R81",
@@ -1882,30 +1901,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Relógios"
-},
-{
-"item": "21294309199",
-"cod": "R81",
-"nome": "10 pcs FADVAN 5D W Pestanas Extensão De Atacado",
-"preco": 190.95,
-"de": 593.9,
-"desconto": 68,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/cn-11134207-7ras8-mauxy2u1g8u161",
-"link": "https://s.shopee.com.br/5Auns4JR2g",
-"nota": 4.8,
-"vendas": 1560,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-14T15:44:00",
-"loja": null,
-"status": "ativa",
-"cat": "Tech e informática"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB65276331",
+"cod": "R82",
+"nome": "Starlink Mini X Internet Via Satélite Com Antena Mini E Roteador Wi-fi 6",
+"preco": 474.05,
+"de": 899.0,
+"desconto": 47,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_906463-MLA118742749100_102026-AB.jpg",
+"link": "https://meli.la/2f2prFF",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-15T15:44:08",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Tech e informática"
+},
 {
 "item": "MLB5587033927",
 "cod": "R80",
@@ -3786,26 +3805,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Relógios"
-},
-{
-"item": "MLB4112461965",
-"cod": "R80",
-"nome": "Calça Jeans Feminina Wide Leg Reta Cintura Alta",
-"preco": 49.99,
-"de": 129.9,
-"desconto": 61,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_652768-MLB121375026293_112026-AB-calca-jeans-feminina-wide-leg-reta-cintura-alta.jpg",
-"link": "https://meli.la/1SgBuBq",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-14T15:43:32",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Moda"
 }
 ],
-"n_anteriores": 1637
+"n_anteriores": 1638
 }
