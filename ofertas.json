@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-16T11:43:45",
+"atualizado": "2026-12-16T11:46:50",
 "horas": 24,
 "relampago": [
 {
@@ -342,7 +342,7 @@
 "quando": "2026-12-16T09:32:56",
 "loja": null,
 "status": "ativa",
-"cat": "AUTO - Peças e Acessórios"
+"cat": "Infantil"
 },
 {
 "item": "58208023790",
@@ -931,7 +931,7 @@
 "quando": "2026-12-15T20:02:35",
 "loja": null,
 "status": "ativa",
-"cat": "AUTO - Peças e Acessórios"
+"cat": "Infantil"
 },
 {
 "item": "13311361693",
@@ -1254,7 +1254,7 @@
 "quando": "2026-12-15T14:44:48",
 "loja": null,
 "status": "ativa",
-"cat": "Gamers"
+"cat": "Infantil"
 },
 {
 "item": "42485560482",
@@ -1273,7 +1273,7 @@
 "quando": "2026-12-15T14:10:32",
 "loja": null,
 "status": "ativa",
-"cat": "AUTO - Peças e Acessórios"
+"cat": "Infantil"
 },
 {
 "item": "58255993536",
@@ -1828,7 +1828,7 @@
 "quando": "2026-12-16T11:20:56",
 "loja": "Mercado Livre",
 "status": "ativa",
-"cat": "AUTO - Peças e Acessórios"
+"cat": "Infantil"
 },
 {
 "item": "MLB55824605",
