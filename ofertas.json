@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-16T05:24:30",
+"atualizado": "2026-12-16T05:40:38",
 "horas": 24,
 "relampago": [
+{
+"item": "56354705212",
+"cod": "R96",
+"nome": "Senbenbao Dormir Fones De Ouvido Sem Fio Mini Para O Trabalho TWS Bluetooth Estéreo Escondido Com Microfone Chamada HD À",
+"preco": 24.99,
+"de": 118.98,
+"desconto": 79,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/cn-11134207-820l4-miv4tzxns16t01",
+"link": "https://s.shopee.com.br/60TyolvWL2",
+"nota": 4.8,
+"vendas": 1913,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-16T05:37:24",
+"loja": null,
+"status": "ativa",
+"cat": "Fones e áudio"
+},
 {
 "item": "58204499997",
 "cod": "R94",
@@ -1716,6 +1735,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB42978348",
+"cod": "R97",
+"nome": "Bicicleta Ergométrica Bike Spinning 6kg Sensação Inércia Fitness Preto E Vermelho Sevenfit Para Cardio",
+"preco": 449.99,
+"de": 1094.0,
+"desconto": 58,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_900031-MLA122490601711_112026-AB.jpg",
+"link": "https://meli.la/1kqGZ12",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-16T05:38:09",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Esporte"
+},
 {
 "item": "MLB75495706",
 "cod": "R95",
@@ -3788,5 +3826,5 @@
 "cat": "Achados"
 }
 ],
-"n_anteriores": 1696
+"n_anteriores": 1694
 }
