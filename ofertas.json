@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-16T06:54:04",
+"atualizado": "2026-12-16T07:13:11",
 "horas": 24,
 "relampago": [
+{
+"item": "46711889695",
+"cod": "R98",
+"nome": "UR SUGAR 150g Gel De Extensão De Unhas Branco Lácteo Nude Pink Construção Rápida Géis UV Duros Auto-Nivelamento",
+"preco": 55.12,
+"de": 180.0,
+"desconto": 69,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/cn-11134207-820l4-mpbx4sbdl3wrae",
+"link": "https://s.shopee.com.br/BWByHtnvx",
+"nota": 4.9,
+"vendas": 1719,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-16T07:08:13",
+"loja": null,
+"status": "ativa",
+"cat": "Beleza"
+},
 {
 "item": "56354705212",
 "cod": "R96",
@@ -1692,30 +1711,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "58263590065",
-"cod": "R96",
-"nome": "Batedeira Philco 500W Portátil 4 Velocidades Turbo PBT50A",
-"preco": 85.41,
-"de": 229.9,
-"desconto": 63,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/sg-11134201-825b2-muwb8qdt2l1ged",
-"link": "https://s.shopee.com.br/2gDU3lZbzm",
-"nota": 4.9,
-"vendas": 1886,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-15T07:10:53",
-"loja": null,
-"status": "ativa",
-"cat": "Cozinha"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB62816576",
+"cod": "R99",
+"nome": "Bicicleta Spinning Romantic Crown Preto Roda Inércia 13kg",
+"preco": 769.99,
+"de": 1799.0,
+"desconto": 57,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_888363-MLA112174121516_062026-AB.jpg",
+"link": "https://meli.la/1n7BT8N",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-16T07:08:32",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Esporte"
+},
 {
 "item": "MLB42978348",
 "cod": "R97",
@@ -3767,25 +3786,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB39321766",
-"cod": "R97",
-"nome": "Sérum Corporal Dove Niacinamida + Uniformizador Hidrat regenerativa 380ml",
-"preco": 19.46,
-"de": 57.39,
-"desconto": 66,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_600756-MLA115592354629_082026-AB.jpg",
-"link": "https://meli.la/1sH1v5W",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-15T07:11:13",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Beleza"
 }
 ],
 "n_anteriores": 1696
