@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-16T14:17:59",
+"atualizado": "2026-12-16T14:27:22",
 "horas": 24,
 "relampago": [
+{
+"item": "58204513889",
+"cod": "R65",
+"nome": "Nobreak Portátil AITEK ANB-036 10400mAh - 36W para Roteadores e Câmeras",
+"preco": 166.91,
+"de": 720.0,
+"desconto": 77,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-81zu7-mktnhga7gsn7ee",
+"link": "https://s.shopee.com.br/5qAVf0bh4b",
+"nota": 4.9,
+"vendas": 132,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-16T14:23:52",
+"loja": null,
+"status": "ativa",
+"cat": "Fotos e vídeos"
+},
 {
 "item": "22994188643",
 "cod": "R40",
@@ -1317,6 +1336,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB37313125",
+"cod": "R66",
+"nome": "Relógio Casio G-shock Masculino Digital Dw-5600uhr-1dr",
+"preco": 295.0,
+"de": 709.0,
+"desconto": 58,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_904874-MLA112812959417_062026-AB.jpg",
+"link": "https://meli.la/2Uj7jCG",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-16T14:24:38",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Relógios"
+},
 {
 "item": "MLB48810551",
 "cod": "R64",
@@ -3503,5 +3541,5 @@
 "cat": "Saúde e bem-estar"
 }
 ],
-"n_anteriores": 1739
+"n_anteriores": 1738
 }
