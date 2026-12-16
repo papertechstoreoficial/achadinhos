@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-16T14:43:42",
+"atualizado": "2026-12-16T14:59:43",
 "horas": 24,
 "relampago": [
+{
+"item": "23598220274",
+"cod": "R67",
+"nome": "Teclado Gamer/ Escritório Com Fio RGB LED Iluminado Com 68 Teclados Mecânicos",
+"preco": 84.44,
+"de": 300.0,
+"desconto": 72,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcmbazbekcn5d9",
+"link": "https://s.shopee.com.br/80F3osc7XI",
+"nota": 4.8,
+"vendas": 322,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-16T14:57:36",
+"loja": null,
+"status": "ativa",
+"cat": "Gamers"
+},
 {
 "item": "58204513889",
 "cod": "R65",
@@ -1312,30 +1331,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "45862904320",
-"cod": "R79",
-"nome": "Triciclo Infantil Menino Menina Baby Scooter Passeio Motoca +12 Meses 16kg com Haste + HUB DE GAMES QR CODE | QUEEN SHOP",
-"preco": 176.61,
-"de": 299.9,
-"desconto": 41,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820ln-mq3p0f7p88w233",
-"link": "https://s.shopee.com.br/1BOi4aeZ9p",
-"nota": 4.8,
-"vendas": 58,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-15T14:44:48",
-"loja": null,
-"status": "ativa",
-"cat": "Infantil"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB16000064",
+"cod": "R68",
+"nome": "Micro-ondas Continental Branco 34 Litros com Função Descongelar MC34B",
+"preco": 499.89,
+"de": 827.0,
+"desconto": 39,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_975430-MLA95942613943_102025-AB.jpg",
+"link": "https://meli.la/2Chbkrs",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-16T14:57:59",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB37313125",
 "cod": "R66",
@@ -3520,26 +3539,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB25929487",
-"cod": "R78",
-"nome": "Creatina Monohidratada 1kg 100% Pura - Dark Lab",
-"preco": 68.99,
-"de": 159.9,
-"desconto": 56,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_603981-MLA115262802698_082026-AB.jpg",
-"link": "https://meli.la/1jVVYoL",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-15T14:44:28",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Saúde e bem-estar"
 }
 ],
-"n_anteriores": 1738
+"n_anteriores": 1739
 }
