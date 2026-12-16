@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-16T16:42:53",
+"atualizado": "2026-12-16T17:02:22",
 "horas": 24,
 "relampago": [
+{
+"item": "48910187032",
+"cod": "R76",
+"nome": "Plastificadora A4 3 em 1 Quente Frio Mecolour + Guilhotina + 10 Polaseal A5 + Arredondador de Canto",
+"preco": 127.3,
+"de": 399.0,
+"desconto": 68,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-820m8-mo3tv0sla03l9b",
+"link": "https://s.shopee.com.br/115JcIAzam",
+"nota": 4.9,
+"vendas": 476,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-16T16:57:40",
+"loja": null,
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "58200791960",
 "cod": "R74",
@@ -1336,6 +1355,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB68202122",
+"cod": "R75",
+"nome": "Celular Samsung Galaxy A37 5g 128gb, 6gb Ram, Câmera 50mp Lavanda",
+"preco": 1430.0,
+"de": 3499.0,
+"desconto": 59,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_646657-MLA109665736110_042026-AB.jpg",
+"link": "https://meli.la/2GcYjUJ",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-16T16:57:16",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Celulares"
+},
 {
 "item": "MLB69284361",
 "cod": "R73",
@@ -3503,5 +3541,5 @@
 "cat": "Moda"
 }
 ],
-"n_anteriores": 1743
+"n_anteriores": 1741
 }
