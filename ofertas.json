@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-16T00:49:23",
+"atualizado": "2026-12-16T01:06:42",
 "horas": 24,
 "relampago": [
 {
@@ -1716,6 +1716,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB64911296",
+"cod": "R93",
+"nome": "Campainha Sem Fio Com Bateria Cib 101s Branca",
+"preco": 44.39,
+"de": 79.9,
+"desconto": 44,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_701594-MLA105122058078_012026-AB.jpg",
+"link": "https://meli.la/2bZuaWQ",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-16T01:03:21",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB68213245",
 "cod": "R92",
