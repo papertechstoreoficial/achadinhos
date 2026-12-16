@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-16T00:15:18",
+"atualizado": "2026-12-16T00:32:45",
 "horas": 24,
 "relampago": [
 {
@@ -1716,6 +1716,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB68213245",
+"cod": "R92",
+"nome": "Celular Samsung Galaxy A37 5g 256gb, 8gb Ram, Câmera 50mp Verde-escuro",
+"preco": 1989.0,
+"de": 3899.0,
+"desconto": 48,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_850898-MLA109668444666_042026-AB.jpg",
+"link": "https://meli.la/1mDuJWS",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-16T00:27:32",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Celulares"
+},
 {
 "item": "MLB56676058",
 "cod": "R91",
