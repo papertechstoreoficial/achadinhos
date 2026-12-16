@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-16T07:44:15",
+"atualizado": "2026-12-16T08:07:44",
 "horas": 24,
 "relampago": [
+{
+"item": "22597765357",
+"cod": "R01",
+"nome": "Carregador Sem Fio 3 em 1 Magnético MagSafe 15W Dobrável para iPhone Apple Watch e Fones",
+"preco": 59.39,
+"de": 169.0,
+"desconto": 65,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-820m1-mv41m6lcv3lu65",
+"link": "https://s.shopee.com.br/9pghXSQAHt",
+"nota": 4.7,
+"vendas": 54,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-16T07:58:26",
+"loja": null,
+"status": "ativa",
+"cat": "Acessórios para celular"
+},
 {
 "item": "46711889695",
 "cod": "R98",
@@ -1692,30 +1711,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Saúde e bem-estar"
-},
-{
-"item": "23798113708",
-"cod": "R98",
-"nome": "Tesoura Elétrica Para Tecidos Usb Recarregável 12v Bivolt",
-"preco": 76.99,
-"de": 189.99,
-"desconto": 59,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-7r98o-m4mhgkktvxa938",
-"link": "https://s.shopee.com.br/8KrpFNrTMU",
-"nota": 4.9,
-"vendas": 96,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-15T08:01:44",
-"loja": null,
-"status": "ativa",
-"cat": "Achados"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB64134227",
+"cod": "R02",
+"nome": "Balança De Bioimpedância 8 Sensores Relaxmedic Digital Preto",
+"preco": 349.96,
+"de": 999.9,
+"desconto": 65,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_893907-MLA107580271409_022026-AB.jpg",
+"link": "https://meli.la/118wJms",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-16T07:59:43",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Saúde e bem-estar"
+},
 {
 "item": "MLB62816576",
 "cod": "R99",
@@ -3767,26 +3786,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB76409397",
-"cod": "R99",
-"nome": "Panela De Pressão Elétrica Digital 6l, Fmaxx, Inox 1000w",
-"preco": 260.1,
-"de": 699.0,
-"desconto": 62,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_732513-MLA114313041402_082026-AB.jpg",
-"link": "https://meli.la/2JnxwWz",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-15T08:02:57",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Cozinha"
 }
 ],
-"n_anteriores": 1696
+"n_anteriores": 1697
 }
