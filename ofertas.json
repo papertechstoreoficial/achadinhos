@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-16T20:39:26",
+"atualizado": "2026-12-16T20:55:51",
 "horas": 24,
 "relampago": [
 {
@@ -1027,7 +1027,7 @@
 "vendas": 155,
 "frete_gratis": false,
 "cupom": false,
-"quando": "2026-12-16T20:27:36",
+"quando": "2026-12-16T20:43:17",
 "loja": null,
 "status": "ativa",
 "cat": "Achados"
@@ -1046,7 +1046,7 @@
 "vendas": 753,
 "frete_gratis": false,
 "cupom": false,
-"quando": "2026-12-16T20:26:45",
+"quando": "2026-12-16T20:42:09",
 "loja": null,
 "status": "ativa",
 "cat": "Fones e áudio"
@@ -1065,7 +1065,7 @@
 "vendas": 676,
 "frete_gratis": false,
 "cupom": false,
-"quando": "2026-12-16T20:25:35",
+"quando": "2026-12-16T20:41:07",
 "loja": null,
 "status": "ativa",
 "cat": "Saúde e bem-estar"
@@ -1084,7 +1084,7 @@
 "vendas": 0,
 "frete_gratis": false,
 "cupom": false,
-"quando": "2026-12-16T20:24:32",
+"quando": "2026-12-16T20:39:51",
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Relógios"
