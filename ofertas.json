@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-16T14:59:43",
+"atualizado": "2026-12-16T15:17:03",
 "horas": 24,
 "relampago": [
+{
+"item": "58212664022",
+"cod": "R69",
+"nome": "Máquina de Cortar Cabelo Profissional HWN-LT909 Recarregável com Pentes USB-C Visor LED",
+"preco": 34.99,
+"de": 120.0,
+"desconto": 71,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-820li-mpkmbtv9s00309",
+"link": "https://s.shopee.com.br/6q36S0EudG",
+"nota": 4.8,
+"vendas": 810,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-16T15:15:30",
+"loja": null,
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "23598220274",
 "cod": "R67",
@@ -1312,30 +1331,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "22697099204",
-"cod": "R81",
-"nome": "Kit Com 5 Camisetas Masculinas Básicas Slim Hering",
-"preco": 152.91,
-"de": 249.99,
-"desconto": 39,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-7r98o-ma08oe6ticzd8a",
-"link": "https://s.shopee.com.br/qlrhzCzp1",
-"nota": 4.9,
-"vendas": 362,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-15T15:14:03",
-"loja": null,
-"status": "ativa",
-"cat": "Moda"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB64083531",
+"cod": "R70",
+"nome": "Câmera de Segurança Mercusys MC510 Wi-Fi 2K 3MP Externa",
+"preco": 143.92,
+"de": 239.0,
+"desconto": 39,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_840426-MLA104261970721_012026-AB.jpg",
+"link": "https://meli.la/2hd3UTB",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-16T15:15:47",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Fotos e vídeos"
+},
 {
 "item": "MLB16000064",
 "cod": "R68",
@@ -3520,25 +3539,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Tech e informática"
-},
-{
-"item": "MLB5587033927",
-"cod": "R80",
-"nome": "Esteira Ergométrica Elétrica Dobrável Residencial Cardio Preto 220v",
-"preco": 699.0,
-"de": 1499.0,
-"desconto": 53,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_773728-MLB116246249633_082026-AB.jpg",
-"link": "https://meli.la/1zvTRZ3",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-15T15:13:32",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
 "n_anteriores": 1739
