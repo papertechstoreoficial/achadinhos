@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-16T08:50:55",
+"atualizado": "2026-12-16T09:05:34",
 "horas": 24,
 "relampago": [
 {
@@ -1711,25 +1711,6 @@
 "loja": null,
 "status": "ativa",
 "cat": "Organização e bolsas"
-},
-{
-"item": "20799678846",
-"cod": "R01",
-"nome": "Kit Colágeno Hidrolisado Verisol com Ácido Hialurônico + Sachê Firmador - Renova Be",
-"preco": 77.9,
-"de": 185.57,
-"desconto": 58,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820lj-mpe4a4ccwcna40",
-"link": "https://s.shopee.com.br/2qWvfK9x5K",
-"nota": 4.9,
-"vendas": 512,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-15T08:51:07",
-"loja": null,
-"status": "ativa",
-"cat": "Saúde e bem-estar"
 }
 ],
 "cupom": [],
@@ -3805,26 +3786,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Esporte"
-},
-{
-"item": "MLB53188213",
-"cod": "R02",
-"nome": "Bicicleta Ergométrica Bike Spinning Garrafa 6kg Sensação Inércia Com Medidor Cardíaco Fitness Preto e Rosa Sevenfit Para",
-"preco": 481.0,
-"de": 1094.0,
-"desconto": 56,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_909677-MLA122199536541_112026-AB.jpg",
-"link": "https://meli.la/13pX46H",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-15T08:51:27",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Cozinha"
 }
 ],
-"n_anteriores": 1695
+"n_anteriores": 1697
 }
