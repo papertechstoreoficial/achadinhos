@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-16T10:13:42",
+"atualizado": "2026-12-16T10:30:40",
 "horas": 24,
 "relampago": [
 {
@@ -1711,25 +1711,6 @@
 "loja": null,
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "58255934443",
-"cod": "R05",
-"nome": "Compressor de Ar 12V Automotivo 150PSI 14.8V Digital Portátil Inflador de Pneus com USB e Luz LED",
-"preco": 175.08,
-"de": 600.0,
-"desconto": 71,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820lx-ml7jkx9wgxz8a7",
-"link": "https://s.shopee.com.br/3g62khrepg",
-"nota": 4.9,
-"vendas": 571,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-15T10:16:22",
-"loja": null,
-"status": "ativa",
-"cat": "AUTO - Peças e Acessórios"
 }
 ],
 "cupom": [],
@@ -3805,26 +3786,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Beleza"
-},
-{
-"item": "MLB26454796",
-"cod": "R06",
-"nome": "Whey Protein Concentrado 100% 900g Refil Dark Lab Sabor Morango",
-"preco": 129.99,
-"de": 499.99,
-"desconto": 74,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_622912-MLA119411606982_112026-AB.jpg",
-"link": "https://meli.la/2WczNcK",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-15T10:17:09",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Saúde e bem-estar"
 }
 ],
-"n_anteriores": 1696
+"n_anteriores": 1698
 }
