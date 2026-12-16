@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-15T23:29:28",
+"atualizado": "2026-12-15T23:46:13",
 "horas": 24,
 "relampago": [
 {
@@ -1716,6 +1716,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB68698318",
+"cod": "R89",
+"nome": "Smartphone Motorola Moto G47 5G 128GB 6.7 120Hz Câmera 50MP Bateria 5200mAh",
+"preco": 1107.0,
+"de": 2499.0,
+"desconto": 55,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_910969-MLA110956893065_042026-AB.jpg",
+"link": "https://meli.la/1spipK9",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-15T23:43:32",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Celulares"
+},
 {
 "item": "MLB55044657",
 "cod": "R88",
@@ -3767,25 +3786,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "MLB75083898",
-"cod": "R87",
-"nome": "Bicicleta Spinning Sagatini Bike Premium, de Aço Reforçado, para Treino Cardio em Casa",
-"preco": 438.35,
-"de": 1347.0,
-"desconto": 67,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_838058-MLA118848000637_102026-AB.jpg",
-"link": "https://meli.la/2j7uWDj",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-14T23:32:21",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Esporte"
 }
 ],
 "n_anteriores": 1693
