@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-16T09:48:23",
+"atualizado": "2026-12-16T10:13:42",
 "horas": 24,
 "relampago": [
+{
+"item": "29972237665",
+"cod": "R07",
+"nome": "Carteira Curta Masculina Couro PU Fosco Multi Posição De Cartão Grande Capacidade Negócios Casual Clipe De Dinheiro Masc",
+"preco": 29.99,
+"de": 70.0,
+"desconto": 57,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/sg-11134201-7rfff-m4fs7j93d7yba9",
+"link": "https://s.shopee.com.br/3g64Ki5vT4",
+"nota": 4.9,
+"vendas": 109,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-16T10:03:26",
+"loja": null,
+"status": "ativa",
+"cat": "Organização e bolsas"
+},
 {
 "item": "23198523566",
 "cod": "R05",
@@ -1716,6 +1735,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB72731584",
+"cod": "R08",
+"nome": "Whey Protein Concentrado 100% 900g Refil Dark Lab Sabor Gelatto Di Latte",
+"preco": 139.89,
+"de": 499.9,
+"desconto": 72,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_927542-MLA119411465706_112026-AB.jpg",
+"link": "https://meli.la/1xnCpm6",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-16T10:05:32",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Saúde e bem-estar"
+},
 {
 "item": "MLB7898237028",
 "cod": "R06",
@@ -3788,5 +3826,5 @@
 "cat": "Saúde e bem-estar"
 }
 ],
-"n_anteriores": 1697
+"n_anteriores": 1696
 }
