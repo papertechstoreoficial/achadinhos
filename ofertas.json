@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-15T22:55:11",
+"atualizado": "2026-12-15T23:13:42",
 "horas": 24,
 "relampago": [
 {
@@ -1716,6 +1716,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB66584656",
+"cod": "R87",
+"nome": "Batedeira Planetaria Britania 900w Bbp900a",
+"preco": 269.0,
+"de": 444.15,
+"desconto": 39,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_937537-MLA114111696892_082026-AB.jpg",
+"link": "https://meli.la/2gGS5wN",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-15T23:08:02",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "58205889664",
 "cod": "R86",
@@ -3750,5 +3769,5 @@
 "cat": "Esporte"
 }
 ],
-"n_anteriores": 1694
+"n_anteriores": 1693
 }
