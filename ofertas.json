@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-16T17:31:57",
+"atualizado": "2026-12-16T17:34:43",
 "horas": 24,
 "relampago": [
 {
@@ -1336,6 +1336,44 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "58212456711",
+"cod": "R78",
+"nome": "Desentupidor Vaso Sanitário Pias Ralos Canos Alto Rendimento Desentop Caixa De Gordura",
+"preco": 9.9,
+"de": 19.8,
+"desconto": 50,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-820l7-mph0pjkwc4xy11",
+"link": "https://s.shopee.com.br/1LiA3HTXUU",
+"nota": 4.6,
+"vendas": 5330,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-16T17:32:17",
+"loja": null,
+"status": "ativa",
+"cat": "Casa e decoração"
+},
+{
+"item": "MLB73429435",
+"cod": "R77",
+"nome": "Mangueira Incêndio Hidrante Tipo 2 1.1/2 X 15m Normatizada",
+"preco": 281.3,
+"de": 700.0,
+"desconto": 59,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_657194-MLA113732921272_072026-AB.jpg",
+"link": "https://meli.la/2NxWwPQ",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-16T17:31:50",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB68202122",
 "cod": "R75",
@@ -3503,5 +3541,5 @@
 "cat": "Esporte"
 }
 ],
-"n_anteriores": 1743
+"n_anteriores": 1742
 }
