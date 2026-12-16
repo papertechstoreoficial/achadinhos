@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-15T22:43:09",
+"atualizado": "2026-12-15T22:55:11",
 "horas": 24,
 "relampago": [
+{
+"item": "43870947764",
+"cod": "R84",
+"nome": "CHENXIAOHONG Bolsa de Ombro Feminina – Para Trabalho, Praia, Academia e Estudante",
+"preco": 77.0,
+"de": 178.89,
+"desconto": 57,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/sg-11134201-824jf-mf0x90savojt44",
+"link": "https://s.shopee.com.br/9AR08imfuD",
+"nota": 4.8,
+"vendas": 57,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-15T22:51:35",
+"loja": null,
+"status": "ativa",
+"cat": "Organização e bolsas"
+},
 {
 "item": "23397542186",
 "cod": "R69",
@@ -1697,6 +1716,63 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "58205889664",
+"cod": "R86",
+"nome": "Tinta acrílica 18 10 3,6 litros Colorsvil, Sem cheiro e Antimofo - alta cobertura 33 cores disponíveis",
+"preco": 32.99,
+"de": 70.19,
+"desconto": 53,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-820me-ml6iq0zcderqe4",
+"link": "https://s.shopee.com.br/50bRB84yea",
+"nota": 4.8,
+"vendas": 4167,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-15T22:52:32",
+"loja": null,
+"status": "ativa",
+"cat": "Achados"
+},
+{
+"item": "21449768277",
+"cod": "R85",
+"nome": "Mini Umidificador Difusor Aromatizador Egg Portátil Usb Led Aromatizador De Ambiente Purificador De Ar Casa Escritório",
+"preco": 16.99,
+"de": 35.4,
+"desconto": 52,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/sg-11134201-825am-mr8dslz05zpd88",
+"link": "https://s.shopee.com.br/2Lac3xmaMF",
+"nota": 4.8,
+"vendas": 4019,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-15T22:52:10",
+"loja": null,
+"status": "ativa",
+"cat": "Saúde e bem-estar"
+},
+{
+"item": "MLB70514531",
+"cod": "R83",
+"nome": "Carregador Portátil Power Bank 20.000mah Turbo Celular Carga Rápida 22.5w Premium Display Visor Grande Universal Usb-c V",
+"preco": 78.9,
+"de": 129.9,
+"desconto": 39,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_853504-MLA113906530845_062026-AB.jpg",
+"link": "https://meli.la/1evBfeU",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-15T22:51:15",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Acessórios para celular"
+},
 {
 "item": "MLB54353527",
 "cod": "R82",
@@ -3674,5 +3750,5 @@
 "cat": "Esporte"
 }
 ],
-"n_anteriores": 1697
+"n_anteriores": 1694
 }
