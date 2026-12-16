@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-16T13:59:59",
+"atualizado": "2026-12-16T14:17:59",
 "horas": 24,
 "relampago": [
 {
@@ -1312,30 +1312,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Infantil"
-},
-{
-"item": "42485560482",
-"cod": "R77",
-"nome": "Jipe Elétrico Infantil 12V Assento Duplo com Bluetooth, 3 Modos Controle, Luzes RGB e Suspensão",
-"preco": 1021.71,
-"de": 1799.0,
-"desconto": 43,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820m8-mwb9da61vthe33",
-"link": "https://s.shopee.com.br/2BHFE4h4nv",
-"nota": 5.0,
-"vendas": 86,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-15T14:10:32",
-"loja": null,
-"status": "ativa",
-"cat": "Infantil"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB48810551",
+"cod": "R64",
+"nome": "Jogo De Toalhas Buddemeyer Bella Extra Soft Banho 4 Grafite/cinza Lisa",
+"preco": 134.92,
+"de": 229.9,
+"desconto": 41,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_992849-MLA100187157773_122025-AB.jpg",
+"link": "https://meli.la/1ofZx9P",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-16T14:12:08",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cama mesa e banho"
+},
 {
 "item": "MLB52423397",
 "cod": "R63",
@@ -3501,26 +3501,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Saúde e bem-estar"
-},
-{
-"item": "MLB38277443",
-"cod": "R76",
-"nome": "Echo Spot 2024 Com Alexa Despertador Inteligente Preto Amazon",
-"preco": 479.0,
-"de": 899.0,
-"desconto": 46,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_602803-MLA116310061639_082026-AB.jpg",
-"link": "https://meli.la/1szuXh1",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-15T14:09:45",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Casa e decoração"
 }
 ],
-"n_anteriores": 1737
+"n_anteriores": 1739
 }
