@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-17T19:59:19",
+"atualizado": "2026-12-17T20:16:51",
 "horas": 24,
 "relampago": [
+{
+"item": "58270350527",
+"cod": "R31",
+"nome": "Esgotado Kit Pesca Completo 3 Varas 3 Molinetes com Linha Maleta e Acessórios Pesca Esportiva",
+"preco": 143.56,
+"de": 399.0,
+"desconto": 64,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-820lo-mvpu6vd3ek1sa7",
+"link": "https://s.shopee.com.br/1W1c1Bkl8z",
+"nota": 4.9,
+"vendas": 271,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-17T20:08:44",
+"loja": null,
+"status": "ativa",
+"cat": "Esporte"
+},
 {
 "item": "18698148893",
 "cod": "R25",
@@ -82,6 +101,63 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "20899761631",
+"cod": "R33",
+"nome": "Inova Bateria Portátil Power Bank 20.000mah/10.000mah Universal carregador 22,5W Com Displaya Visor do nível da bateria",
+"preco": 119.99,
+"de": 222.2,
+"desconto": 46,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-7r98o-manzmd5jc0l56b",
+"link": "https://s.shopee.com.br/30qPo3lVDe",
+"nota": 4.9,
+"vendas": 2525,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-17T20:10:23",
+"loja": null,
+"status": "ativa",
+"cat": "Acessórios para celular"
+},
+{
+"item": "19399896119",
+"cod": "R32",
+"nome": "Suqueira Plastica Com tampa Para Geladeira Capacidade 2.8 Litros Para Agua Saborizada 2.8L",
+"preco": 21.99,
+"de": 52.36,
+"desconto": 58,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-820li-msf0eskgw5j9b3",
+"link": "https://s.shopee.com.br/80F5lBykBZ",
+"nota": 4.8,
+"vendas": 513,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-17T20:09:35",
+"loja": null,
+"status": "ativa",
+"cat": "Achados"
+},
+{
+"item": "MLB18725310",
+"cod": "R30",
+"nome": "Creatina Soldiers Nutrition em pó Sem sabor x 1kg",
+"preco": 68.9,
+"de": 99.9,
+"desconto": 31,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_688379-MLB118205018580_102026-AB.jpg",
+"link": "https://meli.la/2JNqNRy",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-17T20:07:39",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Saúde e bem-estar"
+},
 {
 "item": "MLB4746424594",
 "cod": "R29",
@@ -2249,5 +2325,5 @@
 "cat": "Relógios"
 }
 ],
-"n_anteriores": 1870
+"n_anteriores": 1868
 }
