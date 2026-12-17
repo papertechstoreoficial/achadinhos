@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-17T19:15:33",
+"atualizado": "2026-12-17T19:33:06",
 "horas": 24,
 "relampago": [
 {
@@ -82,6 +82,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB62787157",
+"cod": "R28",
+"nome": "Hot Wheels Pista City Shark Chompbeach Praia Tubarão",
+"preco": 188.99,
+"de": 299.99,
+"desconto": 37,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_625159-MLA108584639505_032026-AB.jpg",
+"link": "https://meli.la/2gDNfZd",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-17T19:27:02",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "58253297681",
 "cod": "R27",
