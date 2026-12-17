@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-17T02:14:00",
+"atualizado": "2026-12-17T02:27:26",
 "horas": 24,
 "relampago": [
 {
@@ -633,6 +633,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB24273671",
+"cod": "R44",
+"nome": "Vaso Sanitário Tubrax Monobloco VAB0002 Caixa Acoplada Completo Privada Cor Branco",
+"preco": 539.6,
+"de": 1014.0,
+"desconto": 46,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_632053-MLA96114658485_102025-AB.jpg",
+"link": "https://meli.la/2mNUoQ4",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-17T02:24:34",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Casa e decoração"
+},
 {
 "item": "MLB23223959",
 "cod": "R43",
@@ -2781,5 +2800,5 @@
 "cat": "Esporte"
 }
 ],
-"n_anteriores": 1797
+"n_anteriores": 1796
 }
