@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-17T15:11:57",
+"atualizado": "2026-12-17T15:24:33",
 "horas": 24,
 "relampago": [
 {
@@ -115,30 +115,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Gamers"
-},
-{
-"item": "58212664022",
-"cod": "R69",
-"nome": "Máquina de Cortar Cabelo Profissional HWN-LT909 Recarregável com Pentes USB-C Visor LED",
-"preco": 34.99,
-"de": 120.0,
-"desconto": 71,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820li-mpkmbtv9s00309",
-"link": "https://s.shopee.com.br/6q36S0EudG",
-"nota": 4.8,
-"vendas": 810,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-16T15:15:30",
-"loja": null,
-"status": "ativa",
-"cat": "Achados"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB2112696259",
+"cod": "R06",
+"nome": "Siáge Nutri Acid.complex Sh + Cd + Óleo Em Creme 30ml",
+"preco": 63.02,
+"de": 149.9,
+"desconto": 57,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_861029-MLA118748261786_102026-AB.jpg",
+"link": "https://meli.la/1faQDjA",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-17T15:18:56",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Beleza"
+},
 {
 "item": "MLB55762063",
 "cod": "R05",
@@ -2551,26 +2551,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB64083531",
-"cod": "R70",
-"nome": "Câmera de Segurança Mercusys MC510 Wi-Fi 2K 3MP Externa",
-"preco": 143.92,
-"de": 239.0,
-"desconto": 39,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_840426-MLA104261970721_012026-AB.jpg",
-"link": "https://meli.la/2hd3UTB",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-16T15:15:47",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Fotos e vídeos"
 }
 ],
-"n_anteriores": 1840
+"n_anteriores": 1842
 }
