@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-17T10:13:33",
+"atualizado": "2026-12-17T10:18:23",
 "horas": 24,
 "relampago": [
 {
@@ -519,6 +519,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB4349746603",
+"cod": "R75",
+"nome": "Kit 4 Camisetas Canelada Americana Masculina Ribana Premium",
+"preco": 75.0,
+"de": 131.5,
+"desconto": 42,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_717390-MLB100098084204_122025-AB-kit-4-camisetas-canelada-americana-masculina-ribana-premium.jpg",
+"link": "https://meli.la/1SjoGph",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-17T10:15:14",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Moda"
+},
 {
 "item": "MLB18217029",
 "cod": "R74",
@@ -3142,5 +3161,5 @@
 "cat": "Casa e decoração"
 }
 ],
-"n_anteriores": 1791
+"n_anteriores": 1790
 }
