@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-17T17:12:19",
+"atualizado": "2026-12-17T17:22:11",
 "horas": 24,
 "relampago": [
 {
@@ -63,6 +63,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB63247353",
+"cod": "R10",
+"nome": "Fritadeira Elétrica Air Fryer Philco PAF12A Barbecue Digital 12L Preta - 220V",
+"preco": 489.02,
+"de": 1254.0,
+"desconto": 61,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_929367-MLA101187584990_122025-AB.jpg",
+"link": "https://meli.la/2EsrniG",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-17T17:17:10",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "MLB76409397",
 "cod": "R09",
