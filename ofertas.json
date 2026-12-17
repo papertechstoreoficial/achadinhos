@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-17T18:29:51",
+"atualizado": "2026-12-17T18:53:04",
 "horas": 24,
 "relampago": [
 {
@@ -63,6 +63,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB51435621",
+"cod": "R23",
+"nome": "Monitor Gamer Samsung Essential S3, 24\" FHD, 120 Hz, HDMI, Preto",
+"preco": 507.3,
+"de": 899.0,
+"desconto": 43,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_652104-MLA96195278152_102025-AB.jpg",
+"link": "https://meli.la/2S2Wbmo",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-17T18:47:08",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Gamers"
+},
 {
 "item": "MLB67841910",
 "cod": "R22",
@@ -2152,83 +2171,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Relógios"
-},
-{
-"item": "22893738408",
-"cod": "R08",
-"nome": "Jogo de Lençol 400 Fios Extra Macio c/ Fronhas Ponto Palito Berço Solteiro Casal Queen King 02 e 03 Peças",
-"preco": 14.89,
-"de": 49.63,
-"desconto": 70,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6peqntiscvk4c",
-"link": "https://s.shopee.com.br/2Lae74oKjU",
-"nota": 4.8,
-"vendas": 70810,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-16T18:46:26",
-"loja": null,
-"status": "ativa",
-"cat": "Cama mesa e banho"
-},
-{
-"item": "58200253216",
-"cod": "R07",
-"nome": "Kit C/2 e KitC/4 Travesseiro Pluma de Ganso Confortavel e Macio Antiacaro 50x70cm",
-"preco": 30.9,
-"de": 90.88,
-"desconto": 66,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgjve1j1ueww5a",
-"link": "https://s.shopee.com.br/9pgf4Jggue",
-"nota": 4.6,
-"vendas": 27480,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-16T18:45:56",
-"loja": null,
-"status": "ativa",
-"cat": "Cama mesa e banho"
-},
-{
-"item": "23998316312",
-"cod": "R06",
-"nome": "155L/180L/195L Caixa Multifuncional De Armazenamento De Grande Capacidade Para Colchas E Roupas Domésticas",
-"preco": 23.99,
-"de": 104.3,
-"desconto": 77,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/br-11134207-820lm-mskyp8zm718k5a",
-"link": "https://s.shopee.com.br/5VXfssPYHF",
-"nota": 4.7,
-"vendas": 3147,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-16T18:45:27",
-"loja": null,
-"status": "ativa",
-"cat": "Cama mesa e banho"
-},
-{
-"item": "MLB4672569081",
-"cod": "R05",
-"nome": "Kit 5 Camisetas Treino Masculina Lisa Básica Academia Secar",
-"preco": 50.99,
-"de": 159.0,
-"desconto": 67,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_789604-MLB117700299222_102026-AB-kit-5-camisetas-treino-masculina-lisa-basica-academia-secar.jpg",
-"link": "https://meli.la/27wXEkb",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-16T18:44:38",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Moda"
 }
 ],
-"n_anteriores": 1866
+"n_anteriores": 1870
 }
