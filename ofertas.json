@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-17T16:57:46",
+"atualizado": "2026-12-17T17:12:19",
 "horas": 24,
 "relampago": [
 {
@@ -63,6 +63,44 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB76409397",
+"cod": "R09",
+"nome": "Panela De Pressão Elétrica Digital 6l, Fmaxx, Inox 1000w",
+"preco": 260.1,
+"de": 699.0,
+"desconto": 62,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_732513-MLA114313041402_082026-AB.jpg",
+"link": "https://meli.la/2JnxwWz",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-17T17:03:37",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
+{
+"item": "49368850144",
+"cod": "R08",
+"nome": "Copo Térmico 473ml GTA VI",
+"preco": 48.0,
+"de": 129.73,
+"desconto": 63,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-820mg-mtzidcihks1vf6",
+"link": "https://s.shopee.com.br/7fcF9l4N8p",
+"nota": 4.9,
+"vendas": 310,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-17T17:02:48",
+"loja": null,
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "MLB66517451",
 "cod": "R07",
@@ -2458,5 +2496,5 @@
 "cat": "Achados"
 }
 ],
-"n_anteriores": 1848
+"n_anteriores": 1846
 }
