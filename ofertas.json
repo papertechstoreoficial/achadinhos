@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-17T06:26:29",
+"atualizado": "2026-12-17T06:45:19",
 "horas": 24,
 "relampago": [
 {
@@ -614,6 +614,44 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "58215233608",
+"cod": "R48",
+"nome": "Kit Tampas de Plástico Descartáveis Para Alimentos Potes Conservação Vedação Multiuso",
+"preco": 11.99,
+"de": 99.92,
+"desconto": 88,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-820ln-msk9pbf6t2isd4",
+"link": "https://s.shopee.com.br/8AYV41juh6",
+"nota": 4.3,
+"vendas": 18551,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-17T06:41:51",
+"loja": null,
+"status": "ativa",
+"cat": "Cozinha"
+},
+{
+"item": "MLB37950056",
+"cod": "R47",
+"nome": "Air Fryer Dako 5 Litros Inox Digital 1700W Painel Touch 8 Funções e Cesto Antiaderente",
+"preco": 217.15,
+"de": 599.0,
+"desconto": 63,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_732957-MLA99645361406_122025-AB.jpg",
+"link": "https://meli.la/2AVvbxv",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-17T06:41:01",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "21798317249",
 "cod": "R46",
@@ -2800,5 +2838,5 @@
 "cat": "Esporte"
 }
 ],
-"n_anteriores": 1797
+"n_anteriores": 1796
 }
