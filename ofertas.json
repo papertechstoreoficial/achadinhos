@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-17T17:40:38",
+"atualizado": "2026-12-17T17:57:12",
 "horas": 24,
 "relampago": [
 {
@@ -63,6 +63,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB41647823",
+"cod": "R17",
+"nome": "Cooktop De Indução 2 Boca Preto Com Trava De Segurança Painel Touch Screen",
+"preco": 339.4,
+"de": 749.9,
+"desconto": 54,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_732648-MLA99478698780_112025-AB.jpg",
+"link": "https://meli.la/19ow5Ae",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-17T17:46:58",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB75638683",
 "cod": "R16",
