@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-17T20:39:45",
+"atualizado": "2026-12-17T20:53:17",
 "horas": 24,
 "relampago": [
 {
@@ -101,6 +101,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB62391404",
+"cod": "R35",
+"nome": "Air Fryer Oven Britânia 11L 8 Funções 1800W Painel Digital BAF11A",
+"preco": 329.0,
+"de": 473.1,
+"desconto": 30,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_788191-MLA105750115584_022026-AB.jpg",
+"link": "https://meli.la/1TMAr3s",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-17T20:41:24",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "MLB66895633",
 "cod": "R34",
@@ -2266,83 +2285,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "58211414156",
-"cod": "R14",
-"nome": "Extensão 5 Metros Bivolt 5 Tomadas E 4 Usb 1 Pd Led Bivolt Com botão WKC-541",
-"preco": 41.99,
-"de": 80.75,
-"desconto": 48,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/sg-11134201-823r3-mopo7ou7bgnhf1",
-"link": "https://s.shopee.com.br/8Krua8xGt4",
-"nota": 4.9,
-"vendas": 155,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-16T20:43:17",
-"loja": null,
-"status": "ativa",
-"cat": "Achados"
-},
-{
-"item": "58203263616",
-"cod": "R13",
-"nome": "Headset Gamer 7.1 Surround Rgb Delta-f7140 Com Microfone Para Pc E Console",
-"preco": 54.78,
-"de": 210.69,
-"desconto": 74,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/br-11134207-820lk-moa3sgm6molj9c",
-"link": "https://s.shopee.com.br/4fyXYZtqSU",
-"nota": 4.9,
-"vendas": 753,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-16T20:42:09",
-"loja": null,
-"status": "ativa",
-"cat": "Fones e áudio"
-},
-{
-"item": "19699566533",
-"cod": "R12",
-"nome": "Creatina Monohidratada 300g WeFit",
-"preco": 26.9,
-"de": 89.67,
-"desconto": 70,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/br-11134207-820lo-mlrwzi26jsao8c",
-"link": "https://s.shopee.com.br/AKcyxgO5jP",
-"nota": 4.9,
-"vendas": 676,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-16T20:41:07",
-"loja": null,
-"status": "ativa",
-"cat": "Saúde e bem-estar"
-},
-{
-"item": "MLB5225236028",
-"cod": "R11",
-"nome": "Opk Relógio Masculino Original Prata À Prova D'água 6010",
-"preco": 98.69,
-"de": 240.0,
-"desconto": 58,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_907844-MLB82669186517_022025-AB-opk-relogio-masculino-original-prata-prova-dagua-6010.jpg",
-"link": "https://meli.la/1PaSrJi",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-16T20:39:51",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Relógios"
 }
 ],
-"n_anteriores": 1868
+"n_anteriores": 1872
 }
