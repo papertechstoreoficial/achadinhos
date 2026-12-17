@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-16T23:56:21",
+"atualizado": "2026-12-17T00:16:05",
 "horas": 24,
 "relampago": [
 {
@@ -652,6 +652,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB54892871",
+"cod": "R39",
+"nome": "Máscara de Cílios The Colossal Bubble À Prova D'Água Very Black Maybelline NY 37G",
+"preco": 59.0,
+"de": 121.1,
+"desconto": 51,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_909726-MLA112155298538_062026-AB.jpg",
+"link": "https://meli.la/1JZf1W1",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-17T00:12:59",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Beleza"
+},
 {
 "item": "20197726295",
 "cod": "R38",
@@ -2760,45 +2779,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Celulares"
-},
-{
-"item": "MLB56676058",
-"cod": "R91",
-"nome": "Tablet Lenovo Tab 10.1¨ Wifi 5 64gb 4gb De Ram Android 14 Cinza",
-"preco": 898.2,
-"de": 1784.0,
-"desconto": 49,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_684905-MLA106055190360_022026-AB.jpg",
-"link": "https://meli.la/2fAqf7w",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-16T00:13:07",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Tech e informática"
-},
-{
-"item": "MLB17822926",
-"cod": "R90",
-"nome": "Relógio Casio G-Shock Masculino Carbon GA-2100-1A1DR Preto",
-"preco": 426.55,
-"de": 899.0,
-"desconto": 52,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_757319-MLA99943817013_112025-AB.jpg",
-"link": "https://meli.la/1v3bb3Z",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-15T23:57:34",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Relógios"
 }
 ],
-"n_anteriores": 1792
+"n_anteriores": 1794
 }
