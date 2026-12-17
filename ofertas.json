@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-17T08:59:30",
+"atualizado": "2026-12-17T09:11:47",
 "horas": 24,
 "relampago": [
 {
@@ -557,6 +557,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB41010745",
+"cod": "R64",
+"nome": "Mega DHA Ômega 3 Ultra Concentrado 120 Cápsula Vitafor",
+"preco": 127.81,
+"de": 236.0,
+"desconto": 45,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_748911-MLA121596460810_122026-AB.jpg",
+"link": "https://meli.la/2EVqvJR",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-17T09:06:05",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB3587197639",
 "cod": "R63",
@@ -3009,5 +3028,5 @@
 "cat": "Moda"
 }
 ],
-"n_anteriores": 1794
+"n_anteriores": 1793
 }
