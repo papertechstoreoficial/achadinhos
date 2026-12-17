@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-17T07:29:49",
+"atualizado": "2026-12-17T07:46:11",
 "horas": 24,
 "relampago": [
 {
@@ -595,6 +595,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB2114663311",
+"cod": "R54",
+"nome": "Smart Tv Philco 60 P60crb 4k Uhd Led Roku Dolby Audio Wi-fi",
+"preco": 2699.0,
+"de": 4999.0,
+"desconto": 45,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_816901-MLB118627270422_102026-AB.jpg",
+"link": "https://meli.la/22KyXot",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-17T07:41:11",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "TVs e Vídeo"
+},
 {
 "item": "MLB80143082",
 "cod": "R53",
