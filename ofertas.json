@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-17T14:09:09",
+"atualizado": "2026-12-17T14:26:43",
 "horas": 24,
 "relampago": [
 {
@@ -134,30 +134,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Gamers"
-},
-{
-"item": "58204513889",
-"cod": "R65",
-"nome": "Nobreak Portátil AITEK ANB-036 10400mAh - 36W para Roteadores e Câmeras",
-"preco": 166.91,
-"de": 720.0,
-"desconto": 77,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-81zu7-mktnhga7gsn7ee",
-"link": "https://s.shopee.com.br/5qAVf0bh4b",
-"nota": 4.9,
-"vendas": 132,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-16T14:23:52",
-"loja": null,
-"status": "ativa",
-"cat": "Fotos e vídeos"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB80547214",
+"cod": "R99",
+"nome": "Móvel Xiaomi Little C85 8 Gb Ram Preto",
+"preco": 1139.0,
+"de": 1699.0,
+"desconto": 32,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_687298-MLA117718181180_102026-AB.jpg",
+"link": "https://meli.la/2XhGghK",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-17T14:24:28",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Celulares"
+},
 {
 "item": "MLB80561750",
 "cod": "R98",
@@ -2513,45 +2513,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB37313125",
-"cod": "R66",
-"nome": "Relógio Casio G-shock Masculino Digital Dw-5600uhr-1dr",
-"preco": 295.0,
-"de": 709.0,
-"desconto": 58,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_904874-MLA112812959417_062026-AB.jpg",
-"link": "https://meli.la/2Uj7jCG",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-16T14:24:38",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Relógios"
-},
-{
-"item": "MLB48810551",
-"cod": "R64",
-"nome": "Jogo De Toalhas Buddemeyer Bella Extra Soft Banho 4 Grafite/cinza Lisa",
-"preco": 134.92,
-"de": 229.9,
-"desconto": 41,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_992849-MLA100187157773_122025-AB.jpg",
-"link": "https://meli.la/1ofZx9P",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-16T14:12:08",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Cama mesa e banho"
 }
 ],
-"n_anteriores": 1837
+"n_anteriores": 1840
 }
