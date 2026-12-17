@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-16T22:21:12",
+"atualizado": "2026-12-16T22:45:45",
 "horas": 24,
 "relampago": [
 {
@@ -652,6 +652,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB79736731",
+"cod": "R28",
+"nome": "Patinete Elétrico Yoyo V01 500W com 30km de Autonomia e Freio ABS",
+"preco": 1320.0,
+"de": 2499.0,
+"desconto": 47,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_883984-MLA120302645865_102026-AB.jpg",
+"link": "https://meli.la/2vUnwt1",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-16T22:36:20",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Esporte"
+},
 {
 "item": "MLB35152824",
 "cod": "R27",
@@ -2722,83 +2741,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Acessórios para celular"
-},
-{
-"item": "MLB54353527",
-"cod": "R82",
-"nome": "Growth Pré-treino 300g Haze Mais Energia No Treino Sabor Uva",
-"preco": 69.2,
-"de": 114.9,
-"desconto": 39,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_671402-MLA91374146569_082025-AB.jpg",
-"link": "https://meli.la/2DsDuk4",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-15T22:38:42",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
-},
-{
-"item": "MLB55467027",
-"cod": "R81",
-"nome": "Samsung Galaxy Tab S10 Lite 10.9\" 128 GB 6 GB RAM Wi-Fi com S Pen Cinza",
-"preco": 2228.0,
-"de": 3799.0,
-"desconto": 41,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_840023-MLA115978083965_082026-AB.jpg",
-"link": "https://meli.la/2UDagjp",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-15T22:38:41",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
-},
-{
-"item": "21099552315",
-"cod": "R80",
-"nome": "Fone de Ouvido Bluetooth Sem Fio Digital Alta Qualidade Intra Auricular-B4",
-"preco": 47.99,
-"de": 104.33,
-"desconto": 54,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/br-11134207-820lq-mvmulr6ts35s36",
-"link": "https://s.shopee.com.br/2BHFmx0kMw",
-"nota": 4.8,
-"vendas": 481,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-15T22:38:23",
-"loja": null,
-"status": "ativa",
-"cat": "Fones e áudio"
-},
-{
-"item": "23198284438",
-"cod": "R79",
-"nome": "Garrafa Térmica 1.2L com Alça Giratória -Multifuncional Copo Térmico Inox Portátil+ | C/ Canudo & Tampa",
-"preco": 65.0,
-"de": 138.3,
-"desconto": 53,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/br-11134207-820mc-mnwjy5zghv5s06",
-"link": "https://s.shopee.com.br/1ClCuF9F4",
-"nota": 4.9,
-"vendas": 64,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-15T22:38:09",
-"loja": null,
-"status": "ativa",
-"cat": "Cozinha"
 }
 ],
-"n_anteriores": 1790
+"n_anteriores": 1794
 }
