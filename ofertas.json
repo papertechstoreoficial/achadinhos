@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-16T21:40:16",
+"atualizado": "2026-12-16T21:47:56",
 "horas": 24,
 "relampago": [
 {
@@ -918,6 +918,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB65503990",
+"cod": "R22",
+"nome": "Celular Samsung Galaxy S26 Ultra 5G, 256GB, 12GB RAM, Câmera Quádrupla, Tela Grande de 6.9\" Violeta",
+"preco": 6029.0,
+"de": 11999.0,
+"desconto": 49,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_747143-MLA109132011356_042026-AB.jpg",
+"link": "https://meli.la/2fTVGD9",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-16T21:42:00",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Celulares"
+},
 {
 "item": "MLB1027172677",
 "cod": "R21",
@@ -3180,5 +3199,5 @@
 "cat": "Esporte"
 }
 ],
-"n_anteriores": 1768
+"n_anteriores": 1767
 }
