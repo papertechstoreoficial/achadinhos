@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-17T00:53:05",
+"atualizado": "2026-12-17T01:11:34",
 "horas": 24,
 "relampago": [
 {
@@ -652,6 +652,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB42786563",
+"cod": "R41",
+"nome": "Moto Elétrica Infantil Motinha Triciclo Passeio Brinquedo Cor Branco",
+"preco": 505.91,
+"de": 1290.0,
+"desconto": 60,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_696615-MLA121650945192_122026-AB.jpg",
+"link": "https://meli.la/2fMuXos",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-17T01:06:29",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Infantil"
+},
 {
 "item": "MLB43444252",
 "cod": "R40",
@@ -2760,26 +2779,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Saúde e bem-estar"
-},
-{
-"item": "MLB64911296",
-"cod": "R93",
-"nome": "Campainha Sem Fio Com Bateria Cib 101s Branca",
-"preco": 44.39,
-"de": 79.9,
-"desconto": 44,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_701594-MLA105122058078_012026-AB.jpg",
-"link": "https://meli.la/2bZuaWQ",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-16T01:03:21",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 1794
+"n_anteriores": 1795
 }
