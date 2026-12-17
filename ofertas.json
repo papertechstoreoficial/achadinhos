@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-17T06:45:19",
+"atualizado": "2026-12-17T06:56:01",
 "horas": 24,
 "relampago": [
 {
@@ -614,6 +614,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB50844775",
+"cod": "R49",
+"nome": "Carro Utv Elétrico Wild Rosa Para Criança Abre Portas Luz Led Com Musica Bribri UTV Wild Racer",
+"preco": 697.0,
+"de": 1464.0,
+"desconto": 52,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_669079-MLA111994529563_052026-AB.jpg",
+"link": "https://meli.la/22ZPuXB",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-17T06:52:07",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Infantil"
+},
 {
 "item": "58215233608",
 "cod": "R48",
