@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-17T14:01:10",
+"atualizado": "2026-12-17T14:09:09",
 "horas": 24,
 "relampago": [
 {
@@ -158,6 +158,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB80561750",
+"cod": "R98",
+"nome": "Ventilador de Coluna 16 pás Turbo Preto 40cm, 3 Velocidades, Ventisol",
+"preco": 169.9,
+"de": 249.9,
+"desconto": 32,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_838354-MLA117827549646_102026-AB.jpg",
+"link": "https://meli.la/1Z6MpFo",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-17T14:04:13",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Casa e decoração"
+},
 {
 "item": "MLB18995413",
 "cod": "R97",
