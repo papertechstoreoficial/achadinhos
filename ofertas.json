@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-16T20:55:51",
+"atualizado": "2026-12-16T21:02:12",
 "horas": 24,
 "relampago": [
 {
@@ -1013,6 +1013,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB4112461965",
+"cod": "R15",
+"nome": "Calça Jeans Feminina Wide Leg Reta Cintura Alta",
+"preco": 49.99,
+"de": 129.9,
+"desconto": 61,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_637374-MLB118786785999_102026-AB-calca-jeans-feminina-wide-leg-reta-cintura-alta.jpg",
+"link": "https://meli.la/1SgBuBq",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-16T20:54:24",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Moda"
+},
 {
 "item": "58211414156",
 "cod": "R14",
@@ -3256,5 +3275,5 @@
 "cat": "Esporte"
 }
 ],
-"n_anteriores": 1762
+"n_anteriores": 1761
 }
