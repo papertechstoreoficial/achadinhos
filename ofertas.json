@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-17T19:33:06",
+"atualizado": "2026-12-17T19:59:19",
 "horas": 24,
 "relampago": [
 {
@@ -82,6 +82,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB4746424594",
+"cod": "R29",
+"nome": "Esmerilhadeira Angular Corte E Desbaste 115mm 850w Makita",
+"preco": 314.1,
+"de": 479.9,
+"desconto": 34,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_639212-MLB121526523243_112026-AB-esmerilhadeira-angular-corte-e-desbaste-115mm-850w-makita.jpg",
+"link": "https://meli.la/2SjqT86",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-17T19:50:02",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB62787157",
 "cod": "R28",
@@ -2228,26 +2247,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Relógios"
-},
-{
-"item": "MLB39335649",
-"cod": "R10",
-"nome": "Berço Portátil Infantil Cercado Desmontável 2 Alturas Mosquiteiro Colchonete Até 15kg Lazy Maxi Baby",
-"preco": 293.55,
-"de": 699.99,
-"desconto": 58,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_888998-MLA121095021444_122026-AB.jpg",
-"link": "https://meli.la/1TsvzYE",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-16T19:56:37",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Infantil"
 }
 ],
-"n_anteriores": 1869
+"n_anteriores": 1870
 }
