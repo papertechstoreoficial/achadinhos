@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-17T13:28:42",
+"atualizado": "2026-12-17T13:34:58",
 "horas": 24,
 "relampago": [
 {
@@ -158,6 +158,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB54741176",
+"cod": "R94",
+"nome": "Purificador De Água Electrolux Touch Pe12g Grafite Bivolt",
+"preco": 593.99,
+"de": 899.9,
+"desconto": 33,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_964944-MLA96878201275_102025-AB.jpg",
+"link": "https://meli.la/1xfCYV6",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-17T13:30:10",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB79489248",
 "cod": "R93",
