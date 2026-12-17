@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-17T07:46:11",
+"atualizado": "2026-12-17T08:01:54",
 "horas": 24,
 "relampago": [
 {
@@ -571,30 +571,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Beleza"
-},
-{
-"item": "22597765357",
-"cod": "R01",
-"nome": "Carregador Sem Fio 3 em 1 Magnético MagSafe 15W Dobrável para iPhone Apple Watch e Fones",
-"preco": 59.39,
-"de": 169.0,
-"desconto": 65,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820m1-mv41m6lcv3lu65",
-"link": "https://s.shopee.com.br/9pghXSQAHt",
-"nota": 4.7,
-"vendas": 54,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-16T07:58:26",
-"loja": null,
-"status": "ativa",
-"cat": "Acessórios para celular"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB5396883034",
+"cod": "R55",
+"nome": "Calça Cargo Feminina Wide Leg Cintura Alta Jeans Stillger",
+"preco": 62.99,
+"de": 110.9,
+"desconto": 43,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_659521-MLB121241068984_122026-AB-calca-cargo-feminina-wide-leg-cintura-alta-jeans-stillger.jpg",
+"link": "https://meli.la/1sLyfZW",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-17T07:56:32",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Moda"
+},
 {
 "item": "MLB2114663311",
 "cod": "R54",
@@ -2893,26 +2893,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "MLB64134227",
-"cod": "R02",
-"nome": "Balança De Bioimpedância 8 Sensores Relaxmedic Digital Preto",
-"preco": 349.96,
-"de": 999.9,
-"desconto": 65,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_893907-MLA107580271409_022026-AB.jpg",
-"link": "https://meli.la/118wJms",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-16T07:59:43",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Saúde e bem-estar"
 }
 ],
-"n_anteriores": 1795
+"n_anteriores": 1796
 }
