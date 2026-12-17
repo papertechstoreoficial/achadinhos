@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-17T20:16:51",
+"atualizado": "2026-12-17T20:39:45",
 "horas": 24,
 "relampago": [
 {
@@ -101,6 +101,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB66895633",
+"cod": "R34",
+"nome": "Air Fryer Oven Philco 16L Digital com Visor PAF16C",
+"preco": 429.0,
+"de": 623.96,
+"desconto": 31,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_787079-MLA118415710750_102026-AB.jpg",
+"link": "https://meli.la/1xteU1p",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-17T20:35:09",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "20899761631",
 "cod": "R33",
