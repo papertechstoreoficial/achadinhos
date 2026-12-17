@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-16T22:12:05",
+"atualizado": "2026-12-16T22:21:12",
 "horas": 24,
 "relampago": [
 {
@@ -652,6 +652,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB35152824",
+"cod": "R27",
+"nome": "Placa De Vídeo MSI RTX 3050 LP OC NVIDIA Geforce 6GB GDDR6",
+"preco": 1582.0,
+"de": 3082.0,
+"desconto": 48,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_935641-MLA99453190476_112025-AB.jpg",
+"link": "https://meli.la/1Tue147",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-16T22:13:17",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Tech e informática"
+},
 {
 "item": "58267468674",
 "cod": "R26",
@@ -2779,83 +2798,7 @@
 "loja": null,
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB60939484",
-"cod": "R78",
-"nome": "Alto-falante portátil Jbl Partybox Encore Essential 2 preto",
-"preco": 1369.0,
-"de": 2400.0,
-"desconto": 42,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_726957-MLA99384113704_112025-AB.jpg",
-"link": "https://meli.la/1WBNWL6",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-15T22:18:07",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Fones e áudio"
-},
-{
-"item": "MLB74912596",
-"cod": "R77",
-"nome": "Kit 10 Potes 750ml Com Tampa Trava Plástico Transparente Para Mantimentos E Alimentos Marmita Organizador De Cozinha Gel",
-"preco": 31.99,
-"de": 55.9,
-"desconto": 42,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_770265-MLA117214172384_102026-AB.jpg",
-"link": "https://meli.la/1uvBT8T",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-15T22:18:06",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Cozinha"
-},
-{
-"item": "22094003196",
-"cod": "R76",
-"nome": "Moto Serra Elétrica 12 Polegadas Potente 3000W Brushless Com 2 Baterias",
-"preco": 336.7,
-"de": 990.29,
-"desconto": 66,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/br-11134207-820l4-mpnykewkfjeqb6",
-"link": "https://s.shopee.com.br/6AnOWt3XKz",
-"nota": 4.8,
-"vendas": 625,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-15T22:17:47",
-"loja": null,
-"status": "ativa",
-"cat": "Achados"
-},
-{
-"item": "23693727464",
-"cod": "R75",
-"nome": "Coqueiro artificial de 60/80/120CM de altura e 12/18/24 folhas, o coqueiro artificial traz estilo tropical para sua deco",
-"preco": 26.99,
-"de": 89.97,
-"desconto": 70,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6qsyjkfs7k798",
-"link": "https://s.shopee.com.br/2Vu6A7r5Xu",
-"nota": 4.8,
-"vendas": 5846,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-15T22:17:27",
-"loja": null,
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 1786
+"n_anteriores": 1790
 }
