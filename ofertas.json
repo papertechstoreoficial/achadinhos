@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-16T23:13:10",
+"atualizado": "2026-12-16T23:23:29",
 "horas": 24,
 "relampago": [
 {
@@ -652,6 +652,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB40182826",
+"cod": "R34",
+"nome": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
+"preco": 136.9,
+"de": 349.9,
+"desconto": 60,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_827032-MLA100010410071_122025-AB.jpg",
+"link": "https://meli.la/2RbV6P8",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-16T23:17:58",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Saúde e bem-estar"
+},
 {
 "item": "23493088476",
 "cod": "R33",
@@ -2743,5 +2762,5 @@
 "cat": "Celulares"
 }
 ],
-"n_anteriores": 1795
+"n_anteriores": 1794
 }
