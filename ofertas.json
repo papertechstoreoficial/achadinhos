@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-16T21:02:12",
+"atualizado": "2026-12-16T21:13:53",
 "horas": 24,
 "relampago": [
 {
@@ -1013,6 +1013,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB53177097",
+"cod": "R16",
+"nome": "Smartphone OPPO A5 Pro 5G 256GB 8GB Física, 8GB RAM Virtual Bateria 5800 mAh Câmera AI 50MP NFC IP69 Marrom Chocolate",
+"preco": 1329.0,
+"de": 2899.0,
+"desconto": 54,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_644590-MLA115438009762_082026-AB.jpg",
+"link": "https://meli.la/2bHfJnm",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-16T21:07:46",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Celulares"
+},
 {
 "item": "MLB4112461965",
 "cod": "R15",
