@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-18T07:33:55",
+"atualizado": "2026-12-18T07:46:34",
 "horas": 24,
 "relampago": [
 {
@@ -63,6 +63,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB25656157",
+"cod": "R79",
+"nome": "Patinete Infantil 3 Rodas Com Led Som E Cesta Menino Menina Cor Rosa",
+"preco": 78.9,
+"de": 149.9,
+"desconto": 47,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_829394-MLA99479039346_112025-AB.jpg",
+"link": "https://meli.la/17KZ8cC",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-18T07:40:59",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Esporte"
+},
 {
 "item": "MLB27360661",
 "cod": "R78",
@@ -2323,26 +2342,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "MLB2114663311",
-"cod": "R54",
-"nome": "Smart Tv Philco 60 P60crb 4k Uhd Led Roku Dolby Audio Wi-fi",
-"preco": 2699.0,
-"de": 4999.0,
-"desconto": 45,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_816901-MLB118627270422_102026-AB.jpg",
-"link": "https://meli.la/22KyXot",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-17T07:41:11",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "TVs e Vídeo"
 }
 ],
-"n_anteriores": 1893
+"n_anteriores": 1894
 }
