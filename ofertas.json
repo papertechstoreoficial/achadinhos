@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-18T00:56:00",
+"atualizado": "2026-12-18T01:12:16",
 "horas": 24,
 "relampago": [
 {
@@ -63,6 +63,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB19617679",
+"cod": "R63",
+"nome": "Micro-ondas Electrolux Branco 23L Efficient ME23B",
+"preco": 457.72,
+"de": 659.0,
+"desconto": 30,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_742060-MLA99449598594_112025-AB.jpg",
+"link": "https://meli.la/2sLhZdd",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-18T01:07:56",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB3831670281",
 "cod": "R62",
@@ -2285,26 +2304,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB42786563",
-"cod": "R41",
-"nome": "Moto Elétrica Infantil Motinha Triciclo Passeio Brinquedo Cor Branco",
-"preco": 505.91,
-"de": 1290.0,
-"desconto": 60,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_696615-MLA121650945192_122026-AB.jpg",
-"link": "https://meli.la/2fMuXos",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-17T01:06:29",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Infantil"
 }
 ],
-"n_anteriores": 1886
+"n_anteriores": 1887
 }
