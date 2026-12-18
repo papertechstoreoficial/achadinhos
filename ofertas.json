@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-18T08:36:45",
+"atualizado": "2026-12-18T08:44:29",
 "horas": 24,
 "relampago": [
 {
@@ -63,6 +63,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB21571991",
+"cod": "R89",
+"nome": "Box Harry Potter Premium Vermelho (7 Livros em capa dura) - Rowling, J.K. - Rocco - Capa Dura",
+"preco": 427.27,
+"de": 799.9,
+"desconto": 46,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_649900-MLA120804162538_112026-AB.jpg",
+"link": "https://meli.la/2MFstZY",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-18T08:42:43",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB24028629",
 "cod": "R88",
