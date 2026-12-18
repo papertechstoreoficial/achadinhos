@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-18T08:04:00",
+"atualizado": "2026-12-18T08:15:29",
 "horas": 24,
 "relampago": [
 {
@@ -63,6 +63,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB40183218",
+"cod": "R81",
+"nome": "Whey Protein Concentrado 1kg Chocolate Branco Dark Lab",
+"preco": 136.0,
+"de": 349.9,
+"desconto": 61,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_941748-MLA99933256895_112025-AB.jpg",
+"link": "https://meli.la/19U1cEG",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-18T08:13:34",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Saúde e bem-estar"
+},
 {
 "item": "MLB18308508",
 "cod": "R80",
@@ -2344,5 +2363,5 @@
 "cat": "AUTO - Peças e Acessórios"
 }
 ],
-"n_anteriores": 1895
+"n_anteriores": 1894
 }
