@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-18T09:35:06",
+"atualizado": "2026-12-18T09:46:25",
 "horas": 24,
 "relampago": [
 {
@@ -63,6 +63,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB64695594",
+"cod": "R97",
+"nome": "Formula Natural Fresh Meat Gatos Castrados Carne 10,1kg",
+"preco": 278.44,
+"de": 449.9,
+"desconto": 38,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_790046-MLA104908144410_012026-AB.jpg",
+"link": "https://meli.la/1sRGLbR",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-18T09:44:27",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Pet"
+},
 {
 "item": "MLB68938678",
 "cod": "R96",
@@ -2323,26 +2342,7 @@
 "loja": null,
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB50181290",
-"cod": "R70",
-"nome": "Parafusadeira Furadeira C/ 2 Baterias Maleta Kit Completo Led Eixo Flexível Vários Níveis Torque Simake",
-"preco": 119.9,
-"de": 299.0,
-"desconto": 59,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_835659-MLA116548375638_092026-AB.jpg",
-"link": "https://meli.la/2vX2taU",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-17T09:42:18",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 1901
+"n_anteriores": 1902
 }
