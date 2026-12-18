@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-18T08:44:29",
+"atualizado": "2026-12-18T09:03:26",
 "horas": 24,
 "relampago": [
 {
@@ -63,6 +63,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB27411322",
+"cod": "R90",
+"nome": "Conjunto Assadeiras 6 peças com Tampa Vermelha Marinex",
+"preco": 119.0,
+"de": 199.0,
+"desconto": 40,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_820404-MLA99457486300_112025-AB.jpg",
+"link": "https://meli.la/2kLDAPo",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-18T09:00:08",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "MLB21571991",
 "cod": "R89",
@@ -2342,26 +2361,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB3587197639",
-"cod": "R63",
-"nome": "Projetor Smart Portátil Full Hd 4k Bluetooth Android Wifi Branco 127/220v",
-"preco": 179.99,
-"de": 359.9,
-"desconto": 49,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_645947-MLB88739179054_082025-AB.jpg",
-"link": "https://meli.la/2L9xYxc",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-17T08:56:05",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "TVs e Vídeo"
 }
 ],
-"n_anteriores": 1898
+"n_anteriores": 1899
 }
