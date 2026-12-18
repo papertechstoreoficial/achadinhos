@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-18T00:25:40",
+"atualizado": "2026-12-18T00:38:39",
 "horas": 24,
 "relampago": [
 {
@@ -2285,26 +2285,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Infantil"
-},
-{
-"item": "MLB43444252",
-"cod": "R40",
-"nome": "Principia Kit Primeira Rotina C/ Gl-02 + Ah-2 + Ps-01 Fps60",
-"preco": 85.0,
-"de": 162.0,
-"desconto": 47,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_805750-MLA101175903019_122025-AB.jpg",
-"link": "https://meli.la/1n1hKps",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-17T00:36:02",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 1885
+"n_anteriores": 1886
 }
