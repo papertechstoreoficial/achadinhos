@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-17T22:00:52",
+"atualizado": "2026-12-17T22:12:50",
 "horas": 24,
 "relampago": [
 {
@@ -82,6 +82,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB63335606",
+"cod": "R46",
+"nome": "Celular Samsung Galaxy A17 5G Com IA, 128gb, 4gb Ram, Câm De 50mp, Tela De 6.7\", Nfc, Ip54 - Preto",
+"preco": 1025.0,
+"de": 1855.0,
+"desconto": 44,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_864503-MLA118251143201_092026-AB.jpg",
+"link": "https://meli.la/2Av1jvN",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-17T22:10:15",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Celulares"
+},
 {
 "item": "57768501691",
 "cod": "R45",
@@ -2247,83 +2266,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Tech e informática"
-},
-{
-"item": "58267468674",
-"cod": "R26",
-"nome": "3M Bivolt 110V–220V Cortina de Luz Natal Estrela 5 Pontas, Pisca-pisca LED, Quintal KL-511",
-"preco": 32.99,
-"de": 99.97,
-"desconto": 67,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/br-11134207-820m8-msnpda76ji100f",
-"link": "https://s.shopee.com.br/5VXjJfB3xc",
-"nota": 4.9,
-"vendas": 6423,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-16T22:05:29",
-"loja": null,
-"status": "ativa",
-"cat": "Cama mesa e banho"
-},
-{
-"item": "58250219337",
-"cod": "R25",
-"nome": "Caneca Misturadora Automática Elétrica USB Bateria Recarregável Mixer Café 380ml",
-"preco": 33.88,
-"de": 121.0,
-"desconto": 72,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/br-11134207-81zts-mktlcixqn18h4e",
-"link": "https://s.shopee.com.br/9fNEwfAFUH",
-"nota": 4.9,
-"vendas": 5478,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-16T22:04:23",
-"loja": null,
-"status": "ativa",
-"cat": "Cozinha"
-},
-{
-"item": "23897335313",
-"cod": "R24",
-"nome": "Organizador Móvel Com 4 Prateleiras Para Diversos Itens Com Rodinha",
-"preco": 42.97,
-"de": 252.76,
-"desconto": 83,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/br-11134207-820lx-mrpvpm4qg3k65b",
-"link": "https://s.shopee.com.br/4fyYzRKoJW",
-"nota": 4.8,
-"vendas": 4665,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-16T22:03:18",
-"loja": null,
-"status": "ativa",
-"cat": "Organização e bolsas"
-},
-{
-"item": "MLB58372375",
-"cod": "R23",
-"nome": "Smart Tv Samsung Led 50 Lh50befh4ggxzd Led Crystal Processor 4k Uhd Tizen 110v/220v",
-"preco": 2295.0,
-"de": 4499.0,
-"desconto": 48,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_798903-MLA95579597211_102025-AB.jpg",
-"link": "https://meli.la/1jC4PzS",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-16T22:02:13",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "TVs e Vídeo"
 }
 ],
-"n_anteriores": 1874
+"n_anteriores": 1877
 }
