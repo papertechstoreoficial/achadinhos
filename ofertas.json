@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-18T16:02:32",
+"atualizado": "2026-12-18T16:28:42",
 "horas": 24,
 "relampago": [
 {
@@ -234,6 +234,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB74912596",
+"cod": "R31",
+"nome": "Kit 10 Potes 750ml Com Tampa Trava Plástico Transparente Para Mantimentos E Alimentos Marmita Organizador De Cozinha Gel",
+"preco": 31.99,
+"de": 55.9,
+"desconto": 42,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_770265-MLA117214172384_102026-AB.jpg",
+"link": "https://meli.la/1uvBT8T",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-18T16:19:18",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "MLB74493690",
 "cod": "R30",
@@ -2287,5 +2306,5 @@
 "cat": "Esporte"
 }
 ],
-"n_anteriores": 1924
+"n_anteriores": 1923
 }
