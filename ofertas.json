@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-18T00:10:19",
+"atualizado": "2026-12-18T00:25:40",
 "horas": 24,
 "relampago": [
 {
@@ -63,6 +63,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB80743912",
+"cod": "R61",
+"nome": "Caixa De Som Bluetooth Potente 140w Basike Boombox Portátil Sem Fio Bateria 12000mAh Com A Prova D'agua,Luz Led Rgb, Bas",
+"preco": 448.62,
+"de": 774.16,
+"desconto": 42,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_603413-MLA118246232754_102026-AB.jpg",
+"link": "https://meli.la/1S5e4Va",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-18T00:23:43",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Fones e áudio"
+},
 {
 "item": "MLB58590205",
 "cod": "R60",
@@ -2285,26 +2304,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB54892871",
-"cod": "R39",
-"nome": "Máscara de Cílios The Colossal Bubble À Prova D'Água Very Black Maybelline NY 37G",
-"preco": 59.0,
-"de": 121.1,
-"desconto": 51,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_909726-MLA112155298538_062026-AB.jpg",
-"link": "https://meli.la/1JZf1W1",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-17T00:12:59",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Beleza"
 }
 ],
-"n_anteriores": 1884
+"n_anteriores": 1885
 }
