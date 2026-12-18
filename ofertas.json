@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-17T22:12:50",
+"atualizado": "2026-12-17T22:41:02",
 "horas": 24,
 "relampago": [
 {
@@ -82,6 +82,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB3779386055",
+"cod": "R47",
+"nome": "Kit 10 Cueca Boxer Lupo Algodão Masculina Original Box Macia",
+"preco": 178.92,
+"de": 499.99,
+"desconto": 64,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_930284-MLB122882527433_122026-AB-kit-10-cueca-boxer-lupo-algodo-masculina-original-box-macia.jpg",
+"link": "https://meli.la/2YhAwwL",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-17T22:36:51",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Moda"
+},
 {
 "item": "MLB63335606",
 "cod": "R46",
@@ -2228,45 +2247,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Fones e áudio"
-},
-{
-"item": "MLB79736731",
-"cod": "R28",
-"nome": "Patinete Elétrico Yoyo V01 500W com 30km de Autonomia e Freio ABS",
-"preco": 1320.0,
-"de": 2499.0,
-"desconto": 47,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_883984-MLA120302645865_102026-AB.jpg",
-"link": "https://meli.la/2vUnwt1",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-16T22:36:20",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Esporte"
-},
-{
-"item": "MLB35152824",
-"cod": "R27",
-"nome": "Placa De Vídeo MSI RTX 3050 LP OC NVIDIA Geforce 6GB GDDR6",
-"preco": 1582.0,
-"de": 3082.0,
-"desconto": 48,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_935641-MLA99453190476_112025-AB.jpg",
-"link": "https://meli.la/1Tue147",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-16T22:13:17",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Tech e informática"
 }
 ],
-"n_anteriores": 1877
+"n_anteriores": 1878
 }
