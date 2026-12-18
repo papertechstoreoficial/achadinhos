@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-18T15:41:32",
+"atualizado": "2026-12-18T16:02:32",
 "horas": 24,
 "relampago": [
 {
@@ -234,6 +234,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB74493690",
+"cod": "R30",
+"nome": "Tablet TCL A1 Plus 12,2\" 128GB 6GB RAM, com Capa Teclado e Caneta",
+"preco": 1663.0,
+"de": 2999.0,
+"desconto": 44,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_605159-MLA114500017983_072026-AB.jpg",
+"link": "https://meli.la/2LUE1bP",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-18T15:59:02",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Tech e informática"
+},
 {
 "item": "MLB27150263",
 "cod": "R27",
