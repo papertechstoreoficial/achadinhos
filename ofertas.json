@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-18T07:17:08",
+"atualizado": "2026-12-18T07:33:55",
 "horas": 24,
 "relampago": [
 {
@@ -63,6 +63,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB27360661",
+"cod": "R78",
+"nome": "Câmera instantânea Fujifilm Instax Mini 12 branca",
+"preco": 425.3,
+"de": 889.0,
+"desconto": 52,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_983078-MLA99864990137_112025-AB.jpg",
+"link": "https://meli.la/1smhR8S",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-18T07:28:43",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Fotos e vídeos"
+},
 {
 "item": "23097640543",
 "cod": "R77",
@@ -2323,26 +2342,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "TVs e Vídeo"
-},
-{
-"item": "MLB80143082",
-"cod": "R53",
-"nome": "Porquinho Little Live Pet Piggly Brinquedo Interativo Anda Reações Sons",
-"preco": 218.79,
-"de": 399.9,
-"desconto": 45,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_973413-MLA118630529207_102026-AB.jpg",
-"link": "https://meli.la/1spu7Qv",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-17T07:25:09",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Pet"
 }
 ],
-"n_anteriores": 1892
+"n_anteriores": 1893
 }
