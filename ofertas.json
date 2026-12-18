@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-17T21:30:51",
+"atualizado": "2026-12-17T21:39:09",
 "horas": 24,
 "relampago": [
 {
@@ -82,6 +82,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB58948054",
+"cod": "R41",
+"nome": "Bolsa Colcci Shopping Bag Logo Gravado Duplo C Cor Caramelo",
+"preco": 239.99,
+"de": 896.0,
+"desconto": 73,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_682218-MLA99978264349_112025-AB.jpg",
+"link": "https://meli.la/1Y9FaAN",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-17T21:33:13",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Organização e bolsas"
+},
 {
 "item": "MLB4062400969",
 "cod": "R40",
@@ -2247,26 +2266,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Celulares"
-},
-{
-"item": "MLB1027172677",
-"cod": "R21",
-"nome": "Apple iPhone 15 (128 GB) - Preto - Distribuidor Autorizado",
-"preco": 3609.0,
-"de": 7209.0,
-"desconto": 49,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_680991-MLA95497804976_102025-AB.jpg",
-"link": "https://meli.la/2vTzG83",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-16T21:37:32",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
 }
 ],
-"n_anteriores": 1873
+"n_anteriores": 1874
 }
