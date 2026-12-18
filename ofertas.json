@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-18T09:46:25",
+"atualizado": "2026-12-18T10:05:45",
 "horas": 24,
 "relampago": [
 {
@@ -63,6 +63,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB64301351",
+"cod": "R98",
+"nome": "Geladeira Brastemp Frost Free 385 Litros Duplex Branca - BRM46MB",
+"preco": 2438.0,
+"de": 3889.0,
+"desconto": 37,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_830395-MLA104870269405_012026-AB.jpg",
+"link": "https://meli.la/2TAokSQ",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-18T09:58:55",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB64695594",
 "cod": "R97",
@@ -2344,5 +2363,5 @@
 "cat": "Cozinha"
 }
 ],
-"n_anteriores": 1902
+"n_anteriores": 1901
 }
