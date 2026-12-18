@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-18T01:12:16",
+"atualizado": "2026-12-18T01:35:10",
 "horas": 24,
 "relampago": [
 {
@@ -63,6 +63,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB3392296475",
+"cod": "R64",
+"nome": "Calça Jeans Wide Leg Feminina Pantalona Larga Cintura Alta",
+"preco": 47.9,
+"de": 109.99,
+"desconto": 56,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_715684-MLB121520504880_122026-AB-calca-jeans-wide-leg-feminina-pantalona-larga-cintura-alta.jpg",
+"link": "https://meli.la/2jxXyuW",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-18T01:32:58",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Moda"
+},
 {
 "item": "MLB19617679",
 "cod": "R63",
