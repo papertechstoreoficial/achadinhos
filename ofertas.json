@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-18T06:00:18",
+"atualizado": "2026-12-18T06:12:42",
 "horas": 24,
 "relampago": [
 {
@@ -63,6 +63,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB80789642",
+"cod": "R69",
+"nome": "Colchão Inflável Northmarch Solteiro, Confortável e Alto, com Bomba Elétrica Integrada e Kit Completo",
+"preco": 271.93,
+"de": 799.0,
+"desconto": 65,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_608236-MLA119977361669_102026-AB.jpg",
+"link": "https://meli.la/2MeZSnW",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-18T06:08:11",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB66140783",
 "cod": "R68",
@@ -2323,26 +2342,7 @@
 "loja": null,
 "status": "ativa",
 "cat": "Cama mesa e banho"
-},
-{
-"item": "MLB80271897",
-"cod": "R45",
-"nome": "Samsung Galaxy Fit3 Smartwatch Tela Amoled 1.6 Bluetooth Monitor Cardíaco Bateria Longa Duração Resistente À Água Cor Pr",
-"preco": 152.1,
-"de": 499.0,
-"desconto": 69,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_997127-MLA122479724985_112026-AB.jpg",
-"link": "https://meli.la/1w3iEzP",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-17T06:12:05",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Relógios"
 }
 ],
-"n_anteriores": 1889
+"n_anteriores": 1890
 }
