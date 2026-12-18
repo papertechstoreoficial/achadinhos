@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-18T07:46:34",
+"atualizado": "2026-12-18T08:04:00",
 "horas": 24,
 "relampago": [
 {
@@ -63,6 +63,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB18308508",
+"cod": "R80",
+"nome": "Espumante Branco Doce Moscatel Casa Perini 750 ml",
+"preco": 36.39,
+"de": 64.9,
+"desconto": 43,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_825748-MLA122151619750_122026-AB.jpg",
+"link": "https://meli.la/17XSQTC",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-18T07:58:50",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB25656157",
 "cod": "R79",
@@ -2323,26 +2342,7 @@
 "loja": null,
 "status": "ativa",
 "cat": "AUTO - Peças e Acessórios"
-},
-{
-"item": "MLB5396883034",
-"cod": "R55",
-"nome": "Calça Cargo Feminina Wide Leg Cintura Alta Jeans Stillger",
-"preco": 62.99,
-"de": 110.9,
-"desconto": 43,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_659521-MLB121241068984_122026-AB-calca-cargo-feminina-wide-leg-cintura-alta-jeans-stillger.jpg",
-"link": "https://meli.la/1sLyfZW",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-17T07:56:32",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Moda"
 }
 ],
-"n_anteriores": 1894
+"n_anteriores": 1895
 }
