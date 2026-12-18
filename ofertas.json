@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-18T11:08:13",
+"atualizado": "2026-12-18T11:44:55",
 "horas": 24,
 "relampago": [
 {
@@ -63,6 +63,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB43419989",
+"cod": "R07",
+"nome": "Fritadeira Air Fryer Philco PAF16A 4 Em 1 Painel Digital 16l",
+"preco": 522.49,
+"de": 899.0,
+"desconto": 41,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_682420-MLA99957851351_112025-AB.jpg",
+"link": "https://meli.la/2vwKohA",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-18T11:39:26",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "MLB61862927",
 "cod": "R06",
@@ -2247,64 +2266,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Saúde e bem-estar"
-},
-{
-"item": "20099361373",
-"cod": "R83",
-"nome": "Pipoqueira Elétrica Máquina de  Fazer Pipoca Sem Óleo 110v e 220v",
-"preco": 79.9,
-"de": 150.75,
-"desconto": 47,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/sg-11134201-7rdwi-lzgleioix9fre3",
-"link": "https://s.shopee.com.br/2Vu8e5yIlz",
-"nota": 4.8,
-"vendas": 76,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-17T11:40:05",
-"loja": null,
-"status": "ativa",
-"cat": "Achados"
-},
-{
-"item": "MLB66224096",
-"cod": "R82",
-"nome": "Celular Samsung Galaxy S25 Fe Jetblack 256gb",
-"preco": 3354.0,
-"de": 5799.0,
-"desconto": 42,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_862202-MLA113250060952_072026-AB.jpg",
-"link": "https://meli.la/2as5HV3",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-17T11:18:16",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
-},
-{
-"item": "MLB60379536",
-"cod": "R81",
-"nome": "Caixa de Som Speaker Philco Extreme 180W PBS60 Bivolt",
-"preco": 208.05,
-"de": 369.0,
-"desconto": 43,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_767187-MLA95475671615_102025-AB.jpg",
-"link": "https://meli.la/2rqaYD4",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-17T11:11:26",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Fones e áudio"
 }
 ],
-"n_anteriores": 1909
+"n_anteriores": 1912
 }
