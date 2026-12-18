@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-18T01:39:02",
+"atualizado": "2026-12-18T01:56:12",
 "horas": 24,
 "relampago": [
 {
@@ -63,6 +63,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB60396629",
+"cod": "R65",
+"nome": "Cesto Roupa Bambu Retangular Dobrável Eps-3903 Com Tampa Alças 60l Bege",
+"preco": 44.16,
+"de": 129.9,
+"desconto": 66,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_838061-MLA106576671027_022026-AB.jpg",
+"link": "https://meli.la/2oC6VY3",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-18T01:54:05",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB3392296475",
 "cod": "R64",
