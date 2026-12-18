@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-18T01:35:10",
+"atualizado": "2026-12-18T01:39:02",
 "horas": 24,
 "relampago": [
 {
@@ -2304,26 +2304,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB17384373",
-"cod": "R42",
-"nome": "Whisky Johnnie Walker Black Label 12 Anos 750ml",
-"preco": 89.91,
-"de": 177.9,
-"desconto": 49,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_891600-MLA99451927186_112025-AB.jpg",
-"link": "https://meli.la/2cv4BfY",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-17T01:36:05",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 1887
+"n_anteriores": 1888
 }
