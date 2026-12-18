@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-17T22:41:02",
+"atualizado": "2026-12-17T22:51:06",
 "horas": 24,
 "relampago": [
 {
@@ -82,6 +82,101 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB61630221",
+"cod": "R52",
+"nome": "Whey Protein Adaptogen Science Tasty Gourmet 3w Em Pó Sabor Original X 900g",
+"preco": 216.0,
+"de": 320.0,
+"desconto": 32,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_786360-MLA117211810828_102026-AB.jpg",
+"link": "https://meli.la/1K8eKRj",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-17T22:45:57",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Saúde e bem-estar"
+},
+{
+"item": "MLB56654849",
+"cod": "R51",
+"nome": "Fritadeira Air Fryer 11 Litros 8 Funções 1800w Philco PAF11B 220v",
+"preco": 319.23,
+"de": 530.34,
+"desconto": 39,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_660936-MLA92716452059_092025-AB.jpg",
+"link": "https://meli.la/1x9MJAX",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-17T22:45:35",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
+{
+"item": "46868561309",
+"cod": "R50",
+"nome": "Kit 100 Bolas Natal Com Estrela Brinde Ponteira Flor Enfeite  Decoração Árvore Mista OU KIT Com 50 Bolinhas",
+"preco": 69.98,
+"de": 124.96,
+"desconto": 44,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-820m0-mvqfcosfh1c218",
+"link": "https://s.shopee.com.br/20xsmjyeJA",
+"nota": 4.9,
+"vendas": 425,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-17T22:43:23",
+"loja": null,
+"status": "ativa",
+"cat": "Casa e decoração"
+},
+{
+"item": "21598313618",
+"cod": "R49",
+"nome": "Árvore de Natal 150cm 350 Galhos Pinheiro Canadense Tradicional",
+"preco": 64.9,
+"de": 110.0,
+"desconto": 41,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-820mg-mv3xg200p3wi24",
+"link": "https://s.shopee.com.br/4fydxb6ta5",
+"nota": 4.9,
+"vendas": 660,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-17T22:42:46",
+"loja": null,
+"status": "ativa",
+"cat": "Casa e decoração"
+},
+{
+"item": "22698320035",
+"cod": "R48",
+"nome": "Kit 20 Garrafa Flip Flop 475mL Garrafa de água (+10 Cores Disponíveis)",
+"preco": 93.54,
+"de": 155.9,
+"desconto": 40,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-820lu-mrrlq1zgb6yufe",
+"link": "https://s.shopee.com.br/60U1Y0L2kj",
+"nota": 4.8,
+"vendas": 362,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-17T22:42:09",
+"loja": null,
+"status": "ativa",
+"cat": "Esporte"
+},
 {
 "item": "MLB3779386055",
 "cod": "R47",
@@ -2249,5 +2344,5 @@
 "cat": "Fones e áudio"
 }
 ],
-"n_anteriores": 1878
+"n_anteriores": 1876
 }
