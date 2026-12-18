@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-18T17:35:55",
+"atualizado": "2026-12-18T17:56:25",
 "horas": 24,
 "relampago": [
 {
@@ -310,6 +310,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB4179996302",
+"cod": "R39",
+"nome": "Patinete Princesa Rosa Infantil Luz E Som Menina Rosa Princesa",
+"preco": 96.99,
+"de": 199.99,
+"desconto": 51,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_807086-MLB110742341108_052026-AB.jpg",
+"link": "https://meli.la/1EXNm1Q",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-18T17:55:00",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Esporte"
+},
 {
 "item": "MLB1972946124",
 "cod": "R35",
@@ -2228,64 +2247,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Fones e áudio"
-},
-{
-"item": "MLB41647823",
-"cod": "R17",
-"nome": "Cooktop De Indução 2 Boca Preto Com Trava De Segurança Painel Touch Screen",
-"preco": 339.4,
-"de": 749.9,
-"desconto": 54,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_732648-MLA99478698780_112025-AB.jpg",
-"link": "https://meli.la/19ow5Ae",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-17T17:46:58",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
-},
-{
-"item": "MLB75638683",
-"cod": "R16",
-"nome": "Smartphone Samsung Galaxy A27 5G 128GB 6GB, Super Amoled 6.7'', Câmera Tripla 50MP Selfie 12MP, 5000 mAh, Ip64, NFC, Dua",
-"preco": 1263.0,
-"de": 2855.0,
-"desconto": 55,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_980851-MLA114915974381_072026-AB.jpg",
-"link": "https://meli.la/2E1yqqV",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-17T17:36:38",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
-},
-{
-"item": "MLB1010958094",
-"cod": "R15",
-"nome": "Kit 6 Cuecas Box Sem Costura Boxer Lupo Microfibra Original",
-"preco": 124.6,
-"de": 288.63,
-"desconto": 56,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_954092-MLB119574882914_112026-AB-kit-6-cuecas-box-sem-costura-boxer-lupo-microfibra-original.jpg",
-"link": "https://meli.la/2pkTcuD",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-17T17:36:14",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Moda"
 }
 ],
-"n_anteriores": 1928
+"n_anteriores": 1931
 }
