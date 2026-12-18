@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-18T16:28:42",
+"atualizado": "2026-12-18T16:47:47",
 "horas": 24,
 "relampago": [
 {
@@ -234,6 +234,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB22508964",
+"cod": "R32",
+"nome": "Carrinho de Bebê Cosco Kids, Toffy, Preto Absoluto",
+"preco": 343.89,
+"de": 599.0,
+"desconto": 42,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_963506-MLA99547392476_122025-AB.jpg",
+"link": "https://meli.la/1gcthi3",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-18T16:41:00",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Infantil"
+},
 {
 "item": "MLB74912596",
 "cod": "R31",
