@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-17T23:21:10",
+"atualizado": "2026-12-17T23:40:52",
 "horas": 24,
 "relampago": [
 {
@@ -63,6 +63,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB81150111",
+"cod": "R58",
+"nome": "Hoverboard Skate Elétrico Roxo 6,5 Polegadas Cores Violeta",
+"preco": 487.59,
+"de": 1069.0,
+"desconto": 54,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_656129-MLA120776917094_112026-AB.jpg",
+"link": "https://meli.la/1BWrSCj",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-17T23:36:10",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB82682796",
 "cod": "R57",
@@ -2304,26 +2323,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "MLB59251129",
-"cod": "R35",
-"nome": "Aparador e Barbeador Elétrico All-in-One Série 3000 8 em 1 : Visual completo para rosto, cabelo e corpo | 60 min sem fio",
-"preco": 110.31,
-"de": 257.38,
-"desconto": 57,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_993893-MLA123822942053_122026-AB.jpg",
-"link": "https://meli.la/1U2stDt",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-16T23:36:52",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Beleza"
 }
 ],
-"n_anteriores": 1881
+"n_anteriores": 1882
 }
