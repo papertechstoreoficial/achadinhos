@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-18T01:56:12",
+"atualizado": "2026-12-18T02:11:52",
 "horas": 24,
 "relampago": [
 {
@@ -63,6 +63,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB50022319",
+"cod": "R66",
+"nome": "HONEYWHALE M2 Pro Patinete Eletrico Adulto, 500W Scooter Elétrica, Velocidade Máxima de 32 KM/H, 22 KM de Autonomia, Hon",
+"preco": 1799.0,
+"de": 3998.0,
+"desconto": 54,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_700069-MLA112700482212_062026-AB.jpg",
+"link": "https://meli.la/1JKc3ai",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-18T02:07:31",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Esporte"
+},
 {
 "item": "MLB60396629",
 "cod": "R65",
@@ -2304,26 +2323,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Casa e decoração"
-},
-{
-"item": "MLB23223959",
-"cod": "R43",
-"nome": "Liquidificador Turbo Full Mondial 900W - L-900 FB",
-"preco": 104.35,
-"de": 199.9,
-"desconto": 47,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_633591-MLA99573533404_122025-AB.jpg",
-"link": "https://meli.la/2D4ToWv",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-17T02:11:08",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Cozinha"
 }
 ],
-"n_anteriores": 1888
+"n_anteriores": 1889
 }
