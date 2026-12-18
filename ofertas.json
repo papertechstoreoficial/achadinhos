@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-18T20:12:55",
+"atualizado": "2026-12-18T20:42:21",
 "horas": 24,
 "relampago": [
 {
@@ -348,6 +348,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB43253853",
+"cod": "R49",
+"nome": "Cooktop de Indução Itatiaia Master 4Q 220V - Preto",
+"preco": 749.0,
+"de": 1427.0,
+"desconto": 47,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_975067-MLA112250309002_062026-AB.jpg",
+"link": "https://meli.la/2CseGwY",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-18T20:30:53",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB7764539856",
 "cod": "R48",
@@ -2076,45 +2095,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Celulares"
-},
-{
-"item": "MLB62391404",
-"cod": "R35",
-"nome": "Air Fryer Oven Britânia 11L 8 Funções 1800W Painel Digital BAF11A",
-"preco": 329.0,
-"de": 473.1,
-"desconto": 30,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_788191-MLA105750115584_022026-AB.jpg",
-"link": "https://meli.la/1TMAr3s",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-17T20:41:24",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Cozinha"
-},
-{
-"item": "MLB66895633",
-"cod": "R34",
-"nome": "Air Fryer Oven Philco 16L Digital com Visor PAF16C",
-"preco": 429.0,
-"de": 623.96,
-"desconto": 31,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_787079-MLA118415710750_102026-AB.jpg",
-"link": "https://meli.la/1xteU1p",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-17T20:35:09",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Cozinha"
 }
 ],
-"n_anteriores": 1946
+"n_anteriores": 1948
 }
