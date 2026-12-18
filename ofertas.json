@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-18T14:20:54",
+"atualizado": "2026-12-18T14:30:59",
 "horas": 24,
 "relampago": [
 {
@@ -177,6 +177,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB8122132448",
+"cod": "R22",
+"nome": "Perfume Árabe Masculino Fakhar Black Lattafa Edp 100ml",
+"preco": 189.0,
+"de": 309.9,
+"desconto": 39,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_948431-MLB113906318145_062026-AB.jpg",
+"link": "https://meli.la/2vtBueu",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-18T14:22:15",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Beleza"
+},
 {
 "item": "23793617131",
 "cod": "R21",
@@ -2228,26 +2247,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Relógios"
-},
-{
-"item": "MLB80547214",
-"cod": "R99",
-"nome": "Móvel Xiaomi Little C85 8 Gb Ram Preto",
-"preco": 1139.0,
-"de": 1699.0,
-"desconto": 32,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_687298-MLA117718181180_102026-AB.jpg",
-"link": "https://meli.la/2XhGghK",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-17T14:24:28",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
 }
 ],
-"n_anteriores": 1920
+"n_anteriores": 1921
 }
