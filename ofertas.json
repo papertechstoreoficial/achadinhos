@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-18T10:17:53",
+"atualizado": "2026-12-18T10:45:27",
 "horas": 24,
 "relampago": [
 {
@@ -63,6 +63,63 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "58273242592",
+"cod": "R05",
+"nome": "Máscara Teia Marroquina Tesouro Marroquino 500g Hidratação Efeito Teia Argan e Marula Gecaps Latam",
+"preco": 31.98,
+"de": 84.16,
+"desconto": 62,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/sg-11134201-825b6-mvmoh5zpsi6cc0",
+"link": "https://s.shopee.com.br/9KkUJH0iPf",
+"nota": 4.8,
+"vendas": 5163,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-18T10:37:56",
+"loja": null,
+"status": "ativa",
+"cat": "Achados"
+},
+{
+"item": "9212570285",
+"cod": "R04",
+"nome": "Creatina Suplemento Monohidratada em Pó 100% Pura Importada - Soldiers Nutrition",
+"preco": 32.9,
+"de": 117.5,
+"desconto": 72,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-820m9-mpwm1rqctatfc5",
+"link": "https://s.shopee.com.br/1CpC3bj1H",
+"nota": 4.9,
+"vendas": 27977,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-18T10:36:56",
+"loja": null,
+"status": "ativa",
+"cat": "Saúde e bem-estar"
+},
+{
+"item": "MLB26989154",
+"cod": "R03",
+"nome": "Estação De Musculação Com 80kg Aparelho Ginastic Cor da estrutura Cinza Cor do estofamento Preto",
+"preco": 2252.0,
+"de": 5000.0,
+"desconto": 54,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_862122-MLA109741238527_032026-AB.jpg",
+"link": "https://meli.la/2opg3bK",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-18T10:35:58",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "58207240011",
 "cod": "R02",
@@ -2304,25 +2361,6 @@
 "loja": null,
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB75083898",
-"cod": "R76",
-"nome": "Bicicleta Spinning Sagatini Bike Premium, de Aço Reforçado, para Treino Cardio em Casa",
-"preco": 438.35,
-"de": 1347.0,
-"desconto": 67,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_838058-MLA118848000637_102026-AB.jpg",
-"link": "https://meli.la/2j7uWDj",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-17T10:36:04",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Esporte"
 }
 ],
 "n_anteriores": 1905
