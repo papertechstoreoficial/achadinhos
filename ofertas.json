@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-18T19:22:26",
+"atualizado": "2026-12-18T19:45:16",
 "horas": 24,
 "relampago": [
 {
@@ -367,6 +367,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB51871232",
+"cod": "R47",
+"nome": "Monitor LED 19\" ViewPro Resolução 1440x900 HDMI VGA VESA Preto",
+"preco": 188.0,
+"de": 469.0,
+"desconto": 59,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_774002-MLA99575745486_122025-AB.jpg",
+"link": "https://meli.la/1Ebr2oX",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-18T19:37:16",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Tech e informática"
+},
 {
 "item": "MLB3196559374",
 "cod": "R43",
@@ -2171,26 +2190,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB62787157",
-"cod": "R28",
-"nome": "Hot Wheels Pista City Shark Chompbeach Praia Tubarão",
-"preco": 188.99,
-"de": 299.99,
-"desconto": 37,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_625159-MLA108584639505_032026-AB.jpg",
-"link": "https://meli.la/2gDNfZd",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-17T19:27:02",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 1940
+"n_anteriores": 1941
 }
