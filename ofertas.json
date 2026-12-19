@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-18T23:26:40",
+"atualizado": "2026-12-18T23:45:10",
 "horas": 24,
 "relampago": [
 {
@@ -557,6 +557,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB65436824",
+"cod": "R69",
+"nome": "Impressora Multifuncional L4360 Wi-fi Ecotank Epson",
+"preco": 1357.0,
+"de": 2382.0,
+"desconto": 43,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_613602-MLA106862396453_022026-AB.jpg",
+"link": "https://meli.la/1Fj48jG",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-18T23:39:07",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Tech e informática"
+},
 {
 "item": "MLB47251829",
 "cod": "R66",
@@ -2000,45 +2019,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Celulares"
-},
-{
-"item": "MLB64333871",
-"cod": "R59",
-"nome": "Motorola Moto G06 Dual Sim 128 gb/4 GB de RAM de até 12 GB, verde, 5200 mAh, Gorilla Glass 3, Ip64",
-"preco": 803.38,
-"de": 1699.0,
-"desconto": 52,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_789054-MLA104893131867_012026-AB.jpg",
-"link": "https://meli.la/1JkSDZe",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-17T23:42:20",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
-},
-{
-"item": "MLB81150111",
-"cod": "R58",
-"nome": "Hoverboard Skate Elétrico Roxo 6,5 Polegadas Cores Violeta",
-"preco": 487.59,
-"de": 1069.0,
-"desconto": 54,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_656129-MLA120776917094_112026-AB.jpg",
-"link": "https://meli.la/1BWrSCj",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-17T23:36:10",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 1957
+"n_anteriores": 1958
 }
