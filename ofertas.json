@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-19T15:37:07",
+"atualizado": "2026-12-19T16:01:00",
 "horas": 24,
 "relampago": [
 {
@@ -728,6 +728,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB52934530",
+"cod": "R34",
+"nome": "Notebook Acer Aspire Go 15 com Processador Intel Core i5 13ª Geração 8GB de Memória RAM DDR5 Armazenamento 256GB SSD Tel",
+"preco": 3419.0,
+"de": 5717.0,
+"desconto": 40,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_631355-MLA118072725823_092026-AB.jpg",
+"link": "https://meli.la/2QxJ4YT",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-19T15:53:48",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "MLB6727746594",
 "cod": "R33",
@@ -1943,26 +1962,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB74493690",
-"cod": "R30",
-"nome": "Tablet TCL A1 Plus 12,2\" 128GB 6GB RAM, com Capa Teclado e Caneta",
-"preco": 1663.0,
-"de": 2999.0,
-"desconto": 44,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_605159-MLA114500017983_072026-AB.jpg",
-"link": "https://meli.la/2LUE1bP",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-18T15:59:02",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Tech e informática"
 }
 ],
-"n_anteriores": 1990
+"n_anteriores": 1991
 }
