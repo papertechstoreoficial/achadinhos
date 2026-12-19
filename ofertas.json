@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-19T02:53:05",
+"atualizado": "2026-12-19T03:10:20",
 "horas": 24,
 "relampago": [
 {
@@ -2095,26 +2095,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB66140783",
-"cod": "R68",
-"nome": "Tv Stick 4k Android Chromecast Smart Hdmi Wifi Ao Vivo Preto Padrão",
-"preco": 140.0,
-"de": 299.0,
-"desconto": 53,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_928830-MLA115777838275_082026-AB.jpg",
-"link": "https://meli.la/2vna6Y9",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-18T02:53:42",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "TVs e Vídeo"
 }
 ],
-"n_anteriores": 1959
+"n_anteriores": 1960
 }
