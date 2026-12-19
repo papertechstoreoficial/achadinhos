@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-18T22:21:58",
+"atualizado": "2026-12-18T22:39:33",
 "horas": 24,
 "relampago": [
 {
@@ -462,6 +462,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB24423814",
+"cod": "R61",
+"nome": "Estação Musculação 45Kg Completa Academia Treino WCT Fitness",
+"preco": 1399.0,
+"de": 3000.0,
+"desconto": 53,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_921183-MLA99990715977_112025-AB.jpg",
+"link": "https://meli.la/21DoGtp",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-18T22:34:20",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Esporte"
+},
 {
 "item": "MLB38135756",
 "cod": "R60",
@@ -2076,25 +2095,6 @@
 "loja": null,
 "status": "ativa",
 "cat": "Esporte"
-},
-{
-"item": "MLB3779386055",
-"cod": "R47",
-"nome": "Kit 10 Cueca Boxer Lupo Algodão Masculina Original Box Macia",
-"preco": 178.92,
-"de": 499.99,
-"desconto": 64,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_930284-MLB122882527433_122026-AB-kit-10-cueca-boxer-lupo-algodo-masculina-original-box-macia.jpg",
-"link": "https://meli.la/2YhAwwL",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-17T22:36:51",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Moda"
 }
 ],
 "n_anteriores": 1951
