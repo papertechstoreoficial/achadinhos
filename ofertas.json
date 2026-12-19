@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-19T13:57:13",
+"atualizado": "2026-12-19T14:04:21",
 "horas": 24,
 "relampago": [
 {
@@ -766,6 +766,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB22336595",
+"cod": "R27",
+"nome": "Whey Fort 3w 900g Protein Sabor Baunilha - Vitafor",
+"preco": 185.0,
+"de": 373.0,
+"desconto": 50,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_703319-MLA123071626071_122026-AB.jpg",
+"link": "https://meli.la/2jdLDeN",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-19T14:00:11",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Saúde e bem-estar"
+},
 {
 "item": "MLB25929487",
 "cod": "R26",
@@ -2040,5 +2059,5 @@
 "cat": "Celulares"
 }
 ],
-"n_anteriores": 1983
+"n_anteriores": 1982
 }
