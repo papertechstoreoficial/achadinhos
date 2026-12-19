@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-19T07:50:51",
+"atualizado": "2026-12-19T08:10:36",
 "horas": 24,
 "relampago": [
 {
@@ -709,6 +709,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB59660744",
+"cod": "R94",
+"nome": "Projetor HY320 Hardline Smart TV Android WiFi 6 390 ANSI 1200 Lumens Full HD 1080P Suporte 4K HDMI Bluetooth 85-200 Pole",
+"preco": 215.64,
+"de": 365.99,
+"desconto": 41,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_784663-MLA117801956087_092026-AB.jpg",
+"link": "https://meli.la/25fEphp",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-19T08:04:27",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "TVs e Vídeo"
+},
 {
 "item": "MLB52893896",
 "cod": "R93",
@@ -2095,25 +2114,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Saúde e bem-estar"
-},
-{
-"item": "MLB18308508",
-"cod": "R80",
-"nome": "Espumante Branco Doce Moscatel Casa Perini 750 ml",
-"preco": 36.39,
-"de": 64.9,
-"desconto": 43,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_825748-MLA122151619750_122026-AB.jpg",
-"link": "https://meli.la/17XSQTC",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-18T07:58:50",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
 "n_anteriores": 1964
