@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-19T05:50:41",
+"atualizado": "2026-12-19T06:13:02",
 "horas": 24,
 "relampago": [
+{
+"item": "23098838986",
+"cod": "R83",
+"nome": "Calça Masculina Slim Alfaiataria Poliamida Elastano Esporte",
+"preco": 112.55,
+"de": 352.9,
+"desconto": 68,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-820lp-mvnv04qf2cqrea",
+"link": "https://s.shopee.com.br/1LiE4gHM2P",
+"nota": 4.8,
+"vendas": 320,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-19T06:04:30",
+"loja": null,
+"status": "ativa",
+"cat": "Moda"
+},
 {
 "item": "58252015601",
 "cod": "R79",
@@ -2076,25 +2095,6 @@
 "loja": null,
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB80789642",
-"cod": "R69",
-"nome": "Colchão Inflável Northmarch Solteiro, Confortável e Alto, com Bomba Elétrica Integrada e Kit Completo",
-"preco": 271.93,
-"de": 799.0,
-"desconto": 65,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_608236-MLA119977361669_102026-AB.jpg",
-"link": "https://meli.la/2MeZSnW",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-18T06:08:11",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
 "n_anteriores": 1960
