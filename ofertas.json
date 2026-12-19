@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-19T07:16:12",
+"atualizado": "2026-12-19T07:21:53",
 "horas": 24,
 "relampago": [
 {
@@ -652,6 +652,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB18308360",
+"cod": "R88",
+"nome": "Espumante Branco Brut Brasileiro 750ml Salton",
+"preco": 27.9,
+"de": 53.45,
+"desconto": 47,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_607392-MLA99928539157_112025-AB.jpg",
+"link": "https://meli.la/25acNLp",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-19T07:19:21",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB40583845",
 "cod": "R87",
