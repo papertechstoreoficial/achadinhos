@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-19T17:57:07",
+"atualizado": "2026-12-19T18:15:49",
 "horas": 24,
 "relampago": [
 {
@@ -766,6 +766,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB56864884",
+"cod": "R49",
+"nome": "Aspirador de Pó Vertical Sem Fio 3 em 1 Electrolux Ergorapido Experience Cyclonic Power 30 min Azul PTEC101 Bivolt",
+"preco": 500.72,
+"de": 899.99,
+"desconto": 44,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_636558-MLA92456818140_092025-AB.jpg",
+"link": "https://meli.la/2zPrPv5",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-19T18:12:07",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Casa e decoração"
+},
 {
 "item": "MLB45816821",
 "cod": "R48",
@@ -2038,26 +2057,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Tech e informática"
-},
-{
-"item": "MLB56676058",
-"cod": "R40",
-"nome": "Tablet Lenovo Tab 10.1¨ Wifi 5 64gb 4gb De Ram Android 14 Cinza",
-"preco": 898.2,
-"de": 1784.0,
-"desconto": 49,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_684905-MLA106055190360_022026-AB.jpg",
-"link": "https://meli.la/2fAqf7w",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-18T18:14:03",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Tech e informática"
 }
 ],
-"n_anteriores": 1994
+"n_anteriores": 1995
 }
