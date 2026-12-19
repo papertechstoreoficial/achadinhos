@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-18T23:45:10",
+"atualizado": "2026-12-19T00:11:44",
 "horas": 24,
 "relampago": [
 {
@@ -557,6 +557,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB34219371",
+"cod": "R70",
+"nome": "Bicicleta Spinning Com Roda De Inércia De 13kg Wct Fitness Original Cor Preto Preto/amarelo",
+"preco": 994.43,
+"de": 2290.0,
+"desconto": 56,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_874975-MLA103430021763_012026-AB.jpg",
+"link": "https://meli.la/16eho48",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-19T00:01:55",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Esporte"
+},
 {
 "item": "MLB65436824",
 "cod": "R69",
@@ -2000,25 +2019,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Fones e áudio"
-},
-{
-"item": "MLB58590205",
-"cod": "R60",
-"nome": "Smartphone Motorola Edge 60 Neo 5g - 512gb 12gb Ram + 12gb Ram Boost, 50mp Sony Camera Moto Ai E Tela 1.5k Super Hd - Ci",
-"preco": 2249.0,
-"de": 3999.0,
-"desconto": 43,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_865556-MLA100068634689_122025-AB.jpg",
-"link": "https://meli.la/2ZJi5z1",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-18T00:05:18",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
 }
 ],
 "n_anteriores": 1958
