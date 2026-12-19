@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-19T12:31:37",
+"atualizado": "2026-12-19T12:47:55",
 "horas": 24,
 "relampago": [
 {
@@ -766,6 +766,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB27957442",
+"cod": "R21",
+"nome": "Fritadeira Air Fry Oven Bfr2100p 12 Litros 1800w Britânia Preto",
+"preco": 359.1,
+"de": 829.9,
+"desconto": 56,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_625724-MLA121683094663_112026-AB.jpg",
+"link": "https://meli.la/25LBrVY",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-19T12:44:36",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "MLB2104313919",
 "cod": "R20",
