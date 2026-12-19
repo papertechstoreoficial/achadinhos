@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-19T09:47:43",
+"atualizado": "2026-12-19T10:10:44",
 "horas": 24,
 "relampago": [
 {
@@ -766,6 +766,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB60239158",
+"cod": "R05",
+"nome": "Filtro de Agua para Purificadores Electrolux PE12-PC02, compatível com modelos PC02B, PC02X, PE12A, PE12B, PE12G, PE12P ",
+"preco": 60.98,
+"de": 99.9,
+"desconto": 38,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_896538-MLA95386896873_102025-AB.jpg",
+"link": "https://meli.la/2LJNhrJ",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-19T09:59:40",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB50669015",
 "cod": "R04",
@@ -1981,25 +2000,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Acessórios para celular"
-},
-{
-"item": "MLB64301351",
-"cod": "R98",
-"nome": "Geladeira Brastemp Frost Free 385 Litros Duplex Branca - BRM46MB",
-"preco": 2438.0,
-"de": 3889.0,
-"desconto": 37,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_830395-MLA104870269405_012026-AB.jpg",
-"link": "https://meli.la/2TAokSQ",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-18T09:58:55",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
 "n_anteriores": 1974
