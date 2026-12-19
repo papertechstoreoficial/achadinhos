@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-19T10:41:27",
+"atualizado": "2026-12-19T10:49:51",
 "horas": 24,
 "relampago": [
 {
@@ -766,6 +766,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB40583920",
+"cod": "R10",
+"nome": "Tablet Infantil Positivo Vision TAB 7 Disney Princesa Moana 3GB RAM 64GB (expansível até 512GB) Octa-Core Tela 7” IPS 31",
+"preco": 519.0,
+"de": 823.81,
+"desconto": 37,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_987074-MLA118579340727_102026-AB.jpg",
+"link": "https://meli.la/1ormxeH",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-19T10:43:54",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Tech e informática"
+},
 {
 "item": "MLB56550237",
 "cod": "R09",
