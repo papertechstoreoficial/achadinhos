@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-19T01:54:20",
+"atualizado": "2026-12-19T02:14:46",
 "horas": 24,
 "relampago": [
+{
+"item": "58252015601",
+"cod": "R79",
+"nome": "Natal Brinquedo Educativo para Bebê 1-5 Anos Portátil Viagem Livro Sensorial Silencioso Montessori de Feltro",
+"preco": 52.49,
+"de": 200.0,
+"desconto": 74,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-820lw-mu1tg6jfxrer16",
+"link": "https://s.shopee.com.br/4B2PBm5gJC",
+"nota": 4.9,
+"vendas": 112,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-19T02:09:55",
+"loja": null,
+"status": "ativa",
+"cat": "Casa e decoração"
+},
 {
 "item": "23493895373",
 "cod": "R75",
@@ -614,6 +633,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB67003545",
+"cod": "R80",
+"nome": "Jogo De Panelas Cerâmico Triplo Indução Vitrex Ecoglid 5 Peças Cor Baunilha",
+"preco": 248.31,
+"de": 699.0,
+"desconto": 64,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_880380-MLA112602247810_062026-AB.jpg",
+"link": "https://meli.la/2tNcCBc",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-19T02:10:42",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "MLB68213245",
 "cod": "R78",
@@ -2057,26 +2095,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB50022319",
-"cod": "R66",
-"nome": "HONEYWHALE M2 Pro Patinete Eletrico Adulto, 500W Scooter Elétrica, Velocidade Máxima de 32 KM/H, 22 KM de Autonomia, Hon",
-"preco": 1799.0,
-"de": 3998.0,
-"desconto": 54,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_700069-MLA112700482212_062026-AB.jpg",
-"link": "https://meli.la/1JKc3ai",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-18T02:07:31",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Esporte"
 }
 ],
-"n_anteriores": 1958
+"n_anteriores": 1959
 }
