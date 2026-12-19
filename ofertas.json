@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-19T02:14:46",
+"atualizado": "2026-12-19T02:35:25",
 "horas": 24,
 "relampago": [
 {
@@ -633,6 +633,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB81040696",
+"cod": "R81",
+"nome": "Celular Motorola Moto G06 128gb 4gb Ram Orange Laranja",
+"preco": 724.49,
+"de": 1699.0,
+"desconto": 57,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_849630-MLA120228470163_102026-AB.jpg",
+"link": "https://meli.la/1EEYVys",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-19T02:30:30",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Celulares"
+},
 {
 "item": "MLB67003545",
 "cod": "R80",
@@ -2076,26 +2095,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "TVs e Vídeo"
-},
-{
-"item": "MLB33416906",
-"cod": "R67",
-"nome": "Revlon Uniq One Tratamento 10 Em 1 Leave In 150ml - Selo",
-"preco": 59.06,
-"de": 127.09,
-"desconto": 53,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_828955-MLU75239497013_032024-AB.jpg",
-"link": "https://meli.la/2V3sXPR",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-18T02:32:58",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 1959
+"n_anteriores": 1960
 }
