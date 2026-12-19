@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-19T02:35:25",
+"atualizado": "2026-12-19T02:53:05",
 "horas": 24,
 "relampago": [
 {
@@ -633,6 +633,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB19628776",
+"cod": "R82",
+"nome": "Lava-Louças Brastemp 8 Serviços Inox - BLF08BS",
+"preco": 1664.0,
+"de": 3500.0,
+"desconto": 52,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_820519-MLA99529786356_122025-AB.jpg",
+"link": "https://meli.la/2tcD3te",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-19T02:49:10",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB81040696",
 "cod": "R81",
@@ -2097,5 +2116,5 @@
 "cat": "TVs e Vídeo"
 }
 ],
-"n_anteriores": 1960
+"n_anteriores": 1959
 }
