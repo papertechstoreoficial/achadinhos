@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-19T13:28:25",
+"atualizado": "2026-12-19T13:57:13",
 "horas": 24,
 "relampago": [
 {
@@ -761,44 +761,6 @@
 "loja": null,
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "58254192819",
-"cod": "R18",
-"nome": "Lápis de boca SACE LADY Batom Liquido 2em 1 infallible Peptídeos de ácido hialurônico Vitamina E",
-"preco": 36.99,
-"de": 149.0,
-"desconto": 75,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820lr-mwfl0nzsx2ps12",
-"link": "https://s.shopee.com.br/1LiCzG82tn",
-"nota": 4.9,
-"vendas": 887,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-18T13:42:42",
-"loja": null,
-"status": "ativa",
-"cat": "Saúde e bem-estar"
-},
-{
-"item": "58254687759",
-"cod": "R17",
-"nome": "MAIMEITE Modelador De Cachos Alisador De Cabelo E Chapinha 2 Em 1 Mini Alisador Profissional Bivolt Liso/Cachos S638",
-"preco": 92.06,
-"de": 428.0,
-"desconto": 78,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820lg-msfgivuanz7oc3",
-"link": "https://s.shopee.com.br/5VXlwpXiuk",
-"nota": 4.8,
-"vendas": 227,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-18T13:41:26",
-"loja": null,
-"status": "ativa",
-"cat": "Beleza"
 }
 ],
 "cupom": [],
@@ -2076,26 +2038,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Celulares"
-},
-{
-"item": "MLB4136485883",
-"cod": "R16",
-"nome": "Frente Titan 2025 Completa Cg Titan 160 Adaptada 2014 A 2024",
-"preco": 309.7,
-"de": 537.5,
-"desconto": 42,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_717275-MLB101662952393_122025-AB-frente-titan-2025-completa-cg-titan-160-adaptada-2014-a-2024.jpg",
-"link": "https://meli.la/1xMLzeA",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-18T13:40:29",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 1980
+"n_anteriores": 1983
 }
