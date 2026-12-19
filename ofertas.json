@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-18T21:57:45",
+"atualizado": "2026-12-18T22:21:58",
 "horas": 24,
 "relampago": [
 {
@@ -462,6 +462,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB38135756",
+"cod": "R60",
+"nome": "Perfume Banderas The Secret Absolu Eau de Parfum 100 ml",
+"preco": 111.99,
+"de": 259.0,
+"desconto": 56,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_636125-MLA103227116340_012026-AB.jpg",
+"link": "https://meli.la/1embcji",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-18T22:17:01",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Beleza"
+},
 {
 "item": "MLB1024693613",
 "cod": "R56",
@@ -2076,26 +2095,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "MLB63335606",
-"cod": "R46",
-"nome": "Celular Samsung Galaxy A17 5G Com IA, 128gb, 4gb Ram, Câm De 50mp, Tela De 6.7\", Nfc, Ip54 - Preto",
-"preco": 1025.0,
-"de": 1855.0,
-"desconto": 44,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_864503-MLA118251143201_092026-AB.jpg",
-"link": "https://meli.la/2Av1jvN",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-17T22:10:15",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
 }
 ],
-"n_anteriores": 1950
+"n_anteriores": 1951
 }
