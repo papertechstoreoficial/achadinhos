@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-19T18:15:49",
+"atualizado": "2026-12-19T18:35:37",
 "horas": 24,
 "relampago": [
 {
@@ -766,6 +766,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB19444510",
+"cod": "R50",
+"nome": "Processador AMD Ryzen 5 5500 3.6GHz 4.2GHz Max Turbo Cache 16MB AM4",
+"preco": 566.43,
+"de": 999.0,
+"desconto": 43,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_956174-MLA122186941244_122026-AB.jpg",
+"link": "https://meli.la/1sEYkJJ",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-19T18:32:03",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "MLB56864884",
 "cod": "R49",
