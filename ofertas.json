@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-19T06:13:02",
+"atualizado": "2026-12-19T06:34:23",
 "horas": 24,
 "relampago": [
 {
@@ -652,6 +652,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB43798068",
+"cod": "R84",
+"nome": "Panettone Chocotone Gotas De Chocolate Lindt 390g",
+"preco": 40.0,
+"de": 99.99,
+"desconto": 59,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_824798-MLB121198621447_112026-AB.jpg",
+"link": "https://meli.la/1Drp5Ee",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-19T06:30:15",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB19628776",
 "cod": "R82",
@@ -2076,26 +2095,7 @@
 "loja": null,
 "status": "ativa",
 "cat": "Acessórios para celular"
-},
-{
-"item": "22099285856",
-"cod": "R70",
-"nome": "Copo Térmico Grande de Aço Inox 1.2l/1200ml com Tampa Canudo e Alça Garrafa Térmica Quente ou Gelado",
-"preco": 49.99,
-"de": 131.55,
-"desconto": 62,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/br-11134207-820lu-mvwl7qfxy2v70a",
-"link": "https://s.shopee.com.br/8fUnEweGai",
-"nota": 5.0,
-"vendas": 172,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-18T06:28:40",
-"loja": null,
-"status": "ativa",
-"cat": "Cozinha"
 }
 ],
-"n_anteriores": 1960
+"n_anteriores": 1961
 }
