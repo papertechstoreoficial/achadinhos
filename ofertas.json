@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-19T18:50:52",
+"atualizado": "2026-12-19T19:10:27",
 "horas": 24,
 "relampago": [
 {
@@ -685,68 +685,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Tech e informática"
-},
-{
-"item": "22499018766",
-"cod": "R46",
-"nome": "Berço Portátil Moises Co-bed Com Balanço Mosquiteiro e Cesto Regulagem de Altura",
-"preco": 470.72,
-"de": 1699.0,
-"desconto": 72,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820m5-mwseyjkxjbwg05",
-"link": "https://s.shopee.com.br/qlwkjKkez",
-"nota": 4.9,
-"vendas": 56,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-18T19:08:48",
-"loja": null,
-"status": "ativa",
-"cat": "Infantil"
-},
-{
-"item": "58260577703",
-"cod": "R45",
-"nome": "Porta Jóias Caixa Multilayer Organizador Grande Expositor De Jóias couro Luxuoso Expositor De Jóias Presente Q21/Q22",
-"preco": 169.1,
-"de": 600.0,
-"desconto": 72,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820mf-mo6lsmtre5tsed",
-"link": "https://s.shopee.com.br/6fjjhO0A0K",
-"nota": 4.7,
-"vendas": 54,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-18T19:07:51",
-"loja": null,
-"status": "ativa",
-"cat": "Organização e bolsas"
-},
-{
-"item": "58251241432",
-"cod": "R44",
-"nome": "Berço Balanço Portátil Bebê Mosqueteiro De E Cesto Com Balanço Co-bed Regulável Até 3 Anos P18",
-"preco": 465.5,
-"de": 1999.0,
-"desconto": 77,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820me-muejpw3932f477",
-"link": "https://s.shopee.com.br/1gL3k7z9jH",
-"nota": 5.0,
-"vendas": 128,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-18T19:06:49",
-"loja": null,
-"status": "ativa",
-"cat": "Infantil"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB31541424",
+"cod": "R52",
+"nome": "Positivo Vision Tab 10 com Capa Teclado 4GB RAM 128GB Armazenamento, Octa-Core, 5+ 13MP, Bateria 6000mAh, Tela 10.1“ HD,",
+"preco": 949.05,
+"de": 1475.0,
+"desconto": 35,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_748310-MLA119940540003_102026-AB.jpg",
+"link": "https://meli.la/1ZwH29f",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-19T19:07:05",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Tech e informática"
+},
 {
 "item": "MLB66275098",
 "cod": "R51",
@@ -2038,26 +2000,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Tech e informática"
-},
-{
-"item": "MLB3196559374",
-"cod": "R43",
-"nome": "Tenis Masculino Democrata Jake Sapatenis Com Cadarço Casual",
-"preco": 179.39,
-"de": 349.9,
-"desconto": 48,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_814377-MLB77356002044_072024-AB-tenis-masculino-democrata-jake-sapatenis-com-cadarco-casual.jpg",
-"link": "https://meli.la/1agyMpk",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-18T19:05:33",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Moda"
 }
 ],
-"n_anteriores": 1997
+"n_anteriores": 2001
 }
