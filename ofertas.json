@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-19T08:36:42",
+"atualizado": "2026-12-19T08:56:38",
 "horas": 24,
 "relampago": [
 {
@@ -709,6 +709,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB67278068",
+"cod": "R96",
+"nome": "Cadeira De Escritorio Ergonomica Nr17 Glorious Marqs Home Presidente Giratoria Reclinável Mesh Resistente 180kg Conforta",
+"preco": 352.57,
+"de": 579.9,
+"desconto": 39,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_817671-MLA110181633795_042026-AB.jpg",
+"link": "https://meli.la/2AxzFdX",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-19T08:52:28",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB76456819",
 "cod": "R95",
@@ -1981,26 +2000,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB21571991",
-"cod": "R89",
-"nome": "Box Harry Potter Premium Vermelho (7 Livros em capa dura) - Rowling, J.K. - Rocco - Capa Dura",
-"preco": 427.27,
-"de": 799.9,
-"desconto": 46,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_649900-MLA120804162538_112026-AB.jpg",
-"link": "https://meli.la/2MFstZY",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-18T08:42:43",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 1971
+"n_anteriores": 1972
 }
