@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-19T19:50:59",
+"atualizado": "2026-12-19T20:11:55",
 "horas": 24,
 "relampago": [
 {
@@ -747,6 +747,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB18308304",
+"cod": "R60",
+"nome": "Espumante Branco Brut Casa Perini 750 ml",
+"preco": 40.39,
+"de": 84.72,
+"desconto": 52,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_909036-MLA99441445022_112025-AB.jpg",
+"link": "https://meli.la/2xdGpMg",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-19T20:08:10",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB62829408",
 "cod": "R59",
@@ -2095,25 +2114,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB7764539856",
-"cod": "R48",
-"nome": "Kit 12 Cuecas Boxer Reebok Classic Microfibra Sem Costura Branco/ Cinza/ Marinho/ Preto M",
-"preco": 99.99,
-"de": 199.99,
-"desconto": 50,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_670872-MLB118910761195_102026-AB.jpg",
-"link": "https://meli.la/31TGJwv",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-18T20:06:47",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Moda"
 }
 ],
 "n_anteriores": 1998
