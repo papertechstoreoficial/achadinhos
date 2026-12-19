@@ -1,7 +1,45 @@
 {
-"atualizado": "2026-12-19T14:20:46",
+"atualizado": "2026-12-19T14:43:22",
 "horas": 24,
 "relampago": [
+{
+"item": "58212076866",
+"cod": "R30",
+"nome": "Máquina de Cortar Cabelo Elétrica Profissional com Visor Digital – Essencial para Homens Estilosos, Uso Doméstico e Barb",
+"preco": 34.88,
+"de": 99.0,
+"desconto": 65,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-820l5-mp651wmbdp8ja0",
+"link": "https://s.shopee.com.br/4qI6oNaUCR",
+"nota": 4.7,
+"vendas": 3725,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-19T14:37:49",
+"loja": null,
+"status": "ativa",
+"cat": "Achados"
+},
+{
+"item": "58210671976",
+"cod": "R29",
+"nome": "Piscina Estrutural Retangular 4000 Litros + Filtro + Capa + Lona Power Steel Bestway",
+"preco": 1462.8,
+"de": 4389.0,
+"desconto": 67,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-820m5-mo8exth3tqtc9f",
+"link": "https://s.shopee.com.br/70MbOIPWSm",
+"nota": 5.0,
+"vendas": 101,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-19T14:36:53",
+"loja": null,
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "25897443835",
 "cod": "R24",
@@ -766,6 +804,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB65560108",
+"cod": "R31",
+"nome": "Celular Samsung Galaxy S26 5G, 256GB, 12GB RAM, Galaxy AI, Câmera Tripla de 50+12+10, Tela de 6.3\" Violeta",
+"preco": 4199.0,
+"de": 7799.0,
+"desconto": 46,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_782243-MLA113887559528_072026-AB.jpg",
+"link": "https://meli.la/2yMjGJc",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-19T14:40:13",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Celulares"
+},
 {
 "item": "MLB37698352",
 "cod": "R28",
@@ -2000,25 +2057,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB8122132448",
-"cod": "R22",
-"nome": "Perfume Árabe Masculino Fakhar Black Lattafa Edp 100ml",
-"preco": 189.0,
-"de": 309.9,
-"desconto": 39,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_948431-MLB113906318145_062026-AB.jpg",
-"link": "https://meli.la/2vtBueu",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-18T14:22:15",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Beleza"
 }
 ],
 "n_anteriores": 1984
