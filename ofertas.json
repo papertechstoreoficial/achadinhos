@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-19T17:14:01",
+"atualizado": "2026-12-19T17:31:29",
 "horas": 24,
 "relampago": [
 {
@@ -704,68 +704,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Infantil"
-},
-{
-"item": "23992207143",
-"cod": "R38",
-"nome": "Brastoy Bebê Reborn Boneca Silicone Menina Olhos Castanhos 55cm",
-"preco": 163.4,
-"de": 698.0,
-"desconto": 77,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-7r98o-lpevw3pcftqt1d",
-"link": "https://s.shopee.com.br/2VuAd7jjQI",
-"nota": 4.9,
-"vendas": 359,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-18T17:31:25",
-"loja": null,
-"status": "ativa",
-"cat": "Infantil"
-},
-{
-"item": "22397659876",
-"cod": "R37",
-"nome": "Kit Gamer 5 em 1: Teclado Semi Mecânico Iluminado RGB + Mouse para Jogos + Mouse Pad + Caixa de Som",
-"preco": 93.94,
-"de": 500.0,
-"desconto": 81,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf8f48cbjjet78",
-"link": "https://s.shopee.com.br/7fcGmZijfq",
-"nota": 4.8,
-"vendas": 119,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-18T17:30:46",
-"loja": null,
-"status": "ativa",
-"cat": "Fones e áudio"
-},
-{
-"item": "58255701234",
-"cod": "R36",
-"nome": "Pista de Corrida Flexível 20FT com Ventosas 2 Veículos e 2 Carros de Retrocesso Brinquedo Infantil",
-"preco": 92.29,
-"de": 500.0,
-"desconto": 82,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820l4-mloor0grmivb0c",
-"link": "https://s.shopee.com.br/1gL3dUBjJq",
-"nota": 4.9,
-"vendas": 420,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-18T17:29:53",
-"loja": null,
-"status": "ativa",
-"cat": "Infantil"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB67179820",
+"cod": "R43",
+"nome": "Mini Carro Elétrico Infantil Marcha Frente/Ré 6V Controle Remoto Bluetooth Maxi Rover Maxi Toys - ROSA",
+"preco": 539.99,
+"de": 799.9,
+"desconto": 32,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_629397-MLA109536621235_032026-AB.jpg",
+"link": "https://meli.la/1HKgnZs",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-19T17:27:11",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Infantil"
+},
 {
 "item": "MLB23202980",
 "cod": "R42",
@@ -2019,26 +1981,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Esporte"
-},
-{
-"item": "MLB1972946124",
-"cod": "R35",
-"nome": "Kit 3 Calça Jeans Masculina Slim Fit Lycra Direto Da Fabrica",
-"preco": 119.99,
-"de": 299.99,
-"desconto": 60,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_961048-MLB75865109254_042024-AB-kit-3-calca-jeans-masculina-slim-fit-lycra-direto-da-fabrica.jpg",
-"link": "https://meli.la/2zYgtD4",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-18T17:29:09",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Moda"
 }
 ],
-"n_anteriores": 1991
+"n_anteriores": 1995
 }
