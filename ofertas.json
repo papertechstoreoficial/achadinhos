@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-19T11:51:12",
+"atualizado": "2026-12-19T12:08:48",
 "horas": 24,
 "relampago": [
 {
@@ -761,49 +761,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Beleza"
-},
-{
-"item": "58210693409",
-"cod": "R10",
-"nome": "Câmera Esportiva Minimen D800yk 4k Wi-fi Prova D'água Controle Remoto",
-"preco": 79.5,
-"de": 499.0,
-"desconto": 84,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820li-mo8nqw9m8b2ad2",
-"link": "https://s.shopee.com.br/3qPXr9uRMF",
-"nota": 4.7,
-"vendas": 344,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-18T12:05:00",
-"loja": null,
-"status": "ativa",
-"cat": "Fotos e vídeos"
-},
-{
-"item": "58270521939",
-"cod": "R09",
-"nome": "Protetor Solar TIMMI Beauty 50 FPS PA+++ Aloe Vera 50g Proteção UVB/UVA",
-"preco": 26.99,
-"de": 169.0,
-"desconto": 84,
-"origem": "relampago",
-"img": "https://down-br.img.susercontent.com/file/id-11134258-81ztc-me3yjy0bgg02c5",
-"link": "https://s.shopee.com.br/3VmhSUjrJn",
-"nota": 4.9,
-"vendas": 840,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-18T12:04:19",
-"loja": null,
-"status": "ativa",
-"cat": "Beleza"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB82188996",
+"cod": "R16",
+"nome": "Patinete Elétrico Adulto Pneus Maciços Colmeia 8,5 Polegadas Suspensão Dianteira Freio Eletrônico E Disco Até 30km/h Aut",
+"preco": 1348.0,
+"de": 3899.0,
+"desconto": 65,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_651375-MLA123877267835_122026-AB.jpg",
+"link": "https://meli.la/1RrogoU",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-19T12:04:43",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "AUTO - Peças e Acessórios"
+},
 {
 "item": "MLB75898879",
 "cod": "R15",
@@ -2019,26 +2000,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Tech e informática"
-},
-{
-"item": "MLB46381820",
-"cod": "R08",
-"nome": "Monitor LG B2B Webcam - Tela IPS Full HD 24\", USB-C, RJ45, ajustes ergonômicos e compatível com Windows Hello, Preto - 2",
-"preco": 1418.0,
-"de": 2390.0,
-"desconto": 40,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_706945-MLA99915297069_112025-AB.jpg",
-"link": "https://meli.la/2o6kt2h",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-18T12:03:33",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Fotos e vídeos"
 }
 ],
-"n_anteriores": 1979
+"n_anteriores": 1982
 }
