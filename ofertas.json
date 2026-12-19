@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-18T21:20:22",
+"atualizado": "2026-12-18T21:45:21",
 "horas": 24,
 "relampago": [
 {
@@ -405,6 +405,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB67328410",
+"cod": "R55",
+"nome": "Wap Af01 Airfryer 4,5l Visor Com Luz Interna Antiaderente 127V",
+"preco": 212.31,
+"de": 381.0,
+"desconto": 44,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_600633-MLA109658799177_032026-AB.jpg",
+"link": "https://meli.la/2CUA55M",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-18T21:35:45",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "MLB36476927",
 "cod": "R54",
@@ -2076,45 +2095,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Fones e áudio"
-},
-{
-"item": "MLB58948054",
-"cod": "R41",
-"nome": "Bolsa Colcci Shopping Bag Logo Gravado Duplo C Cor Caramelo",
-"preco": 239.99,
-"de": 896.0,
-"desconto": 73,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_682218-MLA99978264349_112025-AB.jpg",
-"link": "https://meli.la/1Y9FaAN",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-17T21:33:13",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Organização e bolsas"
-},
-{
-"item": "MLB4062400969",
-"cod": "R40",
-"nome": "Jaqueta Masculina Courino Punho Elástico Casaco Impermeável",
-"preco": 60.0,
-"de": 235.74,
-"desconto": 74,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_626488-MLB114249731168_082026-AB-jaqueta-masculina-courino-punho-elastico-casaco-impermeavel.jpg",
-"link": "https://meli.la/1ch2P2o",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-17T21:27:28",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Moda"
 }
 ],
-"n_anteriores": 1948
+"n_anteriores": 1949
 }
