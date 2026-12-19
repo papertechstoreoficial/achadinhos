@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-19T20:11:55",
+"atualizado": "2026-12-19T20:21:30",
 "horas": 24,
 "relampago": [
 {
@@ -747,6 +747,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB17360828",
+"cod": "R61",
+"nome": "Whisky Escocês 12 Anos 1 Litro Chivas Regal",
+"preco": 99.63,
+"de": 178.9,
+"desconto": 44,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_948403-MLA114081080692_072026-AB.jpg",
+"link": "https://meli.la/2Lw5XXb",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-19T20:17:48",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB18308304",
 "cod": "R60",
@@ -2116,5 +2135,5 @@
 "cat": "Achados"
 }
 ],
-"n_anteriores": 1998
+"n_anteriores": 1997
 }
