@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-19T11:19:31",
+"atualizado": "2026-12-19T11:51:12",
 "horas": 24,
 "relampago": [
 {
@@ -804,6 +804,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB75898879",
+"cod": "R15",
+"nome": "Panela de Pressão Vitrex Ceramic 4.2 L Cinza, com Indução e Antiaderente",
+"preco": 157.6,
+"de": 499.0,
+"desconto": 68,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_609755-MLA113975645286_072026-AB.jpg",
+"link": "https://meli.la/1Uqqpf7",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-19T11:37:17",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "MLB4656834259",
 "cod": "R14",
@@ -2019,26 +2038,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Fotos e vídeos"
-},
-{
-"item": "MLB43419989",
-"cod": "R07",
-"nome": "Fritadeira Air Fryer Philco PAF16A 4 Em 1 Painel Digital 16l",
-"preco": 522.49,
-"de": 899.0,
-"desconto": 41,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_682420-MLA99957851351_112025-AB.jpg",
-"link": "https://meli.la/2vwKohA",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-18T11:39:26",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Cozinha"
 }
 ],
-"n_anteriores": 1978
+"n_anteriores": 1979
 }
