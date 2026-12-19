@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-19T00:48:08",
+"atualizado": "2026-12-19T00:55:01",
 "horas": 24,
 "relampago": [
 {
@@ -2057,26 +2057,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB3831670281",
-"cod": "R62",
-"nome": "Tênis Fila Corrida Preto Feminino Amortecido Leve",
-"preco": 175.99,
-"de": 299.99,
-"desconto": 41,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_836294-MLB113359998643_062026-AB-tnis-fila-corrida-preto-feminino-amortecido-leve.jpg",
-"link": "https://meli.la/2Fx2Cfh",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-18T00:53:43",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Moda"
 }
 ],
-"n_anteriores": 1957
+"n_anteriores": 1958
 }
