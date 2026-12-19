@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-19T12:47:55",
+"atualizado": "2026-12-19T13:06:51",
 "horas": 24,
 "relampago": [
 {
@@ -766,6 +766,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB42978348",
+"cod": "R22",
+"nome": "Bicicleta Ergométrica Bike Spinning 6kg Sensação Inércia Fitness Preto E Vermelho Sevenfit Para Cardio",
+"preco": 449.99,
+"de": 1094.0,
+"desconto": 58,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_900031-MLA122490601711_112026-AB.jpg",
+"link": "https://meli.la/1kqGZ12",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-19T13:04:37",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Esporte"
+},
 {
 "item": "MLB27957442",
 "cod": "R21",
@@ -2019,25 +2038,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB74127052",
-"cod": "R14",
-"nome": "Caixa De Som Sabala DR-909200w bluetooth 5.4 39000mah 36H Ipx6 Tws Preto",
-"preco": 1051.0,
-"de": 1999.0,
-"desconto": 47,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_870749-MLA123693957751_122026-AB.jpg",
-"link": "https://meli.la/141qJ8i",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-18T12:51:51",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Fones e áudio"
 }
 ],
 "n_anteriores": 1982
