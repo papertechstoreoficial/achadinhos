@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-19T00:11:44",
+"atualizado": "2026-12-19T00:27:23",
 "horas": 24,
 "relampago": [
+{
+"item": "49762006564",
+"cod": "R71",
+"nome": "Escavadeira Brastoy Trator Controle Remoto Som e Luz Recarregável Brinquedo Infantil Criança",
+"preco": 163.1,
+"de": 499.0,
+"desconto": 67,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-820lv-mpaim4ehgav9d1",
+"link": "https://s.shopee.com.br/3g68Tb0AqX",
+"nota": 4.9,
+"vendas": 56,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-19T00:24:14",
+"loja": null,
+"status": "ativa",
+"cat": "Infantil"
+},
 {
 "item": "58208655282",
 "cod": "R68",
@@ -557,6 +576,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB45766004",
+"cod": "R72",
+"nome": "Xiaomi Poco X7 Pro Dual SIM 5g 512gb Preto 12ram 50mpx",
+"preco": 2698.0,
+"de": 5999.0,
+"desconto": 55,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_744110-MLA99521621748_122025-AB.jpg",
+"link": "https://meli.la/17MQ23h",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-19T00:24:34",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Celulares"
+},
 {
 "item": "MLB34219371",
 "cod": "R70",
@@ -2000,26 +2038,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "MLB80743912",
-"cod": "R61",
-"nome": "Caixa De Som Bluetooth Potente 140w Basike Boombox Portátil Sem Fio Bateria 12000mAh Com A Prova D'agua,Luz Led Rgb, Bas",
-"preco": 448.62,
-"de": 774.16,
-"desconto": 42,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_603413-MLA118246232754_102026-AB.jpg",
-"link": "https://meli.la/1S5e4Va",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-18T00:23:43",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Fones e áudio"
 }
 ],
-"n_anteriores": 1958
+"n_anteriores": 1959
 }
