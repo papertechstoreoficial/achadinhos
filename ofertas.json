@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-19T06:34:23",
+"atualizado": "2026-12-19T06:53:59",
 "horas": 24,
 "relampago": [
 {
@@ -652,6 +652,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB5360656",
+"cod": "R85",
+"nome": "Perfume Feminino Eau de Parfum, Fragrância Floral Gourmand Inebriante com Íris Nobre e Baunilha, Aroma de Felicidade e F",
+"preco": 286.51,
+"de": 599.0,
+"desconto": 52,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_662420-MLA121091951874_122026-AB.jpg",
+"link": "https://meli.la/1QGKENQ",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-19T06:49:28",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Beleza"
+},
 {
 "item": "MLB43798068",
 "cod": "R84",
@@ -2076,26 +2095,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "46861500842",
-"cod": "R71",
-"nome": "Kit de relógio de versão mais recente 2026 com carregador de carregamento sem fio Bluetooth chamada relógio masculino fe",
-"preco": 47.99,
-"de": 177.74,
-"desconto": 73,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/cn-11134207-820l4-moxr9uk4naby22",
-"link": "https://s.shopee.com.br/115M7atGsu",
-"nota": 4.9,
-"vendas": 859,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-18T06:39:26",
-"loja": null,
-"status": "ativa",
-"cat": "Acessórios para celular"
 }
 ],
-"n_anteriores": 1961
+"n_anteriores": 1962
 }
