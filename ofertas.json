@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-18T20:56:00",
+"atualizado": "2026-12-18T21:20:22",
 "horas": 24,
 "relampago": [
 {
@@ -405,6 +405,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB36476927",
+"cod": "R54",
+"nome": "Placa Mãe Asus Tuf Gaming B550m-plus Ddr4 AMD Am4 mATX RGB",
+"preco": 737.1,
+"de": 1321.0,
+"desconto": 44,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_920822-MLA99469912962_112025-AB.jpg",
+"link": "https://meli.la/1ke3rub",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-18T21:12:55",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB67328409",
 "cod": "R50",
@@ -2095,83 +2114,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "22498117558",
-"cod": "R39",
-"nome": "Carregador Portátil Turbo 20000mah Power Bank Universal Com Indicador De Bateria Original",
-"preco": 56.34,
-"de": 100.61,
-"desconto": 44,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/br-11134207-820m5-mu7yemegieww12",
-"link": "https://s.shopee.com.br/2Laj4kDL6p",
-"nota": 4.7,
-"vendas": 564,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-17T21:07:10",
-"loja": null,
-"status": "ativa",
-"cat": "Acessórios para celular"
-},
-{
-"item": "58265380863",
-"cod": "R38",
-"nome": "Garrafa Térmica Inox 1700ml Premium | Aço Inoxidável 316 | Tampa One Touch | Alta Performance",
-"preco": 56.99,
-"de": 85.06,
-"desconto": 33,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/br-11134207-820lr-mrbpm4q4fkzrd9",
-"link": "https://s.shopee.com.br/2BHIsP1Euz",
-"nota": 4.8,
-"vendas": 369,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-17T21:06:40",
-"loja": null,
-"status": "ativa",
-"cat": "Cozinha"
-},
-{
-"item": "41874811115",
-"cod": "R37",
-"nome": "Árvore de Natal Cheia Pinheiro Canadense Verde Luxo Tradicional Base de Ferro",
-"preco": 99.9,
-"de": 312.19,
-"desconto": 68,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/br-11134207-820mf-mutgwcksi1hc45",
-"link": "https://s.shopee.com.br/qlvHv3CiS",
-"nota": 4.8,
-"vendas": 899,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-17T21:06:09",
-"loja": null,
-"status": "ativa",
-"cat": "Casa e decoração"
-},
-{
-"item": "MLB47113437",
-"cod": "R36",
-"nome": "Smartphone Samsung Galaxy A36 5g 128gb 6gb Ram Câmera Tripla De Até 50mp Selfie De 12mp Ip67 Super Amoled 6.7'' Nfc Recu",
-"preco": 1538.0,
-"de": 2212.0,
-"desconto": 30,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_925275-MLA99995733515_112025-AB.jpg",
-"link": "https://meli.la/1cv3B7E",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-17T21:05:20",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
 }
 ],
-"n_anteriores": 1945
+"n_anteriores": 1948
 }
