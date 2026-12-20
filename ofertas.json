@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-20T07:22:21",
+"atualizado": "2026-12-20T07:40:53",
 "horas": 24,
 "relampago": [
 {
@@ -761,49 +761,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Infantil"
-},
-{
-"item": "46711889695",
-"cod": "R90",
-"nome": "UR SUGAR 150g Gel De Extensão De Unhas Branco Lácteo Nude Pink Construção Rápida Géis UV Duros Auto-Nivelamento",
-"preco": 55.12,
-"de": 180.0,
-"desconto": 69,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/cn-11134207-820l4-mpbx4sbdl3wrae",
-"link": "https://s.shopee.com.br/6AnTw9asII",
-"nota": 4.9,
-"vendas": 1709,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-19T07:40:33",
-"loja": null,
-"status": "ativa",
-"cat": "Beleza"
-},
-{
-"item": "21798030664",
-"cod": "R89",
-"nome": "Teclado Gamer/ Escritório Com Fio RGB LED Iluminado Com 68 Teclados Mecânicos",
-"preco": 84.44,
-"de": 300.0,
-"desconto": 72,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcmbtqmuebcx87",
-"link": "https://s.shopee.com.br/5LEMwXkbVK",
-"nota": 4.9,
-"vendas": 271,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-19T07:39:23",
-"loja": null,
-"status": "ativa",
-"cat": "Gamers"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB74159344",
+"cod": "R11",
+"nome": "Parafusadeira Com 2 Baterias e Maleta de Acessórios Mackie Sem Fio Recarregável Com Luz De Led Uso Doméstico",
+"preco": 97.0,
+"de": 219.9,
+"desconto": 55,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_610931-MLA121520695252_122026-AB.jpg",
+"link": "https://meli.la/1zSbv5o",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-20T07:36:46",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB6087974",
 "cod": "R09",
@@ -2287,5 +2268,5 @@
 "cat": "Beleza"
 }
 ],
-"n_anteriores": 2015
+"n_anteriores": 2017
 }
