@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-20T00:43:08",
+"atualizado": "2026-12-20T01:03:15",
 "horas": 24,
 "relampago": [
 {
@@ -704,30 +704,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Papelaria"
-},
-{
-"item": "28044293165",
-"cod": "R74",
-"nome": "Brastoy Brinquedo Máquina Escavadeira Recarregável Com Controle Remoto",
-"preco": 165.87,
-"de": 499.0,
-"desconto": 67,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820l6-mt6dkf0tm8zof4",
-"link": "https://s.shopee.com.br/7VIr47ETOA",
-"nota": 4.9,
-"vendas": 170,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-19T00:44:58",
-"loja": null,
-"status": "ativa",
-"cat": "Infantil"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB24099360",
+"cod": "R92",
+"nome": "Carregador Portátil 20000mAh Bahrein Power Bank Universal Power Bank Carga Rápida Com Display Bahrein Compatível Com Tod",
+"preco": 69.9,
+"de": 108.9,
+"desconto": 35,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_653528-MLA105019441520_012026-AB.jpg",
+"link": "https://meli.la/2zomAL5",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-20T00:58:52",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Acessórios para celular"
+},
 {
 "item": "MLB74085271",
 "cod": "R91",
@@ -2228,26 +2228,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB4878418633",
-"cod": "R73",
-"nome": "Ventilador De Teto 42 Silencioso Com Lâmpada Controle 5pás",
-"preco": 239.52,
-"de": 499.0,
-"desconto": 52,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_896448-MLB123625878401_122026-AB-ventilador-de-teto-42-silencioso-com-lmpada-controle-5pas.jpg",
-"link": "https://meli.la/2UNKTE2",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-19T00:44:38",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Casa e decoração"
 }
 ],
-"n_anteriores": 2009
+"n_anteriores": 2011
 }
