@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-20T16:27:34",
+"atualizado": "2026-12-20T16:44:42",
 "horas": 24,
 "relampago": [
 {
@@ -861,6 +861,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB2065140343",
+"cod": "R66",
+"nome": "Roçadeira Aparador De Grama Cortador De Mato Profissional",
+"preco": 389.35,
+"de": 599.0,
+"desconto": 35,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_650190-MLB122132303320_122026-AB.jpg",
+"link": "https://meli.la/1y2vYKX",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-20T16:41:53",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Beleza"
+},
 {
 "item": "MLB75024289",
 "cod": "R65",
@@ -2380,26 +2399,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Casa e decoração"
-},
-{
-"item": "MLB62998911",
-"cod": "R39",
-"nome": "Impressora Multifuncional HP DeskJet Ink Advantage 2975 Colorida 1 USB 2.0 de alta velocidade Wi-Fi de banda dupla - 100",
-"preco": 459.99,
-"de": 712.86,
-"desconto": 35,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_641445-MLA107256158981_022026-AB.jpg",
-"link": "https://meli.la/32ZNreN",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-19T16:37:12",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Tech e informática"
 }
 ],
-"n_anteriores": 2036
+"n_anteriores": 2037
 }
