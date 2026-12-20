@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-20T18:26:01",
+"atualizado": "2026-12-20T18:45:43",
 "horas": 24,
 "relampago": [
 {
@@ -861,6 +861,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB19617680",
+"cod": "R77",
+"nome": "Micro-ondas Electrolux Prata 23L Efficient ME23S 127V",
+"preco": 536.56,
+"de": 699.0,
+"desconto": 23,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_789869-MLA99700643206_122025-AB.jpg",
+"link": "https://meli.la/2sp6Vbf",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-20T18:43:19",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB59195603",
 "cod": "R76",
@@ -2380,26 +2399,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB19444510",
-"cod": "R50",
-"nome": "Processador AMD Ryzen 5 5500 3.6GHz 4.2GHz Max Turbo Cache 16MB AM4",
-"preco": 566.43,
-"de": 999.0,
-"desconto": 43,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_956174-MLA122186941244_122026-AB.jpg",
-"link": "https://meli.la/1sEYkJJ",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-19T18:32:03",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Cozinha"
 }
 ],
-"n_anteriores": 2042
+"n_anteriores": 2043
 }
