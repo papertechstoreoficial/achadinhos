@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-20T06:43:03",
+"atualizado": "2026-12-20T07:02:03",
 "horas": 24,
 "relampago": [
+{
+"item": "58258650755",
+"cod": "R08",
+"nome": "Toldo de Barraca de Praia Portátil e Instantânea Proteção UV e Design Inovador",
+"preco": 94.52,
+"de": 249.0,
+"desconto": 62,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-820lu-mmwo637y7o5g09",
+"link": "https://s.shopee.com.br/3LTK6uxH6Z",
+"nota": 4.9,
+"vendas": 126,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-20T06:57:42",
+"loja": null,
+"status": "ativa",
+"cat": "Esporte"
+},
 {
 "item": "58250058625",
 "cod": "R06",
@@ -766,6 +785,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB53009265",
+"cod": "R07",
+"nome": "Jogo de Panelas Antiaderente Legacy 5 Peças para Indução Bege Colinox",
+"preco": 199.9,
+"de": 496.85,
+"desconto": 59,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_845707-MLA121973038524_122026-AB.jpg",
+"link": "https://meli.la/31F6oYa",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-20T06:56:43",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "MLB80521737",
 "cod": "R04",
@@ -2266,25 +2304,6 @@
 "loja": null,
 "status": "ativa",
 "cat": "Relógios"
-},
-{
-"item": "MLB5360656",
-"cod": "R85",
-"nome": "Perfume Feminino Eau de Parfum, Fragrância Floral Gourmand Inebriante com Íris Nobre e Baunilha, Aroma de Felicidade e F",
-"preco": 286.51,
-"de": 599.0,
-"desconto": 52,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_662420-MLA121091951874_122026-AB.jpg",
-"link": "https://meli.la/1QGKENQ",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-19T06:49:28",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Beleza"
 }
 ],
 "n_anteriores": 2013
