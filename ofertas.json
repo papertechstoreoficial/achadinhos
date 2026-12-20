@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-20T08:00:55",
+"atualizado": "2026-12-20T08:21:26",
 "horas": 24,
 "relampago": [
 {
@@ -747,6 +747,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB65038397",
+"cod": "R13",
+"nome": "Secador de Cabelos Philco Motor BLDC 6 acessórios Fast Dry 1450W PSD16A 127v",
+"preco": 379.47,
+"de": 799.0,
+"desconto": 52,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_647757-MLA105488325118_012026-AB.jpg",
+"link": "https://meli.la/2GbkJqx",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-20T08:16:53",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Beleza"
+},
 {
 "item": "MLB1858445728",
 "cod": "R12",
@@ -2209,26 +2228,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "AUTO - Peças e Acessórios"
-},
-{
-"item": "MLB59660744",
-"cod": "R94",
-"nome": "Projetor HY320 Hardline Smart TV Android WiFi 6 390 ANSI 1200 Lumens Full HD 1080P Suporte 4K HDMI Bluetooth 85-200 Pole",
-"preco": 215.64,
-"de": 365.99,
-"desconto": 41,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_784663-MLA117801956087_092026-AB.jpg",
-"link": "https://meli.la/25fEphp",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-19T08:04:27",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "TVs e Vídeo"
 }
 ],
-"n_anteriores": 2020
+"n_anteriores": 2021
 }
