@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-20T18:57:28",
+"atualizado": "2026-12-20T19:13:35",
 "horas": 24,
 "relampago": [
 {
@@ -861,6 +861,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB65457691",
+"cod": "R79",
+"nome": "Hoverboard Elétrico Skate Overboard Bluetooth Cor Fogo Gelo Azul",
+"preco": 619.0,
+"de": 799.0,
+"desconto": 22,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_847832-MLA109258993340_042026-AB.jpg",
+"link": "https://meli.la/1gVNUQ1",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-20T19:12:08",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB50615284",
 "cod": "R78",
@@ -2380,26 +2399,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Celulares"
-},
-{
-"item": "MLB31541424",
-"cod": "R52",
-"nome": "Positivo Vision Tab 10 com Capa Teclado 4GB RAM 128GB Armazenamento, Octa-Core, 5+ 13MP, Bateria 6000mAh, Tela 10.1“ HD,",
-"preco": 949.05,
-"de": 1475.0,
-"desconto": 35,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_748310-MLA119940540003_102026-AB.jpg",
-"link": "https://meli.la/1ZwH29f",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-19T19:07:05",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Tech e informática"
 }
 ],
-"n_anteriores": 2044
+"n_anteriores": 2045
 }
