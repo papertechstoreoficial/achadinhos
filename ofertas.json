@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-20T10:33:34",
+"atualizado": "2026-12-20T10:51:27",
 "horas": 24,
 "relampago": [
 {
@@ -823,6 +823,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB14594010",
+"cod": "R31",
+"nome": "Panela De Arroz Fast Rice 5 Premium Mondial NPE-08-5X",
+"preco": 138.33,
+"de": 244.9,
+"desconto": 43,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_980379-MLA100008293867_122025-AB.jpg",
+"link": "https://meli.la/19CQ1hr",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-20T10:47:18",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "MLB1599405",
 "cod": "R30",
@@ -2266,26 +2285,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Celulares"
-},
-{
-"item": "MLB40583920",
-"cod": "R10",
-"nome": "Tablet Infantil Positivo Vision TAB 7 Disney Princesa Moana 3GB RAM 64GB (expansível até 512GB) Octa-Core Tela 7” IPS 31",
-"preco": 519.0,
-"de": 823.81,
-"desconto": 37,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_987074-MLA118579340727_102026-AB.jpg",
-"link": "https://meli.la/1ormxeH",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-19T10:43:54",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Tech e informática"
 }
 ],
-"n_anteriores": 2021
+"n_anteriores": 2022
 }
