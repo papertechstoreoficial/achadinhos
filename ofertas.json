@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-20T13:44:24",
+"atualizado": "2026-12-20T14:02:20",
 "horas": 24,
 "relampago": [
 {
@@ -823,6 +823,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB80589139",
+"cod": "R49",
+"nome": "Varal de Chão 3 Andares Para Apartamento Epsilon Portátil Eps-V5",
+"preco": 64.49,
+"de": 119.9,
+"desconto": 46,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_836460-MLA117946725718_102026-AB.jpg",
+"link": "https://meli.la/2rdMr6S",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-20T13:57:46",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Casa e decoração"
+},
 {
 "item": "MLB21394493",
 "cod": "R48",
@@ -2285,26 +2304,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Casa e decoração"
-},
-{
-"item": "MLB22336595",
-"cod": "R27",
-"nome": "Whey Fort 3w 900g Protein Sabor Baunilha - Vitafor",
-"preco": 185.0,
-"de": 373.0,
-"desconto": 50,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_703319-MLA123071626071_122026-AB.jpg",
-"link": "https://meli.la/2jdLDeN",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-19T14:00:11",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Saúde e bem-estar"
 }
 ],
-"n_anteriores": 2031
+"n_anteriores": 2032
 }
