@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-20T01:59:42",
+"atualizado": "2026-12-20T02:21:49",
 "horas": 24,
 "relampago": [
+{
+"item": "21897111220",
+"cod": "R97",
+"nome": "Fonte de água para gatos com sensor inteligente 2,6 L automática para animais bebedouros",
+"preco": 142.49,
+"de": 353.98,
+"desconto": 60,
+"origem": "relampago",
+"img": "https://down-br.img.susercontent.com/file/id-11134258-81ztc-me3yjy0bgg02c5",
+"link": "https://s.shopee.com.br/7pvj9usZXC",
+"nota": 5.0,
+"vendas": 666,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-20T02:17:07",
+"loja": null,
+"status": "ativa",
+"cat": "Pet"
+},
 {
 "item": "23098678815",
 "cod": "R93",
@@ -685,30 +704,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "58252015601",
-"cod": "R79",
-"nome": "Natal Brinquedo Educativo para Bebê 1-5 Anos Portátil Viagem Livro Sensorial Silencioso Montessori de Feltro",
-"preco": 52.49,
-"de": 200.0,
-"desconto": 74,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820lw-mu1tg6jfxrer16",
-"link": "https://s.shopee.com.br/4B2PBm5gJC",
-"nota": 4.9,
-"vendas": 112,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-19T02:09:55",
-"loja": null,
-"status": "ativa",
-"cat": "Casa e decoração"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB19592785",
+"cod": "R98",
+"nome": "Proteína Adaptogen Science Tasty Whey Gourmet em pó Sem sabor x 900g",
+"preco": 193.91,
+"de": 252.0,
+"desconto": 23,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_846951-MLA99472261808_112025-AB.jpg",
+"link": "https://meli.la/1KJqwtK",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-20T02:17:24",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Saúde e bem-estar"
+},
 {
 "item": "MLB24273671",
 "cod": "R96",
@@ -2209,26 +2228,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Celulares"
-},
-{
-"item": "MLB67003545",
-"cod": "R80",
-"nome": "Jogo De Panelas Cerâmico Triplo Indução Vitrex Ecoglid 5 Peças Cor Baunilha",
-"preco": 248.31,
-"de": 699.0,
-"desconto": 64,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_880380-MLA112602247810_062026-AB.jpg",
-"link": "https://meli.la/2tNcCBc",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-19T02:10:42",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Cozinha"
 }
 ],
-"n_anteriores": 2011
+"n_anteriores": 2013
 }
