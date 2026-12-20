@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-20T05:52:36",
+"atualizado": "2026-12-20T06:12:25",
 "horas": 24,
 "relampago": [
+{
+"item": "56709370665",
+"cod": "R02",
+"nome": "Bastão De Videogame X10PRO 4K 50000 + Jogos Retro 2 Controles HD",
+"preco": 234.65,
+"de": 2133.78,
+"desconto": 89,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/cn-11134207-820l4-mtgfpgag4lxece",
+"link": "https://s.shopee.com.br/A00DzfXtyI",
+"nota": 4.8,
+"vendas": 112,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-20T06:06:45",
+"loja": null,
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "21897111220",
 "cod": "R97",
@@ -685,25 +704,6 @@
 "loja": null,
 "status": "ativa",
 "cat": "Gamers"
-},
-{
-"item": "23098838986",
-"cod": "R83",
-"nome": "Calça Masculina Slim Alfaiataria Poliamida Elastano Esporte",
-"preco": 112.55,
-"de": 352.9,
-"desconto": 68,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820lp-mvnv04qf2cqrea",
-"link": "https://s.shopee.com.br/1LiE4gHM2P",
-"nota": 4.8,
-"vendas": 320,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-19T06:04:30",
-"loja": null,
-"status": "ativa",
-"cat": "Moda"
 }
 ],
 "cupom": [],
@@ -2230,5 +2230,5 @@
 "cat": "Achados"
 }
 ],
-"n_anteriores": 2014
+"n_anteriores": 2015
 }
