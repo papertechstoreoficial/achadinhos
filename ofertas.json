@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-20T14:02:20",
+"atualizado": "2026-12-20T14:20:54",
 "horas": 24,
 "relampago": [
 {
@@ -823,6 +823,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB66224096",
+"cod": "R50",
+"nome": "Celular Samsung Galaxy S25 Fe Jetblack 256gb",
+"preco": 3474.0,
+"de": 5799.0,
+"desconto": 40,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_862202-MLA113250060952_072026-AB.jpg",
+"link": "https://meli.la/2as5HV3",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-20T14:18:23",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Celulares"
+},
 {
 "item": "MLB80589139",
 "cod": "R49",
@@ -2285,25 +2304,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Celulares"
-},
-{
-"item": "MLB37698352",
-"cod": "R28",
-"nome": "Wap Aspirador De Pó Vertical Highspeed Max Cinza/azul 1350w Cor Azul",
-"preco": 139.0,
-"de": 279.0,
-"desconto": 50,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_934030-MLA96422483181_102025-AB.jpg",
-"link": "https://meli.la/2HDpav5",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-19T14:17:03",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Casa e decoração"
 }
 ],
 "n_anteriores": 2032
