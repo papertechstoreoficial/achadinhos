@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-20T19:50:29",
+"atualizado": "2026-12-20T20:10:51",
 "horas": 24,
 "relampago": [
 {
@@ -861,6 +861,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB50515537",
+"cod": "R87",
+"nome": "Jogo De 4 Toalhas de banho Tóquio Altenburg",
+"preco": 74.92,
+"de": 139.9,
+"desconto": 46,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_865326-MLA95701668110_102025-AB.jpg",
+"link": "https://meli.la/2YKdYJz",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-20T20:06:57",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cama mesa e banho"
+},
 {
 "item": "MLB4163067051",
 "cod": "R86",
@@ -2361,26 +2380,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB18308304",
-"cod": "R60",
-"nome": "Espumante Branco Brut Casa Perini 750 ml",
-"preco": 40.39,
-"de": 84.72,
-"desconto": 52,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_909036-MLA99441445022_112025-AB.jpg",
-"link": "https://meli.la/2xdGpMg",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-19T20:08:10",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 2049
+"n_anteriores": 2050
 }
