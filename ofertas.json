@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-20T17:01:18",
+"atualizado": "2026-12-20T17:21:22",
 "horas": 24,
 "relampago": [
+{
+"item": "23392857359",
+"cod": "R68",
+"nome": "Kit 3 Blusas Moletom Canguru Com Capuz Liso Frio Unissex Masculino e Feminino Com bolso Algodão",
+"preco": 120.93,
+"de": 299.9,
+"desconto": 60,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-820l8-mmvr2cvul4hw8f",
+"link": "https://s.shopee.com.br/2Lanbc0wou",
+"nota": 4.8,
+"vendas": 56,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-20T17:17:03",
+"loja": null,
+"status": "ativa",
+"cat": "Moda"
+},
 {
 "item": "22694831235",
 "cod": "R64",
@@ -837,30 +856,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Casa e decoração"
-},
-{
-"item": "58258871620",
-"cod": "R41",
-"nome": "Cadeira Gamer Reclinável Ergonômica Base Giratória Cadeira Gamer Reclinável Ergonômica Base Giratória cor ：Rosa",
-"preco": 455.05,
-"de": 2000.0,
-"desconto": 77,
-"origem": "relampago",
-"img": "https://down-br.img.susercontent.com/file/id-11134258-81ztc-me3yjy0bgg02c5",
-"link": "https://s.shopee.com.br/LphcRNTM8",
-"nota": 4.9,
-"vendas": 55,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-19T17:08:16",
-"loja": null,
-"status": "ativa",
-"cat": "Gamers"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB69621594",
+"cod": "R69",
+"nome": "Fralda Pants Ajuste Total Tamanho G 90 Unidades Pampers",
+"preco": 99.9,
+"de": 144.7,
+"desconto": 30,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_645177-MLA110685776176_052026-AB.jpg",
+"link": "https://meli.la/2e7jvRA",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-20T17:19:18",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Infantil"
+},
 {
 "item": "MLB47535705",
 "cod": "R67",
@@ -2380,26 +2399,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Infantil"
-},
-{
-"item": "MLB23202980",
-"cod": "R42",
-"nome": "Cooktop Dako Supreme 5 Bocas de Vidro Temperado com Tripla Chama Preto Bivolt",
-"preco": 562.0,
-"de": 849.0,
-"desconto": 33,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_803177-MLA110859245564_052026-AB.jpg",
-"link": "https://meli.la/2ULsNTM",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-19T17:09:14",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 2038
+"n_anteriores": 2039
 }
