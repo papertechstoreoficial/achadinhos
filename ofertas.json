@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-20T01:21:54",
+"atualizado": "2026-12-20T01:41:41",
 "horas": 24,
 "relampago": [
 {
@@ -709,6 +709,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB23223959",
+"cod": "R95",
+"nome": "Liquidificador Turbo Full Mondial 900W - L-900 FB",
+"preco": 104.35,
+"de": 199.9,
+"desconto": 47,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_633591-MLA99573533404_122025-AB.jpg",
+"link": "https://meli.la/2D4ToWv",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-20T01:36:44",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "MLB63279922",
 "cod": "R94",
@@ -2209,25 +2228,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Celulares"
-},
-{
-"item": "MLB78838496",
-"cod": "R77",
-"nome": "Notebook Acer Aspire Go 15 AG15-51P-59SM Intel Core I5 120U 8GB RAM 256GB SSD Linux 15.3\" IPS WUXGA 1920 x 1200",
-"preco": 2999.0,
-"de": 6099.0,
-"desconto": 50,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_742870-MLA117084431609_092026-AB.jpg",
-"link": "https://meli.la/2M11aV3",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-19T01:29:03",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Tech e informática"
 }
 ],
 "n_anteriores": 2011
