@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-20T16:44:42",
+"atualizado": "2026-12-20T17:01:18",
 "horas": 24,
 "relampago": [
 {
@@ -861,6 +861,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB47535705",
+"cod": "R67",
+"nome": "Câmera Inteligente IM7+3MP de Resolução Intelbras",
+"preco": 311.92,
+"de": 449.9,
+"desconto": 30,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_892568-MLA99939109103_112025-AB.jpg",
+"link": "https://meli.la/2hZ8MdZ",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-20T16:56:58",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Fotos e vídeos"
+},
 {
 "item": "MLB2065140343",
 "cod": "R66",
@@ -2380,26 +2399,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB57790385",
-"cod": "R40",
-"nome": "Ventilador Coluna NVT-40C-BL 60Hz Mondial",
-"preco": 239.9,
-"de": 362.4,
-"desconto": 33,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_741103-MLA95525910558_102025-AB.jpg",
-"link": "https://meli.la/1yozyzj",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-19T16:56:55",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Casa e decoração"
 }
 ],
-"n_anteriores": 2037
+"n_anteriores": 2038
 }
