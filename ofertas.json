@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-19T23:33:18",
+"atualizado": "2026-12-19T23:51:31",
 "horas": 24,
 "relampago": [
 {
@@ -728,6 +728,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB1230533155",
+"cod": "R87",
+"nome": "Kit 10 Pares Meia Lupo Original Masculina Cano Médio Algodão",
+"preco": 76.62,
+"de": 179.22,
+"desconto": 57,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_764527-MLB72535399961_102023-AB-kit-10-pares-meia-lupo-original-masculina-cano-medio-algodo.jpg",
+"link": "https://meli.la/176CmdQ",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-19T23:46:56",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Moda"
+},
 {
 "item": "MLB44868356",
 "cod": "R86",
@@ -2209,25 +2228,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Esporte"
-},
-{
-"item": "MLB65436824",
-"cod": "R69",
-"nome": "Impressora Multifuncional L4360 Wi-fi Ecotank Epson",
-"preco": 1357.0,
-"de": 2382.0,
-"desconto": 43,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_613602-MLA106862396453_022026-AB.jpg",
-"link": "https://meli.la/1Fj48jG",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-18T23:39:07",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Tech e informática"
 }
 ],
 "n_anteriores": 2008
