@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-20T12:41:07",
+"atualizado": "2026-12-20T13:00:44",
 "horas": 24,
 "relampago": [
 {
@@ -823,6 +823,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB64858420",
+"cod": "R43",
+"nome": "Aspirador Vertical Redroad W15 Sem Fio 200W para Limpeza Seca e Úmida",
+"preco": 1509.0,
+"de": 2499.0,
+"desconto": 39,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_669960-MLB122034990756_122026-AB.jpg",
+"link": "https://meli.la/2euQhnB",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-20T12:57:18",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Casa e decoração"
+},
 {
 "item": "MLB16141678",
 "cod": "R42",
@@ -2285,25 +2304,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Esporte"
-},
-{
-"item": "MLB27957442",
-"cod": "R21",
-"nome": "Fritadeira Air Fry Oven Bfr2100p 12 Litros 1800w Britânia Preto",
-"preco": 359.1,
-"de": 829.9,
-"desconto": 56,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_625724-MLA121683094663_112026-AB.jpg",
-"link": "https://meli.la/25LBrVY",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-19T12:44:36",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Cozinha"
 }
 ],
 "n_anteriores": 2029
