@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-20T15:49:18",
+"atualizado": "2026-12-20T16:05:42",
 "horas": 24,
 "relampago": [
 {
@@ -861,6 +861,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB6192638676",
+"cod": "R62",
+"nome": "Câmera Segurança Externa Lente Dupla Wifi Yoosee Prova Dágua Preto",
+"preco": 121.2,
+"de": 199.0,
+"desconto": 39,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_989843-MLB118886438376_112026-AB.jpg",
+"link": "https://meli.la/1eYcedT",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-20T16:03:53",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Fotos e vídeos"
+},
 {
 "item": "MLB81076248",
 "cod": "R61",
@@ -2399,26 +2418,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Celulares"
-},
-{
-"item": "MLB52934530",
-"cod": "R34",
-"nome": "Notebook Acer Aspire Go 15 com Processador Intel Core i5 13ª Geração 8GB de Memória RAM DDR5 Armazenamento 256GB SSD Tel",
-"preco": 3419.0,
-"de": 5717.0,
-"desconto": 40,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_631355-MLA118072725823_092026-AB.jpg",
-"link": "https://meli.la/2QxJ4YT",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-19T15:53:48",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Cozinha"
 }
 ],
-"n_anteriores": 2032
+"n_anteriores": 2033
 }
