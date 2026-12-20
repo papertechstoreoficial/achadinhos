@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-20T11:33:39",
+"atualizado": "2026-12-20T11:51:07",
 "horas": 24,
 "relampago": [
 {
@@ -823,6 +823,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB66891534",
+"cod": "R36",
+"nome": "Jogo De Panelas Cerâmico Triplo Indução Vitrex Ecoglid 5 Peças Cor Preto Granito",
+"preco": 254.15,
+"de": 759.0,
+"desconto": 66,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_729072-MLA109111585999_032026-AB.jpg",
+"link": "https://meli.la/1Q8dFPx",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-20T11:47:46",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "MLB80138673",
 "cod": "R35",
@@ -2266,25 +2285,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "AUTO - Peças e Acessórios"
-},
-{
-"item": "MLB75898879",
-"cod": "R15",
-"nome": "Panela de Pressão Vitrex Ceramic 4.2 L Cinza, com Indução e Antiaderente",
-"preco": 157.6,
-"de": 499.0,
-"desconto": 68,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_609755-MLA113975645286_072026-AB.jpg",
-"link": "https://meli.la/1Uqqpf7",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-19T11:37:17",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Cozinha"
 }
 ],
 "n_anteriores": 2024
