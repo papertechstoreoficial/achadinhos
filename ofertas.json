@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-20T09:20:33",
+"atualizado": "2026-12-20T09:30:40",
 "horas": 24,
 "relampago": [
 {
@@ -780,30 +780,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "47512885982",
-"cod": "R98",
-"nome": "Escavadeira com controle remoto: 11 funções. Brinquedo RC profissional para adultos e crianças",
-"preco": 161.99,
-"de": 499.0,
-"desconto": 68,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820lh-mpx4b0fnii9t69",
-"link": "https://s.shopee.com.br/gSXVVti7E",
-"nota": 5.0,
-"vendas": 92,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-19T09:29:25",
-"loja": null,
-"status": "ativa",
-"cat": "Infantil"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB26797988",
+"cod": "R22",
+"nome": "Extratora de Sujeira Portátil WAP Spot Cleaner W3 Borrifa Esfrega e Extrai 1450W de Potência e Bico de Autolimpeza",
+"preco": 519.0,
+"de": 1011.0,
+"desconto": 48,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_945436-MLA100025553119_122025-AB.jpg",
+"link": "https://meli.la/1C7is8b",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-20T09:27:12",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB19506691",
 "cod": "R21",
@@ -2325,5 +2325,5 @@
 "cat": "Acessórios para celular"
 }
 ],
-"n_anteriores": 2018
+"n_anteriores": 2017
 }
