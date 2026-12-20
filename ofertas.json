@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-20T08:21:26",
+"atualizado": "2026-12-20T08:40:42",
 "horas": 24,
 "relampago": [
 {
@@ -747,6 +747,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB5157546240",
+"cod": "R14",
+"nome": "Tênis New Speed Esporte Masculino 100% Original Caminhada",
+"preco": 149.99,
+"de": 297.91,
+"desconto": 49,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_838188-MLB120950503452_112026-AB-tnis-new-speed-esporte-masculino-100-original-caminhada.jpg",
+"link": "https://meli.la/2tGvusL",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-20T08:37:06",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Moda"
+},
 {
 "item": "MLB65038397",
 "cod": "R13",
@@ -2209,25 +2228,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB76456819",
-"cod": "R95",
-"nome": "Colchão Inflável Casal Queen Bomba Elétrica 210x160x46cm Outlander",
-"preco": 324.65,
-"de": 549.0,
-"desconto": 40,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_800194-MLA116087488787_082026-AB.jpg",
-"link": "https://meli.la/1QG2E9n",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-19T08:29:25",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "AUTO - Peças e Acessórios"
 }
 ],
 "n_anteriores": 2021
