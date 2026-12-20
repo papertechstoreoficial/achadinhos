@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-19T21:53:24",
+"atualizado": "2026-12-19T22:14:01",
 "horas": 24,
 "relampago": [
 {
@@ -747,6 +747,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB19310684",
+"cod": "R77",
+"nome": "Micro-ondas Consul 32L Cinza Espelhado 900W Menu Fácil CMS46AR",
+"preco": 569.05,
+"de": 749.0,
+"desconto": 24,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_770408-MLA118809263756_102026-AB.jpg",
+"link": "https://meli.la/1USeMjk",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-19T22:09:28",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB49822923",
 "cod": "R76",
