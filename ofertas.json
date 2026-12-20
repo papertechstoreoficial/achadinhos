@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-20T14:44:48",
+"atualizado": "2026-12-20T15:02:23",
 "horas": 24,
 "relampago": [
 {
@@ -823,6 +823,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB1766510443",
+"cod": "R55",
+"nome": "Kit 2 Bermudas Jeans Masculina Lycra Elastano",
+"preco": 77.99,
+"de": 119.99,
+"desconto": 35,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_758075-MLB88081573074_072025-AB-kit-2-bermudas-jeans-masculina-lycra-elastano.jpg",
+"link": "https://meli.la/33v8VGf",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-20T14:57:13",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Moda"
+},
 {
 "item": "MLB23537280",
 "cod": "R54",
