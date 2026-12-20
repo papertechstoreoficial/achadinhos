@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-19T20:52:58",
+"atualizado": "2026-12-19T21:10:35",
 "horas": 24,
 "relampago": [
 {
@@ -747,6 +747,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB64986741",
+"cod": "R69",
+"nome": "Pastilhas Bendita Cânfora Bravir 200 Tabletes de 0,75g",
+"preco": 93.49,
+"de": 129.9,
+"desconto": 28,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_781075-MLA105346323128_012026-AB.jpg",
+"link": "https://meli.la/1iMMYCf",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-19T21:06:58",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Tech e informática"
+},
 {
 "item": "MLB57723515",
 "cod": "R68",
