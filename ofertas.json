@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-20T18:45:43",
+"atualizado": "2026-12-20T18:57:28",
 "horas": 24,
 "relampago": [
 {
@@ -861,6 +861,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB50615284",
+"cod": "R78",
+"nome": "Tenda Gazebo Barraca Sanfonado Articulado Dobrável 3x3 Metros Marqs Home Standard Preto Proteção UV Impermeável Camping ",
+"preco": 389.9,
+"de": 499.89,
+"desconto": 22,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_923767-MLA124111798155_122026-AB.jpg",
+"link": "https://meli.la/1qtBoMF",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-20T18:54:24",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Esporte"
+},
 {
 "item": "MLB19617680",
 "cod": "R77",
@@ -2380,26 +2399,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Tech e informática"
-},
-{
-"item": "MLB66275098",
-"cod": "R51",
-"nome": "Air Fryer Oven Philco PAF15C 15L 220V Preta",
-"preco": 449.0,
-"de": 703.59,
-"desconto": 36,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_744614-MLA113587573149_062026-AB.jpg",
-"link": "https://meli.la/1UuowXr",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-19T18:48:18",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Cozinha"
 }
 ],
-"n_anteriores": 2043
+"n_anteriores": 2044
 }
