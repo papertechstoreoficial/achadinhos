@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-20T02:21:49",
+"atualizado": "2026-12-20T02:41:09",
 "horas": 24,
 "relampago": [
 {
@@ -709,6 +709,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB44212011",
+"cod": "R99",
+"nome": "Escova Elétrica de Limpeza DeckCasa JY-6010 3000mAh 137 cm",
+"preco": 59.99,
+"de": 77.99,
+"desconto": 23,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_824959-MLA99446279174_112025-AB.jpg",
+"link": "https://meli.la/2YZ7Af6",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-20T02:36:44",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Casa e decoração"
+},
 {
 "item": "MLB19592785",
 "cod": "R98",
@@ -2209,26 +2228,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB81040696",
-"cod": "R81",
-"nome": "Celular Motorola Moto G06 128gb 4gb Ram Orange Laranja",
-"preco": 724.49,
-"de": 1699.0,
-"desconto": 57,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_849630-MLA120228470163_102026-AB.jpg",
-"link": "https://meli.la/1EEYVys",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-19T02:30:30",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
 }
 ],
-"n_anteriores": 2013
+"n_anteriores": 2014
 }
