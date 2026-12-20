@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-20T20:10:51",
+"atualizado": "2026-12-20T20:32:09",
 "horas": 24,
 "relampago": [
 {
@@ -861,6 +861,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB18725310",
+"cod": "R88",
+"nome": "Creatina Soldiers Nutrition em pó Sem sabor x 1kg",
+"preco": 68.9,
+"de": 99.9,
+"desconto": 31,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_688379-MLB118205018580_102026-AB.jpg",
+"link": "https://meli.la/2JNqNRy",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-20T20:28:54",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Saúde e bem-estar"
+},
 {
 "item": "MLB50515537",
 "cod": "R87",
@@ -2361,25 +2380,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Infantil"
-},
-{
-"item": "MLB17360828",
-"cod": "R61",
-"nome": "Whisky Escocês 12 Anos 1 Litro Chivas Regal",
-"preco": 99.63,
-"de": 178.9,
-"desconto": 44,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_948403-MLA114081080692_072026-AB.jpg",
-"link": "https://meli.la/2Lw5XXb",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-19T20:17:48",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
 "n_anteriores": 2050
