@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-20T17:21:22",
+"atualizado": "2026-12-20T17:40:43",
 "horas": 24,
 "relampago": [
 {
@@ -861,6 +861,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB6498878024",
+"cod": "R70",
+"nome": "Lava Roupas Omo Sabão Liquido Lavagem Perfeita 7l",
+"preco": 77.59,
+"de": 110.0,
+"desconto": 29,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_617347-MLA100591147012_122025-AB.jpg",
+"link": "https://meli.la/11ChBvP",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-20T17:37:23",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB69621594",
 "cod": "R69",
@@ -2380,26 +2399,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB67179820",
-"cod": "R43",
-"nome": "Mini Carro Elétrico Infantil Marcha Frente/Ré 6V Controle Remoto Bluetooth Maxi Rover Maxi Toys - ROSA",
-"preco": 539.99,
-"de": 799.9,
-"desconto": 32,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_629397-MLA109536621235_032026-AB.jpg",
-"link": "https://meli.la/1HKgnZs",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-19T17:27:11",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Infantil"
 }
 ],
-"n_anteriores": 2039
+"n_anteriores": 2040
 }
