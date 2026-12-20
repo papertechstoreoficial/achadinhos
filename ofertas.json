@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-19T21:10:35",
+"atualizado": "2026-12-19T21:31:02",
 "horas": 24,
 "relampago": [
 {
@@ -747,6 +747,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB61271206",
+"cod": "R70",
+"nome": "LEGO Speed Champions Máquina do Tempo de Volta para o Futuro 77256; Conjunto de construção inspirado no clássico carro d",
+"preco": 177.99,
+"de": 249.99,
+"desconto": 28,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_904710-MLA121758884529_112026-AB.jpg",
+"link": "https://meli.la/2EM6GvM",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-19T21:26:57",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "AUTO - Peças e Acessórios"
+},
 {
 "item": "MLB64986741",
 "cod": "R69",
@@ -2171,26 +2190,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB36476927",
-"cod": "R54",
-"nome": "Placa Mãe Asus Tuf Gaming B550m-plus Ddr4 AMD Am4 mATX RGB",
-"preco": 737.1,
-"de": 1321.0,
-"desconto": 44,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_920822-MLA99469912962_112025-AB.jpg",
-"link": "https://meli.la/1ke3rub",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-18T21:12:55",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 1999
+"n_anteriores": 2000
 }
