@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-20T01:41:41",
+"atualizado": "2026-12-20T01:59:42",
 "horas": 24,
 "relampago": [
 {
@@ -709,6 +709,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB24273671",
+"cod": "R96",
+"nome": "Vaso Sanitário Monobloco Tubrax VAB0002",
+"preco": 539.6,
+"de": 1014.0,
+"desconto": 46,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_632053-MLA96114658485_102025-AB.jpg",
+"link": "https://meli.la/2mNUoQ4",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-20T01:56:50",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Casa e decoração"
+},
 {
 "item": "MLB23223959",
 "cod": "R95",
@@ -2209,25 +2228,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB68213245",
-"cod": "R78",
-"nome": "Celular Samsung Galaxy A37 5g 256gb, 8gb Ram, Câmera 50mp Verde-escuro",
-"preco": 1989.0,
-"de": 3899.0,
-"desconto": 48,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_850898-MLA109668444666_042026-AB.jpg",
-"link": "https://meli.la/1mDuJWS",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-19T01:49:17",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
 }
 ],
 "n_anteriores": 2011
