@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-20T06:12:25",
+"atualizado": "2026-12-20T06:22:16",
 "horas": 24,
 "relampago": [
+{
+"item": "58218879284",
+"cod": "R03",
+"nome": "Colchão Inflável Queen Size Com Bomba Inflável De Bateria De Lítio 200*150*22cm Com Encosto Removível Para Proteção",
+"preco": 284.05,
+"de": 1999.0,
+"desconto": 86,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-820lm-mtq8yd9lnh8jb5",
+"link": "https://s.shopee.com.br/2LamsSRfk6",
+"nota": 4.9,
+"vendas": 197,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-20T06:19:32",
+"loja": null,
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "56709370665",
 "cod": "R02",
@@ -2230,5 +2249,5 @@
 "cat": "Achados"
 }
 ],
-"n_anteriores": 2015
+"n_anteriores": 2014
 }
