@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-20T02:41:09",
+"atualizado": "2026-12-20T03:02:19",
 "horas": 24,
 "relampago": [
 {
@@ -709,6 +709,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB84721396",
+"cod": "R01",
+"nome": "Monitor LG FHD Gamer & Office com telaIPS 24”, 1ms (MBR), 144Hz nativo, FreeSync, HDR10, sRGB, Modo leitura, Flicker Saf",
+"preco": 521.55,
+"de": 1399.0,
+"desconto": 62,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_750767-MLA120880534596_112026-AB.jpg",
+"link": "https://meli.la/1k9m83o",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-20T02:58:24",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Gamers"
+},
 {
 "item": "MLB44212011",
 "cod": "R99",
@@ -2206,25 +2225,6 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-19T06:30:15",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
-},
-{
-"item": "MLB19628776",
-"cod": "R82",
-"nome": "Lava-Louças Brastemp 8 Serviços Inox - BLF08BS",
-"preco": 1664.0,
-"de": 3500.0,
-"desconto": 52,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_820519-MLA99529786356_122025-AB.jpg",
-"link": "https://meli.la/2tcD3te",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-19T02:49:10",
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
