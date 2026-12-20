@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-20T10:51:27",
+"atualizado": "2026-12-20T11:10:55",
 "horas": 24,
 "relampago": [
 {
@@ -780,49 +780,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Acessórios para celular"
-},
-{
-"item": "58261589123",
-"cod": "R12",
-"nome": "Kit 3 Ventoinhas ARGB 120MM 1200 RPM ±10% com Baixo Ruído com Controle Remoto e Hub para Setup Gamer",
-"preco": 93.57,
-"de": 300.0,
-"desconto": 69,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820m3-mosn8tdwvyf423",
-"link": "https://s.shopee.com.br/7pvi9RUlLf",
-"nota": 4.9,
-"vendas": 237,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-19T11:07:46",
-"loja": null,
-"status": "ativa",
-"cat": "Gamers"
-},
-{
-"item": "58266341067",
-"cod": "R11",
-"nome": "Barraca Camping Automática Impermeável Iglu Familiar Acampamento Grande Varanda",
-"preco": 151.05,
-"de": 799.0,
-"desconto": 81,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820li-mrzlbq5s9laf1d",
-"link": "https://s.shopee.com.br/5VXnN0ckDL",
-"nota": 4.9,
-"vendas": 85,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-19T11:05:43",
-"loja": null,
-"status": "ativa",
-"cat": "Esporte"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB4119804855",
+"cod": "R32",
+"nome": "Cadeira Escritório Ergonômica Presidente Giratória Blidshop",
+"preco": 299.9,
+"de": 1299.0,
+"desconto": 76,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_714902-MLB112366035812_062026-AB-cadeira-escritorio-ergonmica-presidente-giratoria-blidshop.jpg",
+"link": "https://meli.la/2DqKWto",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-20T11:07:27",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB14594010",
 "cod": "R31",
@@ -2247,45 +2228,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB4656834259",
-"cod": "R14",
-"nome": "Tênis Asics Gel Revelation Original Couro Academia Caminhada",
-"preco": 99.9,
-"de": 333.0,
-"desconto": 70,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_602828-MLB106583359197_022026-AB-tnis-asics-gel-revelation-original-couro-academia-caminhada.jpg",
-"link": "https://meli.la/1v57tNW",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-19T11:10:24",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Moda"
-},
-{
-"item": "MLB47774496",
-"cod": "R13",
-"nome": "Panela de Pressão Black+Decker Galaxy Pro 6 L de Aço Inoxidável para Indução",
-"preco": 252.9,
-"de": 1226.0,
-"desconto": 79,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_684741-MLA96889484249_102025-AB.jpg",
-"link": "https://meli.la/2ztD6Nf",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-19T11:09:40",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
 }
 ],
-"n_anteriores": 2022
+"n_anteriores": 2026
 }
