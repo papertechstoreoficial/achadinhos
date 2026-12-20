@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-19T23:51:31",
+"atualizado": "2026-12-20T00:03:17",
 "horas": 24,
 "relampago": [
 {
@@ -728,6 +728,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB65114795",
+"cod": "R88",
+"nome": "Celular Samsung Galaxy A17, 128gb, 4gb Ram - Preto",
+"preco": 1139.0,
+"de": 1499.0,
+"desconto": 24,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_868127-MLA118013296557_092026-AB.jpg",
+"link": "https://meli.la/1bAnmmV",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-19T23:58:20",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Celulares"
+},
 {
 "item": "MLB1230533155",
 "cod": "R87",
@@ -2209,26 +2228,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Celulares"
-},
-{
-"item": "MLB34219371",
-"cod": "R70",
-"nome": "Bicicleta Spinning Com Roda De Inércia De 13kg Wct Fitness Original Cor Preto Preto/amarelo",
-"preco": 994.43,
-"de": 2290.0,
-"desconto": 56,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_874975-MLA103430021763_012026-AB.jpg",
-"link": "https://meli.la/16eho48",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-19T00:01:55",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Esporte"
 }
 ],
-"n_anteriores": 2008
+"n_anteriores": 2009
 }
