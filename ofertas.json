@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-19T22:31:57",
+"atualizado": "2026-12-19T22:51:35",
 "horas": 24,
 "relampago": [
 {
@@ -747,6 +747,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB61394702",
+"cod": "R79",
+"nome": "Piscina Circular Estrutural Steel Pro 5.000 Litros Bestway Marrom Lisa",
+"preco": 678.0,
+"de": 1099.0,
+"desconto": 38,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_874748-MLA99557462858_122025-AB.jpg",
+"link": "https://meli.la/1Jb2vC1",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-19T22:46:56",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB77082134",
 "cod": "R78",
@@ -2209,26 +2228,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB24423814",
-"cod": "R61",
-"nome": "Estação Musculação 45Kg Completa Academia Treino WCT Fitness",
-"preco": 1399.0,
-"de": 3000.0,
-"desconto": 53,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_921183-MLA99990715977_112025-AB.jpg",
-"link": "https://meli.la/21DoGtp",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-18T22:34:20",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Esporte"
 }
 ],
-"n_anteriores": 2005
+"n_anteriores": 2006
 }
