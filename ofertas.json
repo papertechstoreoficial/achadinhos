@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-20T15:41:12",
+"atualizado": "2026-12-20T15:49:18",
 "horas": 24,
 "relampago": [
 {
@@ -861,6 +861,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB81076248",
+"cod": "R61",
+"nome": "Mala De Viagem Média 18kg Sweet Studio Com Zíper Dupla Expansível E Rodas Giro 360 Removíveis Preto M285 Média M285",
+"preco": 197.54,
+"de": 395.08,
+"desconto": 50,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_647701-MLA118625597952_102026-AB.jpg",
+"link": "https://meli.la/2iFHa4c",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-20T15:46:07",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Organização e bolsas"
+},
 {
 "item": "MLB2123172444",
 "cod": "R60",
