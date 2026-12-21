@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-21T01:02:04",
+"atualizado": "2026-12-21T01:15:20",
 "horas": 24,
 "relampago": [
+{
+"item": "53866588654",
+"cod": "R21",
+"nome": "Player Automotivo MP10 9\" 2 DIN Touch 1080P CarPlay Android Auto Bluetooth USB MicroSD 256GB",
+"preco": 302.35,
+"de": 1380.0,
+"desconto": 78,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-820ls-msbbm128e8snba",
+"link": "https://s.shopee.com.br/4qI96s9WMb",
+"nota": 4.7,
+"vendas": 65,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-21T01:12:47",
+"loja": null,
+"status": "ativa",
+"cat": "AUTO - Peças e Acessórios"
+},
 {
 "item": "51202412525",
 "cod": "R17",
@@ -823,6 +842,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB19617679",
+"cod": "R22",
+"nome": "Micro-ondas Electrolux Branco 23L Efficient ME23B",
+"preco": 460.69,
+"de": 659.0,
+"desconto": 30,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_742060-MLA99449598594_112025-AB.jpg",
+"link": "https://meli.la/2sLhZdd",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-21T01:13:04",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB78851940",
 "cod": "R20",
@@ -2306,5 +2344,5 @@
 "cat": "Achados"
 }
 ],
-"n_anteriores": 2069
+"n_anteriores": 2068
 }
