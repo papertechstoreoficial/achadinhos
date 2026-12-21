@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-20T23:44:18",
+"atualizado": "2026-12-21T00:02:14",
 "horas": 24,
 "relampago": [
 {
@@ -823,6 +823,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB4230524973",
+"cod": "R15",
+"nome": "Kit 2 Calça Pantalona Feminina Alfaiataria Elegante C/ Cinto",
+"preco": 65.59,
+"de": 129.8,
+"desconto": 49,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_853742-MLB95967789101_102025-AB-kit-2-calca-pantalona-feminina-alfaiataria-elegante-c-cinto.jpg",
+"link": "https://meli.la/2ifJZWf",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-20T23:58:34",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Moda"
+},
 {
 "item": "MLB65072356",
 "cod": "R14",
@@ -2285,45 +2304,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB65114795",
-"cod": "R88",
-"nome": "Celular Samsung Galaxy A17, 128gb, 4gb Ram - Preto",
-"preco": 1139.0,
-"de": 1499.0,
-"desconto": 24,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_868127-MLA118013296557_092026-AB.jpg",
-"link": "https://meli.la/1bAnmmV",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-19T23:58:20",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
-},
-{
-"item": "MLB1230533155",
-"cod": "R87",
-"nome": "Kit 10 Pares Meia Lupo Original Masculina Cano Médio Algodão",
-"preco": 76.62,
-"de": 179.22,
-"desconto": 57,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_764527-MLB72535399961_102023-AB-kit-10-pares-meia-lupo-original-masculina-cano-medio-algodo.jpg",
-"link": "https://meli.la/176CmdQ",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-19T23:46:56",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Moda"
 }
 ],
-"n_anteriores": 2064
+"n_anteriores": 2066
 }
