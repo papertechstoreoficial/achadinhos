@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-21T13:44:11",
+"atualizado": "2026-12-21T14:03:36",
 "horas": 24,
 "relampago": [
 {
@@ -842,6 +842,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB27010607",
+"cod": "R80",
+"nome": "Multiprocessador Mondial MPN-01-B Preto 127V",
+"preco": 219.9,
+"de": 462.9,
+"desconto": 52,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_658732-MLA99506612662_112025-AB.jpg",
+"link": "https://meli.la/2LHSGsz",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-21T13:58:02",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB54067306",
 "cod": "R79",
@@ -2342,25 +2361,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Celulares"
-},
-{
-"item": "MLB80589139",
-"cod": "R49",
-"nome": "Varal de Chão 3 Andares Para Apartamento Epsilon Portátil Eps-V5",
-"preco": 64.49,
-"de": 119.9,
-"desconto": 46,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_836460-MLA117946725718_102026-AB.jpg",
-"link": "https://meli.la/2rdMr6S",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T13:57:46",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Casa e decoração"
 }
 ],
 "n_anteriores": 2090
