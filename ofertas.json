@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-21T07:49:22",
+"atualizado": "2026-12-21T08:04:48",
 "horas": 24,
 "relampago": [
 {
@@ -823,6 +823,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB18308508",
+"cod": "R40",
+"nome": "Espumante Branco Doce Moscatel Casa Perini 750 ml",
+"preco": 38.01,
+"de": 84.72,
+"desconto": 55,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_825748-MLA122151619750_122026-AB.jpg",
+"link": "https://meli.la/17XSQTC",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-21T08:01:55",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB62813633",
 "cod": "R39",
@@ -2304,25 +2323,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Beleza"
-},
-{
-"item": "MLB1858445728",
-"cod": "R12",
-"nome": "Chinelo Havaianas Masculino Power 2.0 Anatômica Massageadora",
-"preco": 54.99,
-"de": 119.99,
-"desconto": 54,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_975790-MLB88008731382_072025-AB-chinelo-havaianas-masculino-power-20-anatmica-massageadora.jpg",
-"link": "https://meli.la/19UXKrj",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T07:56:56",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Moda"
 }
 ],
 "n_anteriores": 2074
