@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-21T14:25:58",
+"atualizado": "2026-12-21T14:48:20",
 "horas": 24,
 "relampago": [
 {
@@ -837,49 +837,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Relógios"
-},
-{
-"item": "58258211163",
-"cod": "R52",
-"nome": "Bicicleta ergométrica, bicicleta de spinning, bicicleta profissional para academia, 120 kg,Cor Preto E Vermelho",
-"preco": 446.5,
-"de": 1199.0,
-"desconto": 63,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/sg-11134201-81zvs-mmn99jszkkjscf",
-"link": "https://s.shopee.com.br/80FAB4gsC6",
-"nota": 4.9,
-"vendas": 1904,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T14:37:35",
-"loja": null,
-"status": "ativa",
-"cat": "Esporte"
-},
-{
-"item": "58203063737",
-"cod": "R51",
-"nome": "Multimídia para Moto Carplay Android Auto Portátil À Prova D'água 5’’ Tela Touch",
-"preco": 283.57,
-"de": 789.0,
-"desconto": 64,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-81ztn-mks5vgdojg1s74",
-"link": "https://s.shopee.com.br/8VBQlwB2W9",
-"nota": 4.9,
-"vendas": 262,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T14:36:48",
-"loja": null,
-"status": "ativa",
-"cat": "AUTO - Peças e Acessórios"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB19603205",
+"cod": "R85",
+"nome": "Growth Supplements Creatina Monohidratada 100% Pura Pó 250g",
+"preco": 34.9,
+"de": 64.9,
+"desconto": 46,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_662415-MLA97812910758_112025-AB.jpg",
+"link": "https://meli.la/11JVwZP",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-21T14:43:30",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Saúde e bem-estar"
+},
 {
 "item": "MLB70108915",
 "cod": "R84",
@@ -2380,45 +2361,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "MLB23537280",
-"cod": "R54",
-"nome": "Smart TV 32WDSNMX 32'' HD LED",
-"preco": 818.1,
-"de": 1299.0,
-"desconto": 37,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_824259-MLA99939289013_112025-AB.jpg",
-"link": "https://meli.la/22UPST7",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T14:39:11",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "TVs e Vídeo"
-},
-{
-"item": "MLB68835767",
-"cod": "R53",
-"nome": "S429049631 Air Fryer Britânia 6,5L 1700W 8 Funções Painel Digital Redstone BAF65A",
-"preco": 287.1,
-"de": 456.18,
-"desconto": 37,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_606677-MLA115733886141_082026-AB.jpg",
-"link": "https://meli.la/1nEgjt1",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T14:38:47",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Cozinha"
 }
 ],
-"n_anteriores": 2089
+"n_anteriores": 2092
 }
