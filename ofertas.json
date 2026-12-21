@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-21T09:51:29",
+"atualizado": "2026-12-21T10:12:50",
 "horas": 24,
 "relampago": [
 {
@@ -837,49 +837,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Beleza"
-},
-{
-"item": "58252453121",
-"cod": "R25",
-"nome": "Porta Joias 3 Camadas com 2 Gavetas Grande Capacidade Organizador de Colares Anéis Brincos e Relógios Q19",
-"preco": 78.99,
-"de": 189.0,
-"desconto": 58,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820lh-mu1hjo8ahclca1",
-"link": "https://s.shopee.com.br/7Ag2t0v0h3",
-"nota": 4.9,
-"vendas": 685,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T10:07:45",
-"loja": null,
-"status": "ativa",
-"cat": "Relógios"
-},
-{
-"item": "58253973116",
-"cod": "R24",
-"nome": "BEIERMEI Creme Hidratante para Olhos Desbotamento de Círculos Pretos Firmeza e Lifting 20g",
-"preco": 63.7,
-"de": 158.0,
-"desconto": 60,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjuziwxbn477f3",
-"link": "https://s.shopee.com.br/5qAfIUkAhw",
-"nota": 4.9,
-"vendas": 372,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T10:06:47",
-"loja": null,
-"status": "ativa",
-"cat": "Beleza"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB76456816",
+"cod": "R55",
+"nome": "Colchão Inflável Casal Queen Bomba Elétrica Outlander Bege 210x160x46cm",
+"preco": 326.9,
+"de": 549.0,
+"desconto": 40,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_780521-MLA114719406046_082026-AB.jpg",
+"link": "https://meli.la/31eygh9",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-21T10:07:13",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "AUTO - Peças e Acessórios"
+},
 {
 "item": "MLB7032649362",
 "cod": "R54",
@@ -2342,45 +2323,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB65952157",
-"cod": "R27",
-"nome": "Smartphone Samsung Galaxy A36 5g 128gb 6gb Ram Câmera Tripla De Até 50mp Selfie De 12mp Ip67 Super Amoled 6.7'' Nfc Recu",
-"preco": 1367.0,
-"de": 2538.0,
-"desconto": 46,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_944288-MLA116511342948_092026-AB.jpg",
-"link": "https://meli.la/1CmffVb",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T10:09:12",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
-},
-{
-"item": "MLB5396883034",
-"cod": "R26",
-"nome": "Calça Cargo Feminina Wide Leg Cintura Alta Jeans Stillger",
-"preco": 57.9,
-"de": 110.9,
-"desconto": 47,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_933414-MLB116107224441_082026-AB-calca-cargo-feminina-wide-leg-cintura-alta-jeans-stillger.jpg",
-"link": "https://meli.la/1sLyfZW",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T10:08:45",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Moda"
 }
 ],
-"n_anteriores": 2078
+"n_anteriores": 2082
 }
