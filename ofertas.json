@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-20T21:52:12",
+"atualizado": "2026-12-20T22:03:26",
 "horas": 24,
 "relampago": [
 {
@@ -804,6 +804,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB59330343",
+"cod": "R99",
+"nome": "Parafusadeira Furadeira Impacto Sem Fio 21v 2 Bateria 2.000mAh Bivolt Kit Chave Completo Com Maleta brocas chaves carreg",
+"preco": 129.97,
+"de": 387.97,
+"desconto": 66,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_811925-MLA107404790312_032026-AB.jpg",
+"link": "https://meli.la/1yebeBU",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-20T22:02:19",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB4898053266",
 "cod": "R98",
