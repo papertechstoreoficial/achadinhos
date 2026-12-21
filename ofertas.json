@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-20T23:28:07",
+"atualizado": "2026-12-20T23:44:18",
 "horas": 24,
 "relampago": [
 {
@@ -823,6 +823,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB65072356",
+"cod": "R14",
+"nome": "Ventilador De Mesa Arno Air Force Va46 40cm 6 Pás",
+"preco": 247.99,
+"de": 309.99,
+"desconto": 20,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_846183-MLA120485030619_102026-AB.jpg",
+"link": "https://meli.la/1XAWz2q",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-20T23:42:08",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Casa e decoração"
+},
 {
 "item": "MLB54083752",
 "cod": "R13",
@@ -2304,45 +2323,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "MLB44868356",
-"cod": "R86",
-"nome": "Protetor Solar Bastão Fps90 Com Cor 3 15g Sallve",
-"preco": 51.7,
-"de": 79.9,
-"desconto": 35,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_724050-MLA99924815905_112025-AB.jpg",
-"link": "https://meli.la/2WF7ofZ",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-19T23:28:53",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Beleza"
-},
-{
-"item": "MLB38062594",
-"cod": "R85",
-"nome": "TP-Link Deco X50(2-pack) Roteador Mesh Wifi6 AX3000 Cobre até 420m²",
-"preco": 605.2,
-"de": 949.9,
-"desconto": 36,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_832460-MLA99419181908_112025-AB.jpg",
-"link": "https://meli.la/2xtcsvu",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-19T23:28:30",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Tech e informática"
 }
 ],
-"n_anteriores": 2062
+"n_anteriores": 2064
 }
