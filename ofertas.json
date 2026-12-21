@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-21T02:41:18",
+"atualizado": "2026-12-21T03:02:18",
 "horas": 24,
 "relampago": [
 {
@@ -823,6 +823,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB18596028",
+"cod": "R28",
+"nome": "Câmera de Segurança Inteligente Intelbras iM3 C Branca",
+"preco": 149.92,
+"de": 229.9,
+"desconto": 34,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_798191-MLA99474077760_112025-AB.jpg",
+"link": "https://meli.la/1hEP4yJ",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-21T02:56:52",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Fotos e vídeos"
+},
 {
 "item": "MLB33416906",
 "cod": "R27",
@@ -2285,25 +2304,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Beleza"
-},
-{
-"item": "MLB84721396",
-"cod": "R01",
-"nome": "Monitor LG FHD Gamer & Office com telaIPS 24”, 1ms (MBR), 144Hz nativo, FreeSync, HDR10, sRGB, Modo leitura, Flicker Saf",
-"preco": 521.55,
-"de": 1399.0,
-"desconto": 62,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_750767-MLA120880534596_112026-AB.jpg",
-"link": "https://meli.la/1k9m83o",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T02:58:24",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Gamers"
 }
 ],
 "n_anteriores": 2071
