@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-21T00:21:53",
+"atualizado": "2026-12-21T00:41:44",
 "horas": 24,
 "relampago": [
 {
@@ -823,6 +823,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB63346342",
+"cod": "R19",
+"nome": "Carrinho Rolimã Car Drift Infantil Volante Gira 360° Triciclo Com Roda Led Colorido JustFun Brinquedos Cor Vermelho",
+"preco": 229.91,
+"de": 329.9,
+"desconto": 30,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_635110-MLA120234121349_102026-AB.jpg",
+"link": "https://meli.la/1QpzMpT",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-21T00:36:46",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Infantil"
+},
 {
 "item": "MLB58590205",
 "cod": "R18",
@@ -2285,26 +2304,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Acessórios para celular"
-},
-{
-"item": "MLB74085271",
-"cod": "R91",
-"nome": "Kit 3 Body Splash Masculino Vibration + Blunn + Infalível Fero By Primacial Body Man",
-"preco": 97.75,
-"de": 210.0,
-"desconto": 53,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_891665-MLA117257985142_102026-AB.jpg",
-"link": "https://meli.la/1Dskpk7",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T00:37:39",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Beleza"
 }
 ],
-"n_anteriores": 2067
+"n_anteriores": 2068
 }
