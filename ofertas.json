@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-21T20:08:53",
+"atualizado": "2026-12-21T20:36:54",
 "horas": 24,
 "relampago": [
 {
@@ -766,6 +766,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB3970370255",
+"cod": "R08",
+"nome": "Opk Relógio Masculino Quartz Original Em Aço Inoxidável 6026",
+"preco": 78.99,
+"de": 225.72,
+"desconto": 65,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_780833-MLB98911551623_112025-AB-opk-relogio-masculino-quartz-original-em-aco-inoxidavel-6026.jpg",
+"link": "https://meli.la/1ygYQkN",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-21T20:27:16",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Relógios"
+},
 {
 "item": "MLB7143036284",
 "cod": "R07",
@@ -2133,26 +2152,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB18725310",
-"cod": "R88",
-"nome": "Creatina Soldiers Nutrition em pó Sem sabor x 1kg",
-"preco": 68.9,
-"de": 99.9,
-"desconto": 31,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_688379-MLB118205018580_102026-AB.jpg",
-"link": "https://meli.la/2JNqNRy",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T20:28:54",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Saúde e bem-estar"
 }
 ],
-"n_anteriores": 2111
+"n_anteriores": 2112
 }
