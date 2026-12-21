@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-21T00:41:44",
+"atualizado": "2026-12-21T01:02:04",
 "horas": 24,
 "relampago": [
 {
@@ -823,6 +823,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB78851940",
+"cod": "R20",
+"nome": "Smart TV AOC, 50\", 4K UHD, 50U7066/78G, com Roku TV, HDR10 e Comando de Voz",
+"preco": 1943.0,
+"de": 2599.0,
+"desconto": 25,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_817676-MLA115644044060_092026-AB.jpg",
+"link": "https://meli.la/2iRDqnV",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-21T00:58:58",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "TVs e Vídeo"
+},
 {
 "item": "MLB63346342",
 "cod": "R19",
@@ -2285,26 +2304,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB24099360",
-"cod": "R92",
-"nome": "Carregador Portátil 20000mAh Bahrein Power Bank Universal Power Bank Carga Rápida Com Display Bahrein Compatível Com Tod",
-"preco": 69.9,
-"de": 108.9,
-"desconto": 35,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_653528-MLA105019441520_012026-AB.jpg",
-"link": "https://meli.la/2zomAL5",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T00:58:52",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Acessórios para celular"
 }
 ],
-"n_anteriores": 2068
+"n_anteriores": 2069
 }
