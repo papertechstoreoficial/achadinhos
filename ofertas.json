@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-21T06:56:53",
+"atualizado": "2026-12-21T07:16:36",
 "horas": 24,
 "relampago": [
+{
+"item": "40167232289",
+"cod": "R36",
+"nome": "ORUSS Luxo Aço Inoxidável À Prova D'água Data Moda Luminosa Relógio De Pulso De Quartzo Suíço Prateado SG SZ 7012",
+"preco": 48.89,
+"de": 150.0,
+"desconto": 67,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/cn-11134207-820l4-mstlmocc3xfkb8",
+"link": "https://s.shopee.com.br/4B2SiNhU7I",
+"nota": 4.8,
+"vendas": 123,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-21T07:12:53",
+"loja": null,
+"status": "ativa",
+"cat": "Relógios"
+},
 {
 "item": "29026568803",
 "cod": "R34",
@@ -818,30 +837,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Cama mesa e banho"
-},
-{
-"item": "58258650755",
-"cod": "R08",
-"nome": "Toldo de Barraca de Praia Portátil e Instantânea Proteção UV e Design Inovador",
-"preco": 94.52,
-"de": 249.0,
-"desconto": 62,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820lu-mmwo637y7o5g09",
-"link": "https://s.shopee.com.br/3LTK6uxH6Z",
-"nota": 4.9,
-"vendas": 126,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T06:57:42",
-"loja": null,
-"status": "ativa",
-"cat": "Esporte"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB79105879",
+"cod": "R35",
+"nome": "Parafusadeira Furadeira De Impacto 12V Sem Fio Epsilon EPS-8579 com Bateria Carregador",
+"preco": 58.0,
+"de": 149.9,
+"desconto": 61,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_890835-MLA118391945759_092026-AB.jpg",
+"link": "https://meli.la/2L9RaQX",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-21T07:11:47",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Acessórios para celular"
+},
 {
 "item": "MLB80789642",
 "cod": "R33",
