@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-21T12:13:19",
+"atualizado": "2026-12-21T12:33:12",
 "horas": 24,
 "relampago": [
 {
@@ -880,6 +880,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB6106525114",
+"cod": "R73",
+"nome": "Kit 2 Ventiladores 70cm Bivolt Industrial 3 Pás 270w Goar 70 Cm Preto 127/220v 3",
+"preco": 926.74,
+"de": 1598.0,
+"desconto": 42,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_733033-MLB113566463497_062026-AB.jpg",
+"link": "https://meli.la/1Nv15Kg",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-21T12:27:42",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Casa e decoração"
+},
 {
 "item": "MLB21571991",
 "cod": "R72",
@@ -2418,26 +2437,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Fones e áudio"
-},
-{
-"item": "MLB25748650",
-"cod": "R38",
-"nome": "Caixa de Som Philco PCX6700 Amplificada 650W Ex Bass",
-"preco": 517.99,
-"de": 899.0,
-"desconto": 42,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_977921-MLA96972461760_112025-AB.jpg",
-"link": "https://meli.la/2rsf4Yx",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T12:28:13",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Fones e áudio"
 }
 ],
-"n_anteriores": 2084
+"n_anteriores": 2085
 }
