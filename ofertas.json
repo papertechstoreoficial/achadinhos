@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-21T16:51:19",
+"atualizado": "2026-12-21T17:16:57",
 "horas": 24,
 "relampago": [
 {
@@ -842,6 +842,44 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB5295729524",
+"cod": "R97",
+"nome": "Jogo De Panelas 8 Peças Teflon Antiaderente C Tampa De Vidro",
+"preco": 131.89,
+"de": 229.0,
+"desconto": 42,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_986126-MLB120995121168_112026-AB-jogo-de-panelas-8-pecas-teflon-antiaderente-c-tampa-de-vidro.jpg",
+"link": "https://meli.la/2nq1n38",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-21T17:09:09",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
+{
+"item": "20846672583",
+"cod": "R96",
+"nome": "Clareador de Virilha e Axila Creme Clareador Partes Intimas - Clear Beauty Original",
+"preco": 28.99,
+"de": 120.79,
+"desconto": 76,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-820m4-mt40kup546py86",
+"link": "https://s.shopee.com.br/8Ks2Ks42oA",
+"nota": 4.8,
+"vendas": 17446,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-21T17:07:56",
+"loja": null,
+"status": "ativa",
+"cat": "Beleza"
+},
 {
 "item": "MLB23974519",
 "cod": "R95",
@@ -2304,25 +2342,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Infantil"
-},
-{
-"item": "MLB47535705",
-"cod": "R67",
-"nome": "Câmera Inteligente IM7+3MP de Resolução Intelbras",
-"preco": 311.92,
-"de": 449.9,
-"desconto": 30,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_892568-MLA99939109103_112025-AB.jpg",
-"link": "https://meli.la/2hZ8MdZ",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T16:56:58",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Fotos e vídeos"
 }
 ],
 "n_anteriores": 2097
