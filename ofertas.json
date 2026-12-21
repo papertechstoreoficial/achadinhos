@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-21T13:22:14",
+"atualizado": "2026-12-21T13:44:11",
 "horas": 24,
 "relampago": [
 {
@@ -837,49 +837,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "AUTO - Peças e Acessórios"
-},
-{
-"item": "50362394762",
-"cod": "R46",
-"nome": "Brastoy Escavadeira de Controle Remoto, Caçamba Metálica 2.4Ghz, 11 Funções, Brinquedo RC",
-"preco": 161.99,
-"de": 499.0,
-"desconto": 68,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820ly-mpllmrdrg6irfd",
-"link": "https://s.shopee.com.br/6L6w7ukEA8",
-"nota": 4.9,
-"vendas": 644,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T13:37:55",
-"loja": null,
-"status": "ativa",
-"cat": "Infantil"
-},
-{
-"item": "23598220274",
-"cod": "R45",
-"nome": "Teclado Gamer/ Escritório Com Fio RGB LED Iluminado Com 68 Teclados Mecânicos",
-"preco": 84.44,
-"de": 300.0,
-"desconto": 72,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcmbazbekcn5d9",
-"link": "https://s.shopee.com.br/2VuDYnREqe",
-"nota": 4.8,
-"vendas": 332,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T13:36:53",
-"loja": null,
-"status": "ativa",
-"cat": "Gamers"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB54067306",
+"cod": "R79",
+"nome": "Robô Aspirador Positivo PRA90 3 em 1 Varre Aspira Passa Pano Wi-Fi Alexa Google - 600Pa - Bateria 2600mAh até 70 Min - S",
+"preco": 280.8,
+"de": 934.29,
+"desconto": 69,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_908675-MLA122564004921_112026-AB.jpg",
+"link": "https://meli.la/1M4pYKg",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-21T13:39:00",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Tech e informática"
+},
 {
 "item": "MLB5159817994",
 "cod": "R78",
@@ -2380,45 +2361,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Casa e decoração"
-},
-{
-"item": "MLB21394493",
-"cod": "R48",
-"nome": "Fritadeira Air Fry Oven Bfr2100p 12 Litros 1800w Britânia Cor Preto",
-"preco": 399.0,
-"de": 829.9,
-"desconto": 51,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_908102-MLA123053529487_122026-AB.jpg",
-"link": "https://meli.la/1HRY6XJ",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T13:39:27",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Cozinha"
-},
-{
-"item": "MLB52595880",
-"cod": "R47",
-"nome": "Piscina Estrutural Circular Premium 4.678 Litros Completa Bomba 110v Bestway 561SR Cinza-escuro",
-"preco": 939.0,
-"de": 2090.0,
-"desconto": 55,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_756722-MLA118208363458_102026-AB.jpg",
-"link": "https://meli.la/1tfvTjj",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T13:39:01",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 2087
+"n_anteriores": 2090
 }
