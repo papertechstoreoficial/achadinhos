@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-21T17:16:57",
+"atualizado": "2026-12-21T17:44:46",
 "horas": 24,
 "relampago": [
 {
@@ -818,30 +818,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "AUTO - Peças e Acessórios"
-},
-{
-"item": "23392857359",
-"cod": "R68",
-"nome": "Kit 3 Blusas Moletom Canguru Com Capuz Liso Frio Unissex Masculino e Feminino Com bolso Algodão",
-"preco": 120.93,
-"de": 299.9,
-"desconto": 60,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820l8-mmvr2cvul4hw8f",
-"link": "https://s.shopee.com.br/2Lanbc0wou",
-"nota": 4.8,
-"vendas": 56,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T17:17:03",
-"loja": null,
-"status": "ativa",
-"cat": "Moda"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB25554105",
+"cod": "R98",
+"nome": "Ventilador Mallory Coluna Éolo 40cm Cor Da Estrutura Preto Cor Das Pás grafite Diâmetro 40 Cm 6 pás",
+"preco": 184.8,
+"de": 311.96,
+"desconto": 40,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_738001-MLU77320034749_062024-AB.jpg",
+"link": "https://meli.la/24eAMwU",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-21T17:33:57",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Casa e decoração"
+},
 {
 "item": "MLB5295729524",
 "cod": "R97",
@@ -2304,45 +2304,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Celulares"
-},
-{
-"item": "MLB6498878024",
-"cod": "R70",
-"nome": "Lava Roupas Omo Sabão Liquido Lavagem Perfeita 7l",
-"preco": 77.59,
-"de": 110.0,
-"desconto": 29,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_617347-MLA100591147012_122025-AB.jpg",
-"link": "https://meli.la/11ChBvP",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T17:37:23",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
-},
-{
-"item": "MLB69621594",
-"cod": "R69",
-"nome": "Fralda Pants Ajuste Total Tamanho G 90 Unidades Pampers",
-"preco": 99.9,
-"de": 144.7,
-"desconto": 30,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_645177-MLA110685776176_052026-AB.jpg",
-"link": "https://meli.la/2e7jvRA",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T17:19:18",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Infantil"
 }
 ],
-"n_anteriores": 2097
+"n_anteriores": 2100
 }
