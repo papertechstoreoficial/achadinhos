@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-21T02:22:15",
+"atualizado": "2026-12-21T02:41:18",
 "horas": 24,
 "relampago": [
 {
@@ -823,6 +823,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB33416906",
+"cod": "R27",
+"nome": "Revlon Uniq One Tratamento 10 Em 1 Leave In 150ml - Selo",
+"preco": 59.06,
+"de": 127.09,
+"desconto": 53,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_828955-MLU75239497013_032024-AB.jpg",
+"link": "https://meli.la/2V3sXPR",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-21T02:36:44",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB74143308",
 "cod": "R26",
@@ -2285,25 +2304,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Gamers"
-},
-{
-"item": "MLB44212011",
-"cod": "R99",
-"nome": "Escova Elétrica de Limpeza DeckCasa JY-6010 3000mAh 137 cm",
-"preco": 59.99,
-"de": 77.99,
-"desconto": 23,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_824959-MLA99446279174_112025-AB.jpg",
-"link": "https://meli.la/2YZ7Af6",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T02:36:44",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Casa e decoração"
 }
 ],
 "n_anteriores": 2071
