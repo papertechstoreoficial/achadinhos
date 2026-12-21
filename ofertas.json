@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-21T17:44:46",
+"atualizado": "2026-12-21T18:15:16",
 "horas": 24,
 "relampago": [
 {
@@ -823,6 +823,44 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB37950056",
+"cod": "R01",
+"nome": "Air Fryer Dako 5 Litros Inox Digital 1700W Painel Touch 8 Funções e Cesto Antiaderente",
+"preco": 232.62,
+"de": 599.0,
+"desconto": 61,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_732957-MLA99645361406_122025-AB.jpg",
+"link": "https://meli.la/2AVvbxv",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-21T18:08:33",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
+{
+"item": "MLB16133534",
+"cod": "R99",
+"nome": "Gin Tanqueray London Dry - 750ml",
+"preco": 80.97,
+"de": 131.9,
+"desconto": 38,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_839427-MLA122304453111_112026-AB.jpg",
+"link": "https://meli.la/2Lvgjnv",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-21T17:46:52",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB25554105",
 "cod": "R98",
@@ -2285,25 +2323,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Casa e decoração"
-},
-{
-"item": "MLB75638683",
-"cod": "R71",
-"nome": "Smartphone Samsung Galaxy A27 5G 128GB 6GB, Super Amoled 6.7'', Câmera Tripla 50MP Selfie 12MP, 5000 mAh, Ip64, NFC, Dua",
-"preco": 1263.0,
-"de": 2855.0,
-"desconto": 55,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_980851-MLA114915974381_072026-AB.jpg",
-"link": "https://meli.la/2E1yqqV",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T17:57:01",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
 }
 ],
 "n_anteriores": 2100
