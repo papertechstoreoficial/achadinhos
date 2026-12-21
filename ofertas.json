@@ -1,7 +1,45 @@
 {
-"atualizado": "2026-12-21T16:28:44",
+"atualizado": "2026-12-21T16:51:19",
 "horas": 24,
 "relampago": [
+{
+"item": "58203182183",
+"cod": "R94",
+"nome": "Escova De Limpeza 9 Em 1 Elétrica Giratória Com Cabo Alongador",
+"preco": 69.89,
+"de": 149.0,
+"desconto": 53,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjfand6mul1de6",
+"link": "https://s.shopee.com.br/3g6CkdIwF0",
+"nota": 4.8,
+"vendas": 1687,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-21T16:43:28",
+"loja": null,
+"status": "ativa",
+"cat": "Casa e decoração"
+},
+{
+"item": "58052403316",
+"cod": "R93",
+"nome": "Kit 3 Sutiã Amamentação Plus Size Gestante Alça Larga 48-54",
+"preco": 69.8,
+"de": 149.9,
+"desconto": 53,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkvc6o9igr9f99",
+"link": "https://s.shopee.com.br/gSbB3aiZ7",
+"nota": 4.9,
+"vendas": 1109,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-21T16:42:34",
+"loja": null,
+"status": "ativa",
+"cat": "Moda"
+},
 {
 "item": "51555745505",
 "cod": "R88",
@@ -804,6 +842,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB23974519",
+"cod": "R95",
+"nome": "Ventilador De Coluna Mallory Chronos Preto E Dourado 40cm 127 Volts",
+"preco": 221.15,
+"de": 392.04,
+"desconto": 43,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_734291-MLA114796752027_072026-AB.jpg",
+"link": "https://meli.la/2nq1n38",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-21T16:45:50",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Casa e decoração"
+},
 {
 "item": "MLB51435621",
 "cod": "R92",
@@ -2266,26 +2323,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Fotos e vídeos"
-},
-{
-"item": "MLB2065140343",
-"cod": "R66",
-"nome": "Roçadeira Aparador De Grama Cortador De Mato Profissional",
-"preco": 389.35,
-"de": 599.0,
-"desconto": 35,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_650190-MLB122132303320_122026-AB.jpg",
-"link": "https://meli.la/1y2vYKX",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T16:41:53",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Beleza"
 }
 ],
-"n_anteriores": 2098
+"n_anteriores": 2097
 }
