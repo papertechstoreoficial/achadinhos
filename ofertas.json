@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-21T16:01:08",
+"atualizado": "2026-12-21T16:28:44",
 "horas": 24,
 "relampago": [
 {
@@ -799,49 +799,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "22694831235",
-"cod": "R64",
-"nome": "Vestido Longo Feminino Elastec Com Alça Em Crepe",
-"preco": 36.99,
-"de": 100.0,
-"desconto": 63,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk0x0z2kclj650",
-"link": "https://s.shopee.com.br/8poHHovGG0",
-"nota": 4.2,
-"vendas": 906,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T16:22:37",
-"loja": null,
-"status": "ativa",
-"cat": "Moda"
-},
-{
-"item": "58212664022",
-"cod": "R63",
-"nome": "Máquina de Cortar Cabelo Profissional HWN-LT909 Recarregável com Pentes USB-C Visor LED",
-"preco": 34.99,
-"de": 120.0,
-"desconto": 71,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820li-mpkmbtv9s00309",
-"link": "https://s.shopee.com.br/6AnW6rgE7Y",
-"nota": 4.8,
-"vendas": 1134,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T16:21:51",
-"loja": null,
-"status": "ativa",
-"cat": "Achados"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB51435621",
+"cod": "R92",
+"nome": "Monitor Gamer Samsung Essential S3, 24\" FHD, 120 Hz, HDMI, Preto",
+"preco": 507.3,
+"de": 899.0,
+"desconto": 43,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_652104-MLA96195278152_102025-AB.jpg",
+"link": "https://meli.la/2S2Wbmo",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-21T16:18:22",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Gamers"
+},
 {
 "item": "MLB85134431",
 "cod": "R91",
@@ -2304,45 +2285,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Beleza"
-},
-{
-"item": "MLB75024289",
-"cod": "R65",
-"nome": "Ar Condicionado Split TCL BrezeeIn AI Branco Wi-Fi",
-"preco": 2259.0,
-"de": 3566.0,
-"desconto": 36,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_992017-MLA113004602448_072026-AB.jpg",
-"link": "https://meli.la/1y2vYKX",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T16:24:54",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Tech e informática"
-},
-{
-"item": "MLB6192638676",
-"cod": "R62",
-"nome": "Câmera Segurança Externa Lente Dupla Wifi Yoosee Prova Dágua Preto",
-"preco": 121.2,
-"de": 199.0,
-"desconto": 39,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_989843-MLB118886438376_112026-AB.jpg",
-"link": "https://meli.la/1eYcedT",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T16:03:53",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Fotos e vídeos"
 }
 ],
-"n_anteriores": 2095
+"n_anteriores": 2098
 }
