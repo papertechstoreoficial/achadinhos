@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-21T00:02:14",
+"atualizado": "2026-12-21T00:21:53",
 "horas": 24,
 "relampago": [
+{
+"item": "51202412525",
+"cod": "R17",
+"nome": "Kemei T402 Barbeadores De Folha De Barbeiro Profissional Para Homens , À Prova D'água , Elétrico , Alternativo , Cabeça",
+"preco": 137.28,
+"de": 300.0,
+"desconto": 54,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/cn-11134207-820l4-mtufdy8on1my52",
+"link": "https://s.shopee.com.br/3B9v3yjWnj",
+"nota": 4.9,
+"vendas": 142,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-21T00:16:56",
+"loja": null,
+"status": "ativa",
+"cat": "Beleza"
+},
 {
 "item": "52758391768",
 "cod": "R11",
@@ -799,30 +818,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Infantil"
-},
-{
-"item": "58212573737",
-"cod": "R89",
-"nome": "Tapete Higiênico Cães Carvão Bambu Ativado Aroma Lavanda 30 Unidades Absorvente Anti Odor Tamanho 60x60cm / 80x60cm",
-"preco": 59.9,
-"de": 150.0,
-"desconto": 60,
-"origem": "relampago",
-"img": "https://down-br.img.susercontent.com/file/id-11134258-81ztc-me3yjy0bgg02c5",
-"link": "https://s.shopee.com.br/60U4qHqiYf",
-"nota": 4.9,
-"vendas": 2541,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T00:16:48",
-"loja": null,
-"status": "ativa",
-"cat": "Pet"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB58590205",
+"cod": "R18",
+"nome": "Smartphone Motorola Edge 60 Neo 5g - 512gb 12gb Ram + 12gb Ram Boost, 50mp Sony Camera Moto Ai E Tela 1.5k Super Hd - Ci",
+"preco": 2249.0,
+"de": 3999.0,
+"desconto": 43,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_865556-MLA100068634689_122025-AB.jpg",
+"link": "https://meli.la/2ZJi5z1",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-21T00:17:13",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Celulares"
+},
 {
 "item": "MLB4230524973",
 "cod": "R15",
@@ -2285,26 +2304,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Beleza"
-},
-{
-"item": "MLB43444252",
-"cod": "R90",
-"nome": "Principia Kit Primeira Rotina C/ Gl-02 + Ah-2 + Ps-01 Fps60",
-"preco": 85.0,
-"de": 162.0,
-"desconto": 47,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_805750-MLA101175903019_122025-AB.jpg",
-"link": "https://meli.la/1n1hKps",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T00:17:05",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 2066
+"n_anteriores": 2067
 }
