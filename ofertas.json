@@ -1,7 +1,45 @@
 {
-"atualizado": "2026-12-21T06:15:30",
+"atualizado": "2026-12-21T06:37:10",
 "horas": 24,
 "relampago": [
+{
+"item": "22797545994",
+"cod": "R32",
+"nome": "Calça Legging Flare Flanelada Leg Boca De Sino Bailarina Grossa Zero Transparência",
+"preco": 34.9,
+"de": 109.99,
+"desconto": 68,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-7r98o-lvkg3crkndkfcc",
+"link": "https://s.shopee.com.br/9KkYp7Mya0",
+"nota": 4.7,
+"vendas": 1932,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-21T06:32:43",
+"loja": null,
+"status": "ativa",
+"cat": "Moda"
+},
+{
+"item": "58208874836",
+"cod": "R31",
+"nome": "Cadeira de Escritório Ergonômica Com Apoio Lombar e Apoio de Cabeça Cinza com estofado de mesh",
+"preco": 388.55,
+"de": 1200.0,
+"desconto": 68,
+"origem": "relampago",
+"img": "https://down-br.img.susercontent.com/file/id-11134258-81ztc-me3yjy0bgg02c5",
+"link": "https://s.shopee.com.br/3VmlsLFSYP",
+"nota": 4.9,
+"vendas": 343,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-21T06:31:58",
+"loja": null,
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "26184366541",
 "cod": "R30",
@@ -815,25 +853,6 @@
 "frete_gratis": false,
 "cupom": false,
 "quando": "2026-12-20T06:37:52",
-"loja": null,
-"status": "ativa",
-"cat": "Achados"
-},
-{
-"item": "58218879284",
-"cod": "R03",
-"nome": "Colchão Inflável Queen Size Com Bomba Inflável De Bateria De Lítio 200*150*22cm Com Encosto Removível Para Proteção",
-"preco": 284.05,
-"de": 1999.0,
-"desconto": 86,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820lm-mtq8yd9lnh8jb5",
-"link": "https://s.shopee.com.br/2LamsSRfk6",
-"nota": 4.9,
-"vendas": 197,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T06:19:32",
 "loja": null,
 "status": "ativa",
 "cat": "Achados"
@@ -2304,26 +2323,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB80521737",
-"cod": "R04",
-"nome": "Clash Extreme Desodorante Colônia 100Ml",
-"preco": 119.98,
-"de": 329.99,
-"desconto": 63,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_920885-MLA124125272983_122026-AB.jpg",
-"link": "https://meli.la/2cBcyY6",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T06:37:06",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Beleza"
 }
 ],
-"n_anteriores": 2071
+"n_anteriores": 2072
 }
