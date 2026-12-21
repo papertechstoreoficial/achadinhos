@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-21T07:16:36",
+"atualizado": "2026-12-21T07:36:29",
 "horas": 24,
 "relampago": [
 {
@@ -818,30 +818,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "58258650574",
-"cod": "R10",
-"nome": "Barraca Tenda Proteção Solar Praia Acampamento Uv Portátil Tem cortina de porta e bolsa portátil",
-"preco": 94.52,
-"de": 239.0,
-"desconto": 60,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820l6-mmwnmmoybrwi8a",
-"link": "https://s.shopee.com.br/5qAf6txMJ2",
-"nota": 5.0,
-"vendas": 156,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T07:17:55",
-"loja": null,
-"status": "ativa",
-"cat": "Cama mesa e banho"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB38650498",
+"cod": "R37",
+"nome": "Caixa de Som Boombox Plus AIWA BBS-01-BG 200W Bluetooth 30H IP66 USB Cinza",
+"preco": 1224.0,
+"de": 2999.0,
+"desconto": 59,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_856396-MLA99996841071_112025-AB.jpg",
+"link": "https://meli.la/2sxKa2W",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-21T07:33:48",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Fones e áudio"
+},
 {
 "item": "MLB79105879",
 "cod": "R35",
@@ -2304,26 +2304,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB6087974",
-"cod": "R09",
-"nome": "Proteína Max Titanium Whey Pro Concentrado Em Pó Sabor Baunilha X 1kg",
-"preco": 77.33,
-"de": 179.84,
-"desconto": 57,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_960337-MLA111724818522_062026-AB.jpg",
-"link": "https://meli.la/2cPTAAj",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T07:17:15",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Saúde e bem-estar"
 }
 ],
-"n_anteriores": 2074
+"n_anteriores": 2075
 }
