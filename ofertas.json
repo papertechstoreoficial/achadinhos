@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-21T09:08:17",
+"atualizado": "2026-12-21T09:25:16",
 "horas": 24,
 "relampago": [
 {
@@ -823,6 +823,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB21961481",
+"cod": "R49",
+"nome": "Ômega 3 Omegafor Plus 240 Cápsulas Óleo de peixe - Vitafor",
+"preco": 218.35,
+"de": 416.0,
+"desconto": 47,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_833529-MLA99522251584_122025-AB.jpg",
+"link": "https://meli.la/1WmEwui",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-21T09:24:27",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB55762063",
 "cod": "R48",
@@ -2304,25 +2323,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB19506691",
-"cod": "R21",
-"nome": "Creatina Dark Lab Premium Pure em pó Sem sabor x 300g",
-"preco": 39.9,
-"de": 78.9,
-"desconto": 49,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_830138-MLA116668021755_082026-AB.jpg",
-"link": "https://meli.la/1RANroS",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T09:17:22",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Saúde e bem-estar"
 }
 ],
 "n_anteriores": 2079
