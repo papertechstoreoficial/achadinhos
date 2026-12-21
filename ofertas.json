@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-21T01:15:20",
+"atualizado": "2026-12-21T01:20:03",
 "horas": 24,
 "relampago": [
 {
@@ -818,25 +818,6 @@
 "loja": null,
 "status": "ativa",
 "cat": "Pet"
-},
-{
-"item": "23098678815",
-"cod": "R93",
-"nome": "Berço Portátil Moisés Co-bed com Balanço Mosquiteiro e Cesto 0-3 Anos Altura Ajustável",
-"preco": 470.72,
-"de": 1600.0,
-"desconto": 71,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820lj-mwsfmqdr2800ee",
-"link": "https://s.shopee.com.br/50bXiZANZC",
-"nota": 4.9,
-"vendas": 557,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T01:16:47",
-"loja": null,
-"status": "ativa",
-"cat": "Infantil"
 }
 ],
 "cupom": [],
@@ -2323,26 +2304,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB63279922",
-"cod": "R94",
-"nome": "Fechadura Digital De Sobrepor Fr 101 V Preta Intelbras",
-"preco": 217.6,
-"de": 309.9,
-"desconto": 29,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_916058-MLA109588424588_042026-AB.jpg",
-"link": "https://meli.la/1uQYpd9",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T01:17:04",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 2068
+"n_anteriores": 2070
 }
