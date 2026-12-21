@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-21T10:33:59",
+"atualizado": "2026-12-21T10:51:36",
 "horas": 24,
 "relampago": [
 {
@@ -842,6 +842,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB50616298",
+"cod": "R61",
+"nome": "Tenda Gazebo Barraca Sanfonado Articulado Dobrável 3x3 Metros Marqs Home Standard Azul Proteção UV Impermeável Camping P",
+"preco": 367.0,
+"de": 488.31,
+"desconto": 24,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_809773-MLA122244988926_122026-AB.jpg",
+"link": "https://meli.la/19jLPW9",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-21T10:46:50",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Esporte"
+},
 {
 "item": "MLB49848921",
 "cod": "R60",
@@ -2323,26 +2342,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB14594010",
-"cod": "R31",
-"nome": "Panela De Arroz Fast Rice 5 Premium Mondial NPE-08-5X",
-"preco": 138.33,
-"de": 244.9,
-"desconto": 43,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_980379-MLA100008293867_122025-AB.jpg",
-"link": "https://meli.la/19CQ1hr",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T10:47:18",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Cozinha"
 }
 ],
-"n_anteriores": 2084
+"n_anteriores": 2085
 }
