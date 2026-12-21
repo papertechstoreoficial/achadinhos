@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-21T11:16:32",
+"atualizado": "2026-12-21T11:33:59",
 "horas": 24,
 "relampago": [
 {
@@ -837,49 +837,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Esporte"
-},
-{
-"item": "58254110507",
-"cod": "R34",
-"nome": "Base Líquida Cushion Corretivo Foundation SACE LADY FPS30 Creme Alta Cobertura Aplicação Fácil",
-"preco": 76.99,
-"de": 179.0,
-"desconto": 57,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820m6-mwfdflnkndhcec",
-"link": "https://s.shopee.com.br/8Ks0MdlM9a",
-"nota": 4.9,
-"vendas": 2175,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T11:27:36",
-"loja": null,
-"status": "ativa",
-"cat": "Beleza"
-},
-{
-"item": "26294814644",
-"cod": "R33",
-"nome": "LD39 Adaptador HDMI 2 Em 1 4K USB-C/Micro Para Dispositivo Android HIFI Estéreo",
-"preco": 69.98,
-"de": 145.79,
-"desconto": 52,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/cn-11134207-820l4-mov8ku9mom4i1c",
-"link": "https://s.shopee.com.br/1LiG1idseO",
-"nota": 4.8,
-"vendas": 79,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T11:26:50",
-"loja": null,
-"status": "ativa",
-"cat": "Tech e informática"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB12630467",
+"cod": "R67",
+"nome": "Ômega 3 Vitafor EPA DHA 120 Cápsulas Suplemento Alimentar",
+"preco": 84.57,
+"de": 168.0,
+"desconto": 49,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_707848-MLA123079157109_122026-AB.jpg",
+"link": "https://meli.la/1Zt6FpL",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-21T11:31:52",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Saúde e bem-estar"
+},
 {
 "item": "MLB24028629",
 "cod": "R66",
@@ -2399,26 +2380,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB80138673",
-"cod": "R35",
-"nome": "Chave De Impacto Brushless 780nm 21v 2 Bateria",
-"preco": 209.99,
-"de": 699.0,
-"desconto": 69,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_951253-MLA122173305244_122026-AB.jpg",
-"link": "https://meli.la/1Q8dFPx",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T11:29:55",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 2084
+"n_anteriores": 2086
 }
