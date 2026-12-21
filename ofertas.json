@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-21T01:41:33",
+"atualizado": "2026-12-21T02:01:50",
 "horas": 24,
 "relampago": [
 {
@@ -823,6 +823,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB24229494",
+"cod": "R24",
+"nome": "Filamento Masterprint Petg 3d Cor Preto 1.75mm 1kg Original",
+"preco": 58.11,
+"de": 75.01,
+"desconto": 22,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_888792-MLA110754638047_042026-AB.jpg",
+"link": "https://meli.la/2nVgHVS",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-21T01:56:51",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB3392296475",
 "cod": "R23",
@@ -2285,26 +2304,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Saúde e bem-estar"
-},
-{
-"item": "MLB24273671",
-"cod": "R96",
-"nome": "Vaso Sanitário Monobloco Tubrax VAB0002",
-"preco": 539.6,
-"de": 1014.0,
-"desconto": 46,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_632053-MLA96114658485_102025-AB.jpg",
-"link": "https://meli.la/2mNUoQ4",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T01:56:50",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Casa e decoração"
 }
 ],
-"n_anteriores": 2070
+"n_anteriores": 2071
 }
