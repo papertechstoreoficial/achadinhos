@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-21T07:36:29",
+"atualizado": "2026-12-21T07:41:28",
 "horas": 24,
 "relampago": [
 {
@@ -823,6 +823,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB75732433",
+"cod": "R38",
+"nome": "Escorredor De Louça Inoxidável 2 Andares Drenagem Automática Bandeja Grande 360o Organizador Pia Com Porta Talheres Tige",
+"preco": 78.99,
+"de": 189.99,
+"desconto": 58,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_664647-MLA113791834006_072026-AB.jpg",
+"link": "https://meli.la/1ZMm4Jv",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-21T07:38:01",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "MLB38650498",
 "cod": "R37",
@@ -2285,25 +2304,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "MLB74159344",
-"cod": "R11",
-"nome": "Parafusadeira Com 2 Baterias e Maleta de Acessórios Mackie Sem Fio Recarregável Com Luz De Led Uso Doméstico",
-"preco": 97.0,
-"de": 219.9,
-"desconto": 55,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_610931-MLA121520695252_122026-AB.jpg",
-"link": "https://meli.la/1zSbv5o",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T07:36:46",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
 "n_anteriores": 2075
