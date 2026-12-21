@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-21T02:01:50",
+"atualizado": "2026-12-21T02:22:15",
 "horas": 24,
 "relampago": [
+{
+"item": "58206702592",
+"cod": "R25",
+"nome": "Bebedouro Fonte de água 3 Litro para gatos automático para animais de estimação",
+"preco": 55.99,
+"de": 200.0,
+"desconto": 72,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-820m4-mlokrab6xgjp01",
+"link": "https://s.shopee.com.br/8AYb9OjHIi",
+"nota": 4.9,
+"vendas": 466,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-21T02:16:48",
+"loja": null,
+"status": "ativa",
+"cat": "Pet"
+},
 {
 "item": "53866588654",
 "cod": "R21",
@@ -799,30 +818,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "21897111220",
-"cod": "R97",
-"nome": "Fonte de água para gatos com sensor inteligente 2,6 L automática para animais bebedouros",
-"preco": 142.49,
-"de": 353.98,
-"desconto": 60,
-"origem": "relampago",
-"img": "https://down-br.img.susercontent.com/file/id-11134258-81ztc-me3yjy0bgg02c5",
-"link": "https://s.shopee.com.br/7pvj9usZXC",
-"nota": 5.0,
-"vendas": 666,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T02:17:07",
-"loja": null,
-"status": "ativa",
-"cat": "Pet"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB74143308",
+"cod": "R26",
+"nome": "Smart TV 4K 43\" LG NANO UHD AI NU850 2026 Processador α7 Ger9 HDR10 Xbox Bluetooth Wi-Fi AI Search Google Gemini webOS 2",
+"preco": 1793.0,
+"de": 2999.0,
+"desconto": 40,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_747515-MLA113985099998_072026-AB.jpg",
+"link": "https://meli.la/2qsKW6L",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-21T02:17:26",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "TVs e Vídeo"
+},
 {
 "item": "MLB24229494",
 "cod": "R24",
@@ -2285,25 +2304,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Casa e decoração"
-},
-{
-"item": "MLB19592785",
-"cod": "R98",
-"nome": "Proteína Adaptogen Science Tasty Whey Gourmet em pó Sem sabor x 900g",
-"preco": 193.91,
-"de": 252.0,
-"desconto": 23,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_846951-MLA99472261808_112025-AB.jpg",
-"link": "https://meli.la/1KJqwtK",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T02:17:24",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Saúde e bem-estar"
 }
 ],
 "n_anteriores": 2071
