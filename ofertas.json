@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-22T11:49:32",
+"atualizado": "2026-12-22T12:05:21",
 "horas": 24,
 "relampago": [
+{
+"item": "23193814273",
+"cod": "R52",
+"nome": "Máquina de Diversão Pega Ursinhos Maquininha De Pegar Bichinho Infantil Garra Com fichas",
+"preco": 113.05,
+"de": 250.0,
+"desconto": 55,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7ccbk30o0ui37",
+"link": "https://s.shopee.com.br/AAJhmBKayT",
+"nota": 4.9,
+"vendas": 366,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-22T12:02:37",
+"loja": null,
+"status": "ativa",
+"cat": "Infantil"
+},
 {
 "item": "23398654174",
 "cod": "R48",
@@ -595,6 +614,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB54514525",
+"cod": "R51",
+"nome": "Balança Digital Bioimpedância Profissional smart imc Bluetooth Corporal Aparelho Alta Capacidade aplicativo App para And",
+"preco": 25.19,
+"de": 84.9,
+"desconto": 70,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_919925-MLA121812155216_122026-AB.jpg",
+"link": "https://meli.la/1c9ekrX",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-22T12:01:40",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Saúde e bem-estar"
+},
 {
 "item": "MLB4656834259",
 "cod": "R50",
@@ -1546,5 +1584,5 @@
 "cat": "Moda"
 }
 ],
-"n_anteriores": 2157
+"n_anteriores": 2156
 }
