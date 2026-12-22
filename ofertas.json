@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-22T16:33:05",
+"atualizado": "2026-12-22T16:53:37",
 "horas": 24,
 "relampago": [
 {
@@ -590,49 +590,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Fones e áudio"
-},
-{
-"item": "58203182183",
-"cod": "R94",
-"nome": "Escova De Limpeza 9 Em 1 Elétrica Giratória Com Cabo Alongador",
-"preco": 69.89,
-"de": 149.0,
-"desconto": 53,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjfand6mul1de6",
-"link": "https://s.shopee.com.br/3g6CkdIwF0",
-"nota": 4.8,
-"vendas": 1687,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-21T16:43:28",
-"loja": null,
-"status": "ativa",
-"cat": "Casa e decoração"
-},
-{
-"item": "58052403316",
-"cod": "R93",
-"nome": "Kit 3 Sutiã Amamentação Plus Size Gestante Alça Larga 48-54",
-"preco": 69.8,
-"de": 149.9,
-"desconto": 53,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkvc6o9igr9f99",
-"link": "https://s.shopee.com.br/gSbB3aiZ7",
-"nota": 4.9,
-"vendas": 1109,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-21T16:42:34",
-"loja": null,
-"status": "ativa",
-"cat": "Moda"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB36476927",
+"cod": "R74",
+"nome": "Placa Mãe Asus Tuf Gaming B550m-plus Ddr4 AMD Am4 mATX RGB",
+"preco": 735.91,
+"de": 1351.0,
+"desconto": 45,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_920822-MLA99469912962_112025-AB.jpg",
+"link": "https://meli.la/1ke3rub",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-22T16:47:12",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB5926225874",
 "cod": "R73",
@@ -1506,26 +1487,7 @@
 "loja": null,
 "status": "ativa",
 "cat": "Beleza"
-},
-{
-"item": "MLB23974519",
-"cod": "R95",
-"nome": "Ventilador De Coluna Mallory Chronos Preto E Dourado 40cm 127 Volts",
-"preco": 221.15,
-"de": 392.04,
-"desconto": 43,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_734291-MLA114796752027_072026-AB.jpg",
-"link": "https://meli.la/2nq1n38",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-21T16:45:50",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Casa e decoração"
 }
 ],
-"n_anteriores": 2166
+"n_anteriores": 2168
 }
