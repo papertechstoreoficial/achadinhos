@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-22T17:15:05",
+"atualizado": "2026-12-22T17:22:35",
 "horas": 24,
 "relampago": [
 {
@@ -595,6 +595,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB27918094",
+"cod": "R79",
+"nome": "Kit 2 Pneus Aro 14 Firestone 175/65 R14 82T F-600",
+"preco": 675.92,
+"de": 1164.0,
+"desconto": 41,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_702084-MLA119555850945_102026-AB.jpg",
+"link": "https://meli.la/2EAbDUR",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-22T17:17:50",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "AUTO - Peças e Acessórios"
+},
 {
 "item": "22993348854",
 "cod": "R78",
