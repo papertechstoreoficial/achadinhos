@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-22T20:16:30",
+"atualizado": "2026-12-22T20:51:37",
 "horas": 24,
 "relampago": [
 {
@@ -709,6 +709,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB45816821",
+"cod": "R95",
+"nome": "Ventilador De Teto Inverter Elluz - Ventisol Com Controle Remoto",
+"preco": 268.0,
+"de": 559.0,
+"desconto": 52,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_846317-MLA88059892614_072025-AB.jpg",
+"link": "https://meli.la/2CfphEp",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-22T20:38:22",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Casa e decoração"
+},
 {
 "item": "MLB77251642",
 "cod": "R91",
@@ -1639,25 +1658,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Tech e informática"
-},
-{
-"item": "MLB3970370255",
-"cod": "R08",
-"nome": "Opk Relógio Masculino Quartz Original Em Aço Inoxidável 6026",
-"preco": 78.99,
-"de": 225.72,
-"desconto": 65,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_780833-MLB98911551623_112025-AB-opk-relogio-masculino-quartz-original-em-aco-inoxidavel-6026.jpg",
-"link": "https://meli.la/1ygYQkN",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-21T20:27:16",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Relógios"
 }
 ],
 "n_anteriores": 2172
