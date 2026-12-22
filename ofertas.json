@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-22T19:24:23",
+"atualizado": "2026-12-22T19:51:36",
 "horas": 24,
 "relampago": [
 {
@@ -647,30 +647,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "AUTO - Peças e Acessórios"
-},
-{
-"item": "58209496189",
-"cod": "R06",
-"nome": "DLI Mini Drone M3 com Tela 4,3 Profissional com Resolução 4K Dual Camera Wifi",
-"preco": 197.6,
-"de": 566.32,
-"desconto": 65,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820m9-mnfknv7tnbpd5c",
-"link": "https://s.shopee.com.br/5qAhWziS5q",
-"nota": 4.6,
-"vendas": 137,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-21T19:43:56",
-"loja": null,
-"status": "ativa",
-"cat": "Fotos e vídeos"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB80713504",
+"cod": "R90",
+"nome": "Caixa De Som Bluetooth6.0 Sabala Dr500 Tws 3 Mais Estéreo 46H 500w 81000mah Portátil Boombox karaoke App ipx6 Potente Hi",
+"preco": 2287.0,
+"de": 3999.0,
+"desconto": 42,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_726286-MLA119814720109_102026-AB.jpg",
+"link": "https://meli.la/18b1xtc",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-22T19:37:16",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Fones e áudio"
+},
 {
 "item": "MLB1027172669",
 "cod": "R86",
@@ -1601,26 +1601,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB29187736",
-"cod": "R05",
-"nome": "Lavadora De Alta Pressão Vonder 1400w Lav 1600 Amarelo 127 V",
-"preco": 329.65,
-"de": 616.81,
-"desconto": 46,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_674891-MLA118434008530_102026-AB.jpg",
-"link": "https://meli.la/2627UZX",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-21T19:42:13",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 2171
+"n_anteriores": 2173
 }
