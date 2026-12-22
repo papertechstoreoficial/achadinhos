@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-22T14:42:08",
+"atualizado": "2026-12-22T15:17:33",
 "horas": 24,
 "relampago": [
 {
@@ -595,6 +595,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB51189130",
+"cod": "R66",
+"nome": "Perfume Lattafa Asad Eau de Parfum 100ml Masculino versão Importada",
+"preco": 138.0,
+"de": 238.0,
+"desconto": 42,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_661929-MLA118777056008_102026-AB.jpg",
+"link": "https://meli.la/2Xqnx4X",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-22T15:08:54",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Beleza"
+},
 {
 "item": "MLB37698352",
 "cod": "R65",
@@ -1487,45 +1506,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB55232692",
-"cod": "R86",
-"nome": "Cetaphil Loção Hidratante Corporal e Facial para Pele Sensível, Normal a Seca 1L - Hidratação 48h",
-"preco": 109.9,
-"de": 205.9,
-"desconto": 46,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_800625-MLA118013409895_092026-AB.jpg",
-"link": "https://meli.la/2nuTWQC",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-21T15:06:23",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Beleza"
-},
-{
-"item": "MLB19603205",
-"cod": "R85",
-"nome": "Growth Supplements Creatina Monohidratada 100% Pura Pó 250g",
-"preco": 34.9,
-"de": 64.9,
-"desconto": 46,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_662415-MLA97812910758_112025-AB.jpg",
-"link": "https://meli.la/11JVwZP",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-21T14:43:30",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Saúde e bem-estar"
 }
 ],
-"n_anteriores": 2162
+"n_anteriores": 2164
 }
