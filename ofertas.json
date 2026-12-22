@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-22T11:25:18",
+"atualizado": "2026-12-22T11:49:32",
 "horas": 24,
 "relampago": [
 {
@@ -595,6 +595,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB4656834259",
+"cod": "R50",
+"nome": "Tênis Asics Gel Revelation Original Couro Academia Caminhada",
+"preco": 99.9,
+"de": 333.0,
+"desconto": 70,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_954933-MLB105971535534_022026-AB-tnis-asics-gel-revelation-original-couro-academia-caminhada.jpg",
+"link": "https://meli.la/1v57tNW",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-22T11:41:43",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Moda"
+},
 {
 "item": "MLB2124293289",
 "cod": "R49",
@@ -1525,45 +1544,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "MLB41010745",
-"cod": "R68",
-"nome": "Mega DHA Ômega 3 Ultra Concentrado 120 Cápsula Vitafor",
-"preco": 118.98,
-"de": 236.0,
-"desconto": 49,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_748911-MLA121596460810_122026-AB.jpg",
-"link": "https://meli.la/2EVqvJR",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-21T11:47:34",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
-},
-{
-"item": "MLB12630467",
-"cod": "R67",
-"nome": "Ômega 3 Vitafor EPA DHA 120 Cápsulas Suplemento Alimentar",
-"preco": 84.57,
-"de": 168.0,
-"desconto": 49,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_707848-MLA123079157109_122026-AB.jpg",
-"link": "https://meli.la/1Zt6FpL",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-21T11:31:52",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Saúde e bem-estar"
 }
 ],
-"n_anteriores": 2156
+"n_anteriores": 2157
 }
