@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-22T12:29:26",
+"atualizado": "2026-12-22T12:49:10",
 "horas": 24,
 "relampago": [
 {
@@ -633,6 +633,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB4277171251",
+"cod": "R57",
+"nome": "Cabo Flexivel 2,5mm Rolo Com 100 Metros 750v Fio Unipolar",
+"preco": 53.3,
+"de": 124.9,
+"desconto": 57,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_929160-MLB97631893148_112025-AB-cabo-flexivel-25mm-rolo-com-100-metros-750v-fio-unipolar.jpg",
+"link": "https://meli.la/1sET6Mf",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-22T12:43:43",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB74777148",
 "cod": "R53",
@@ -1544,25 +1563,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB60066510",
-"cod": "R74",
-"nome": "Tablet Android 15 Hancdon Tab Kit Completo Ram 16gb 512gb 11.6'' Hd Tela Apoia Wifi 2,4/4g/5g Dual Sim Bateria 8800mah C",
-"preco": 799.0,
-"de": 2469.0,
-"desconto": 67,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_743325-MLA117071607455_092026-AB.jpg",
-"link": "https://meli.la/27dsNtK",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-21T12:47:48",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Tech e informática"
 }
 ],
 "n_anteriores": 2158
