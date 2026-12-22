@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-22T16:13:44",
+"atualizado": "2026-12-22T16:33:05",
 "horas": 24,
 "relampago": [
 {
@@ -633,6 +633,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB5926225874",
+"cod": "R73",
+"nome": "Bicicleta Aro 26 Freeride X-rew Freios A Disco Coroa Única",
+"preco": 623.48,
+"de": 1199.0,
+"desconto": 48,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_986361-MLB97519769032_112025-AB-bicicleta-aro-26-freeride-x-rew-freios-a-disco-coroa-unica.jpg",
+"link": "https://meli.la/33zAh5S",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-22T16:27:44",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Esporte"
+},
 {
 "item": "MLB78270054",
 "cod": "R70",
@@ -1506,26 +1525,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Casa e decoração"
-},
-{
-"item": "MLB51435621",
-"cod": "R92",
-"nome": "Monitor Gamer Samsung Essential S3, 24\" FHD, 120 Hz, HDMI, Preto",
-"preco": 507.3,
-"de": 899.0,
-"desconto": 43,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_652104-MLA96195278152_102025-AB.jpg",
-"link": "https://meli.la/2S2Wbmo",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-21T16:18:22",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Gamers"
 }
 ],
-"n_anteriores": 2165
+"n_anteriores": 2166
 }
