@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-22T06:17:57",
+"atualizado": "2026-12-22T06:40:41",
 "horas": 24,
 "relampago": [
 {
@@ -647,49 +647,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Tech e informática"
-},
-{
-"item": "22797545994",
-"cod": "R32",
-"nome": "Calça Legging Flare Flanelada Leg Boca De Sino Bailarina Grossa Zero Transparência",
-"preco": 34.9,
-"de": 109.99,
-"desconto": 68,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-7r98o-lvkg3crkndkfcc",
-"link": "https://s.shopee.com.br/9KkYp7Mya0",
-"nota": 4.7,
-"vendas": 1932,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-21T06:32:43",
-"loja": null,
-"status": "ativa",
-"cat": "Moda"
-},
-{
-"item": "58208874836",
-"cod": "R31",
-"nome": "Cadeira de Escritório Ergonômica Com Apoio Lombar e Apoio de Cabeça Cinza com estofado de mesh",
-"preco": 388.55,
-"de": 1200.0,
-"desconto": 68,
-"origem": "relampago",
-"img": "https://down-br.img.susercontent.com/file/id-11134258-81ztc-me3yjy0bgg02c5",
-"link": "https://s.shopee.com.br/3VmlsLFSYP",
-"nota": 4.9,
-"vendas": 343,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-21T06:31:58",
-"loja": null,
-"status": "ativa",
-"cat": "Achados"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB47109375",
+"cod": "R29",
+"nome": "Smartphone Samsung Galaxy A36 5G 128GB 6GB RAM Câmera Tripla de até 50MP Selfie de 12MP IP67 Super AMOLED 6.7'' NFC Recu",
+"preco": 1398.0,
+"de": 2212.0,
+"desconto": 36,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_968548-MLA99944961199_112025-AB.jpg",
+"link": "https://meli.la/1g6Q2ew",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-22T06:32:27",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Celulares"
+},
 {
 "item": "MLB61540022",
 "cod": "R27",
@@ -1831,5 +1812,5 @@
 "cat": "Achados"
 }
 ],
-"n_anteriores": 2136
+"n_anteriores": 2138
 }
