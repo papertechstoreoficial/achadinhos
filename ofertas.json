@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-22T08:19:52",
+"atualizado": "2026-12-22T08:52:15",
 "horas": 24,
 "relampago": [
 {
@@ -690,6 +690,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB59660744",
+"cod": "R40",
+"nome": "Projetor HY320 Hardline Smart TV Android WiFi 6 390 ANSI 1200 Lumens Full HD 1080P Suporte 4K HDMI Bluetooth 85-200 Pole",
+"preco": 205.13,
+"de": 365.99,
+"desconto": 43,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_784663-MLA117801956087_092026-AB.jpg",
+"link": "https://meli.la/25fEphp",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-22T08:36:46",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "TVs e Vídeo"
+},
 {
 "item": "MLB22508964",
 "cod": "R36",
@@ -1715,83 +1734,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Celulares"
-},
-{
-"item": "MLB19310683",
-"cod": "R47",
-"nome": "Micro-ondas Consul 32L Cinza Espelhado 900W Menu Fácil CMS46AR",
-"preco": 569.05,
-"de": 749.0,
-"desconto": 24,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_984550-MLA99477052664_112025-AB.jpg",
-"link": "https://meli.la/2UY7hQu",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-21T08:43:26",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
-},
-{
-"item": "MLB39770074",
-"cod": "R46",
-"nome": "Ventilador De Mesa Vtr410 40 Cm 6 Pás 140w Cadence",
-"preco": 152.0,
-"de": 229.0,
-"desconto": 33,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_794689-MLA99897193271_112025-AB.jpg",
-"link": "https://meli.la/2wghJDW",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-21T08:20:53",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Casa e decoração"
-},
-{
-"item": "MLB18995413",
-"cod": "R45",
-"nome": "Proteína Black Skull Whey 100% HD em pó sabor Chocolate x 900g",
-"preco": 98.99,
-"de": 149.9,
-"desconto": 33,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_908090-MLB123467972053_122026-AB.jpg",
-"link": "https://meli.la/2peY3Y5",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-21T08:20:29",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Saúde e bem-estar"
-},
-{
-"item": "MLB57800344",
-"cod": "R44",
-"nome": "Sanduicheira Inox Multiuso Oster Preto/inox",
-"preco": 124.67,
-"de": 239.9,
-"desconto": 48,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_797276-MLA93762755649_092025-AB.jpg",
-"link": "https://meli.la/1AC7LZf",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-21T08:20:05",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Cozinha"
 }
 ],
-"n_anteriores": 2141
+"n_anteriores": 2144
 }
