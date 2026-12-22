@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-21T23:41:53",
+"atualizado": "2026-12-21T23:55:27",
 "horas": 24,
 "relampago": [
 {
@@ -690,6 +690,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB50722875",
+"cod": "R18",
+"nome": "Suporte Articulado Para Monitor 13 a 32 Pistão a Gás Ajustável Zinnia Nimbo 110 Preto",
+"preco": 99.99,
+"de": 199.0,
+"desconto": 49,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_696266-MLA97205822349_112025-AB.jpg",
+"link": "https://meli.la/1ZRB5Ns",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-21T23:48:55",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Tech e informática"
+},
 {
 "item": "22294171220",
 "cod": "R17",
@@ -1905,25 +1924,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "MLB65072356",
-"cod": "R14",
-"nome": "Ventilador De Mesa Arno Air Force Va46 40cm 6 Pás",
-"preco": 247.99,
-"de": 309.99,
-"desconto": 20,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_846183-MLA120485030619_102026-AB.jpg",
-"link": "https://meli.la/1XAWz2q",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-20T23:42:08",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Casa e decoração"
 }
 ],
 "n_anteriores": 2128
