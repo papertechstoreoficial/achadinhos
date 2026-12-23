@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-23T16:35:06",
+"atualizado": "2026-12-23T16:45:59",
 "horas": 24,
 "relampago": [
 {
@@ -899,6 +899,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB60940335",
+"cod": "R72",
+"nome": "Ômega 3 Epa Dha 240 Cápsulas - Dark Lab",
+"preco": 78.9,
+"de": 249.9,
+"desconto": 68,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_876329-MLA99502619184_112025-AB.jpg",
+"link": "https://meli.la/2eqRa7i",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-23T16:37:41",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB58623212",
 "cod": "R69",
