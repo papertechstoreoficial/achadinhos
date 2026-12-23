@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-23T02:38:44",
+"atualizado": "2026-12-23T02:56:24",
 "horas": 24,
 "relampago": [
 {
@@ -742,44 +742,6 @@
 "loja": null,
 "status": "ativa",
 "cat": "Tech e informática"
-},
-{
-"item": "50251262564",
-"cod": "R26",
-"nome": "para Plastificação - 100 Folhas A4 com Brilho, 65 Micras | Proteção Total",
-"preco": 42.0,
-"de": 105.2,
-"desconto": 60,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/cn-11134207-820l4-mwl8ncejj2tl59",
-"link": "https://s.shopee.com.br/9V40Me1RLS",
-"nota": 4.8,
-"vendas": 399,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-22T02:44:55",
-"loja": null,
-"status": "ativa",
-"cat": "Achados"
-},
-{
-"item": "50956116731",
-"cod": "R25",
-"nome": "Kit 17 peças régua curva francesa transparente, molde para modelagem, costura e desenho",
-"preco": 66.99,
-"de": 178.0,
-"desconto": 62,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/sg-11134201-8262g-mkm6b12oaz2d1e",
-"link": "https://s.shopee.com.br/4B2U0kflYe",
-"nota": 5.0,
-"vendas": 78,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-22T02:43:32",
-"loja": null,
-"status": "ativa",
-"cat": "Achados"
 }
 ],
 "cupom": [],
@@ -1791,26 +1753,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Relógios"
-},
-{
-"item": "MLB63138902",
-"cod": "R24",
-"nome": "Climatizador Portátil Symphony Ventus 7i Branco de 7 Litros",
-"preco": 393.3,
-"de": 697.79,
-"desconto": 43,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_766506-MLA101263098913_122025-AB.jpg",
-"link": "https://meli.la/2U2YEmc",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-22T02:41:46",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 2181
+"n_anteriores": 2184
 }
