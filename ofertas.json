@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-23T11:23:47",
+"atualizado": "2026-12-23T11:52:12",
 "horas": 24,
 "relampago": [
 {
@@ -861,6 +861,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB81504518",
+"cod": "R48",
+"nome": "Smart TV Samsung 50\" Crystal UHD 4K Tizen, Crystal Processor 4K, HDR10+, Bluetooth, Wi-Fi - LH50BEHHVGGXZD",
+"preco": 2429.0,
+"de": 3499.0,
+"desconto": 30,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_953440-MLA121996670122_122026-AB.jpg",
+"link": "https://meli.la/1FXEBB8",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-23T11:43:20",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "TVs e Vídeo"
+},
 {
 "item": "MLB68834252",
 "cod": "R47",
@@ -1829,26 +1848,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Saúde e bem-estar"
-},
-{
-"item": "MLB4656834259",
-"cod": "R50",
-"nome": "Tênis Asics Gel Revelation Original Couro Academia Caminhada",
-"preco": 99.9,
-"de": 333.0,
-"desconto": 70,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_954933-MLB105971535534_022026-AB-tnis-asics-gel-revelation-original-couro-academia-caminhada.jpg",
-"link": "https://meli.la/1v57tNW",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-22T11:41:43",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Moda"
 }
 ],
-"n_anteriores": 2193
+"n_anteriores": 2194
 }
