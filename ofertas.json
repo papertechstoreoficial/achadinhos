@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-23T12:55:37",
+"atualizado": "2026-12-23T13:17:20",
 "horas": 24,
 "relampago": [
 {
@@ -823,6 +823,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB72199856",
+"cod": "R55",
+"nome": "Lixeira Automática Inteligente 14L com Sensor Infravermelho Tampa Automática Sem Toque USB Recarregável Anti Odor",
+"preco": 66.99,
+"de": 257.99,
+"desconto": 74,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_784288-MLA111667925646_062026-AB.jpg",
+"link": "https://meli.la/2ZbmtVU",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-23T13:08:00",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Casa e decoração"
+},
 {
 "item": "MLB51842527",
 "cod": "R52",
