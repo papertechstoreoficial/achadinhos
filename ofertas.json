@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-23T06:20:56",
+"atualizado": "2026-12-23T06:26:32",
 "horas": 24,
 "relampago": [
+{
+"item": "56500720166",
+"cod": "R22",
+"nome": "20 Bebedouro Automático Copinho Copo Bebedor Aves Frangos",
+"preco": 33.99,
+"de": 206.0,
+"desconto": 84,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/sg-11134201-7rdx2-m0le9gkviw3ic5",
+"link": "https://s.shopee.com.br/8Ks4oLeYPB",
+"nota": 4.7,
+"vendas": 56,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-23T06:22:51",
+"loja": null,
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "23299182689",
 "cod": "R12",
