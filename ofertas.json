@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-23T01:18:24",
+"atualizado": "2026-12-23T01:36:12",
 "horas": 24,
 "relampago": [
 {
@@ -785,6 +785,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB65114795",
+"cod": "R17",
+"nome": "Celular Samsung Galaxy A17, 128gb, 4gb Ram - Preto",
+"preco": 920.55,
+"de": 1499.0,
+"desconto": 38,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_868127-MLA118013296557_092026-AB.jpg",
+"link": "https://meli.la/1bAnmmV",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-23T01:32:22",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Celulares"
+},
 {
 "item": "MLB30379969",
 "cod": "R16",
@@ -1755,5 +1774,5 @@
 "cat": "Achados"
 }
 ],
-"n_anteriores": 2183
+"n_anteriores": 2182
 }
