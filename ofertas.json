@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-23T08:46:49",
+"atualizado": "2026-12-23T09:23:29",
 "horas": 24,
 "relampago": [
 {
@@ -785,6 +785,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB52053098",
+"cod": "R37",
+"nome": "Samsung Galaxy Watch8 Smartwatch 40mm BT, Galaxy AI - Grafite",
+"preco": 1034.0,
+"de": 2707.0,
+"desconto": 61,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_783024-MLA110125232386_042026-AB.jpg",
+"link": "https://meli.la/2Shwz9j",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-23T09:05:48",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Relógios"
+},
 {
 "item": "MLB55467027",
 "cod": "R33",
@@ -1791,25 +1810,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB64083531",
-"cod": "R41",
-"nome": "Câmera de Segurança Mercusys MC510 Wi-Fi 2K 3MP Externa",
-"preco": 143.92,
-"de": 239.0,
-"desconto": 39,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_840426-MLA104261970721_012026-AB.jpg",
-"link": "https://meli.la/2hd3UTB",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-22T09:13:33",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Fotos e vídeos"
 }
 ],
 "n_anteriores": 2190
