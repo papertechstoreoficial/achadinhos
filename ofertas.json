@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-23T01:56:26",
+"atualizado": "2026-12-23T02:19:10",
 "horas": 24,
 "relampago": [
 {
@@ -785,6 +785,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB75000133",
+"cod": "R18",
+"nome": "Ventilador de Mesa e Parede Silencioso 180W WAP FLOW TURBO WV01PR 50cm 8 pás",
+"preco": 181.25,
+"de": 294.0,
+"desconto": 38,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_748801-MLA114213700223_072026-AB.jpg",
+"link": "https://meli.la/1sCkNqV",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-23T02:12:10",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Casa e decoração"
+},
 {
 "item": "MLB65114795",
 "cod": "R17",
@@ -1774,5 +1793,5 @@
 "cat": "Achados"
 }
 ],
-"n_anteriores": 2182
+"n_anteriores": 2181
 }
