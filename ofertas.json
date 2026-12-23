@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-23T00:11:59",
+"atualizado": "2026-12-23T00:32:13",
 "horas": 24,
 "relampago": [
 {
@@ -780,49 +780,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "58213102311",
-"cod": "R20",
-"nome": "Barraca Camping Acampamento 4/5 Pessoas Automatica barraca de acampamento",
-"preco": 170.05,
-"de": 599.0,
-"desconto": 72,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820m3-muh7addv18g23e",
-"link": "https://s.shopee.com.br/LplI2lXXE",
-"nota": 4.9,
-"vendas": 217,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-22T00:22:56",
-"loja": null,
-"status": "ativa",
-"cat": "Esporte"
-},
-{
-"item": "58262303008",
-"cod": "R19",
-"nome": "Colchão Inflável Queen Casal com Encosto e Bomba Elétrica Embutida Cama De Campanha Suporta 300kg",
-"preco": 246.05,
-"de": 1399.0,
-"desconto": 82,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820lq-mpc0e4ip48ar48",
-"link": "https://s.shopee.com.br/1gL8sOeQ2f",
-"nota": 4.9,
-"vendas": 136,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-22T00:21:32",
-"loja": null,
-"status": "ativa",
-"cat": "Achados"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB47404276",
+"cod": "R15",
+"nome": "Kit 3 Câmera Ip Wifi Dome Rotativa Icsee Visão Noturna HW",
+"preco": 279.85,
+"de": 495.99,
+"desconto": 43,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_763313-MLA99459112722_112025-AB.jpg",
+"link": "https://meli.la/2EfrquD",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-23T00:27:48",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Fotos e vídeos"
+},
 {
 "item": "MLB77989104",
 "cod": "R14",
@@ -1772,45 +1753,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Infantil"
-},
-{
-"item": "MLB15307381",
-"cod": "R22",
-"nome": "Circulador de Ar Britânia C50 Oscillation 200W Cor Prata 3 Pás",
-"preco": 370.4,
-"de": 699.0,
-"desconto": 47,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_753777-MLA84836068465_052025-AB.jpg",
-"link": "https://meli.la/1VAaiJn",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-22T00:23:25",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
-},
-{
-"item": "MLB74127052",
-"cod": "R21",
-"nome": "Caixa De Som Sabala DR-909200w bluetooth 5.4 39000mah 36H Ipx6 Tws Preto",
-"preco": 1051.0,
-"de": 1999.0,
-"desconto": 47,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_870749-MLA123693957751_122026-AB.jpg",
-"link": "https://meli.la/141qJ8i",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-22T00:23:25",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Fones e áudio"
 }
 ],
-"n_anteriores": 2178
+"n_anteriores": 2182
 }
