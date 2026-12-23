@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-23T08:09:56",
+"atualizado": "2026-12-23T08:37:38",
 "horas": 24,
 "relampago": [
 {
@@ -728,6 +728,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB17331957",
+"cod": "R32",
+"nome": "Whisky Johnnie Walker Red Label 1.0L",
+"preco": 74.2,
+"de": 115.9,
+"desconto": 35,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_968730-MLA114116802461_072026-AB.jpg",
+"link": "https://meli.la/2ifYSCH",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-23T08:25:03",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB38062594",
 "cod": "R28",
@@ -1715,26 +1734,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Fotos e vídeos"
-},
-{
-"item": "MLB59660744",
-"cod": "R40",
-"nome": "Projetor HY320 Hardline Smart TV Android WiFi 6 390 ANSI 1200 Lumens Full HD 1080P Suporte 4K HDMI Bluetooth 85-200 Pole",
-"preco": 205.13,
-"de": 365.99,
-"desconto": 43,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_784663-MLA117801956087_092026-AB.jpg",
-"link": "https://meli.la/25fEphp",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-22T08:36:46",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "TVs e Vídeo"
 }
 ],
-"n_anteriores": 2193
+"n_anteriores": 2194
 }
