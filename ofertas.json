@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-22T21:02:41",
+"atualizado": "2026-12-22T21:24:32",
 "horas": 24,
 "relampago": [
 {
@@ -766,6 +766,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB68213841",
+"cod": "R01",
+"nome": "Celular Samsung Galaxy A57 5G 128GB, 8GB RAM, Câmera 50MP, IP68, Super AMOLED 6.7\", Recursos AI - Lilás",
+"preco": 1998.0,
+"de": 3799.0,
+"desconto": 47,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_953261-MLA114603178675_072026-AB.jpg",
+"link": "https://meli.la/2tpbynV",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-22T21:18:33",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Celulares"
+},
 {
 "item": "MLB54487935",
 "cod": "R96",
