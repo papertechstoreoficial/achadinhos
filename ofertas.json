@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-23T16:45:59",
+"atualizado": "2026-12-23T17:03:31",
 "horas": 24,
 "relampago": [
 {
@@ -899,6 +899,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB52027456",
+"cod": "R73",
+"nome": "Smart Tv Samsung 32'' Hd Tizen Hdr Wi-fi Hdmi Monitor Bivolt Preta Preto",
+"preco": 881.1,
+"de": 2100.0,
+"desconto": 58,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_990428-MLA120708361838_112026-AB.jpg",
+"link": "https://meli.la/25SWfDi",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-23T16:53:36",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "TVs e Vídeo"
+},
 {
 "item": "MLB60940335",
 "cod": "R72",
@@ -1848,26 +1867,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Saúde e bem-estar"
-},
-{
-"item": "MLB36476927",
-"cod": "R74",
-"nome": "Placa Mãe Asus Tuf Gaming B550m-plus Ddr4 AMD Am4 mATX RGB",
-"preco": 735.91,
-"de": 1351.0,
-"desconto": 45,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_920822-MLA99469912962_112025-AB.jpg",
-"link": "https://meli.la/1ke3rub",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-22T16:47:12",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 2212
+"n_anteriores": 2213
 }
