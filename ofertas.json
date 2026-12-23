@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-23T10:57:20",
+"atualizado": "2026-12-23T11:23:47",
 "horas": 24,
 "relampago": [
 {
@@ -861,6 +861,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB68834252",
+"cod": "R47",
+"nome": "Air Fryer Britânia 6,5L 1700W 8 Funções Painel Digital Redstone BAF65A",
+"preco": 319.0,
+"de": 456.18,
+"desconto": 30,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_606677-MLA115733886141_082026-AB.jpg",
+"link": "https://meli.la/2izeJMj",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-23T11:14:18",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "MLB65952157",
 "cod": "R44",
@@ -1829,25 +1848,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "MLB2124293289",
-"cod": "R49",
-"nome": "Kit Hidrabene K-glass Sérum Completo Tratamento Facial",
-"preco": 230.28,
-"de": 799.6,
-"desconto": 71,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_769268-MLB122211069577_112026-AB.jpg",
-"link": "https://meli.la/2bgEmjS",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-22T11:18:12",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Beleza"
 }
 ],
 "n_anteriores": 2193
