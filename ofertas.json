@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-22T23:38:39",
+"atualizado": "2026-12-23T00:11:59",
 "horas": 24,
 "relampago": [
 {
@@ -823,6 +823,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB77989104",
+"cod": "R14",
+"nome": "Xiaomi Poco X7 Pro Dual SIM NFC 5g 512gb Preto 12ram Global",
+"preco": 2736.0,
+"de": 4998.0,
+"desconto": 45,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_607620-MLA116546192761_082026-AB.jpg",
+"link": "https://meli.la/2mX6Q1W",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-23T00:05:31",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Celulares"
+},
 {
 "item": "MLB40182826",
 "cod": "R13",
@@ -1791,26 +1810,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Fones e áudio"
-},
-{
-"item": "MLB50722875",
-"cod": "R18",
-"nome": "Suporte Articulado Para Monitor 13 a 32 Pistão a Gás Ajustável Zinnia Nimbo 110 Preto",
-"preco": 99.99,
-"de": 199.0,
-"desconto": 49,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_696266-MLA97205822349_112025-AB.jpg",
-"link": "https://meli.la/1ZRB5Ns",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-21T23:48:55",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Tech e informática"
 }
 ],
-"n_anteriores": 2177
+"n_anteriores": 2178
 }
