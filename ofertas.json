@@ -1,7 +1,64 @@
 {
-"atualizado": "2026-12-22T20:51:37",
+"atualizado": "2026-12-22T21:02:41",
 "horas": 24,
 "relampago": [
+{
+"item": "8490684267",
+"cod": "R99",
+"nome": "Babá Eletrônica Câmera Wiffi Visão Noturna Infravermelho",
+"preco": 66.66,
+"de": 140.0,
+"desconto": 52,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/630af386e52b8e8f432a89c0f1b038bd",
+"link": "https://s.shopee.com.br/W9CrAyffr",
+"nota": 4.9,
+"vendas": 1142,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-22T20:57:55",
+"loja": null,
+"status": "ativa",
+"cat": "Fotos e vídeos"
+},
+{
+"item": "58220476375",
+"cod": "R98",
+"nome": "Kit Berço 7 Peças Completo com Trança Algodão Padrão Americano Nacional Enxoval Bebê Menina Menino",
+"preco": 88.78,
+"de": 189.99,
+"desconto": 53,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/sg-11134201-825a6-mub6t8kijtvr6f",
+"link": "https://s.shopee.com.br/1qeaRYHc5W",
+"nota": 4.7,
+"vendas": 487,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-22T20:56:57",
+"loja": null,
+"status": "ativa",
+"cat": "Infantil"
+},
+{
+"item": "22093412622",
+"cod": "R97",
+"nome": "Kit Mini Berço 08 Peças com Trança, Mosquiteiro e Edredom – Enxoval Bebê Estampa Fofa e Confortável",
+"preco": 78.68,
+"de": 169.9,
+"desconto": 54,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-820lx-mue0u682cav51c",
+"link": "https://s.shopee.com.br/4fylohYuU7",
+"nota": 4.7,
+"vendas": 93,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-22T20:55:58",
+"loja": null,
+"status": "ativa",
+"cat": "Cama mesa e banho"
+},
 {
 "item": "47713621623",
 "cod": "R94",
@@ -709,6 +766,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB54487935",
+"cod": "R96",
+"nome": "Câmera Segurança P15 Ptz Wifi Full Hd Externa Lente Lens Icsee Tripla 9mp Preto Ali Ron",
+"preco": 168.0,
+"de": 350.0,
+"desconto": 52,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_650074-MLA99411689124_112025-AB.jpg",
+"link": "https://meli.la/2HZwyVs",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-22T20:54:05",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Fotos e vídeos"
+},
 {
 "item": "MLB45816821",
 "cod": "R95",
@@ -1660,5 +1736,5 @@
 "cat": "Tech e informática"
 }
 ],
-"n_anteriores": 2172
+"n_anteriores": 2171
 }
