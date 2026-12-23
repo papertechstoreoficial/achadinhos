@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-23T02:19:10",
+"atualizado": "2026-12-23T02:38:44",
 "horas": 24,
 "relampago": [
 {
@@ -785,6 +785,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB77251647",
+"cod": "R19",
+"nome": "Bicicleta Infantil Aro 16 Rosa com Rodinhas e Cestinha Unitoys",
+"preco": 547.0,
+"de": 1000.0,
+"desconto": 45,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_780453-MLA123147515933_122026-AB.jpg",
+"link": "https://meli.la/2hW8Tny",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-23T02:32:48",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Esporte"
+},
 {
 "item": "MLB75000133",
 "cod": "R18",
