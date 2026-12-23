@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-23T19:55:24",
+"atualizado": "2026-12-23T20:03:56",
 "horas": 24,
 "relampago": [
 {
@@ -899,6 +899,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB6181289350",
+"cod": "R88",
+"nome": "Kit 2 Regata Masculina Verão Treino Canelada Americana Slim",
+"preco": 35.99,
+"de": 78.0,
+"desconto": 53,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_736445-MLB105233260645_012026-AB-kit-2-regata-masculina-vero-treino-canelada-americana-slim.jpg",
+"link": "https://meli.la/2otkNAZ",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-23T19:58:28",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB84721396",
 "cod": "R87",
