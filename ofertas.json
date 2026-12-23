@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-23T00:52:01",
+"atualizado": "2026-12-23T01:18:24",
 "horas": 24,
 "relampago": [
 {
@@ -785,6 +785,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB30379969",
+"cod": "R16",
+"nome": "Ar Condicionado Portátil Com Wi-fi Hisense 12.000 Btus Eletr",
+"preco": 2169.0,
+"de": 3599.0,
+"desconto": 39,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_711674-MLA99585997938_122025-AB.jpg",
+"link": "https://meli.la/2FrBtdY",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-23T01:09:56",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Tech e informática"
+},
 {
 "item": "MLB47404276",
 "cod": "R15",
@@ -1734,26 +1753,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB39335649",
-"cod": "R23",
-"nome": "Berço Portátil Infantil Cercado Desmontável 2 Alturas Mosquiteiro Colchonete Até 15kg Lazy Maxi Baby",
-"preco": 378.39,
-"de": 699.99,
-"desconto": 45,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_888998-MLA121095021444_122026-AB.jpg",
-"link": "https://meli.la/1TsvzYE",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-22T00:56:13",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Infantil"
 }
 ],
-"n_anteriores": 2182
+"n_anteriores": 2183
 }
