@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-22T23:19:35",
+"atualizado": "2026-12-22T23:38:39",
 "horas": 24,
 "relampago": [
 {
@@ -823,6 +823,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB40182826",
+"cod": "R13",
+"nome": "Whey Protein Concentrado 1kg Chocolate Dark Lab",
+"preco": 136.9,
+"de": 349.9,
+"desconto": 60,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_827032-MLA100010410071_122025-AB.jpg",
+"link": "https://meli.la/2RbV6P8",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-22T23:33:58",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Saúde e bem-estar"
+},
 {
 "item": "MLB41178466",
 "cod": "R08",
@@ -1791,64 +1810,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Tech e informática"
-},
-{
-"item": "22294171220",
-"cod": "R17",
-"nome": "Kit 5 Tigelas de Vidro RedondasTampas Herméticas Potes Cozinha e Armazenamento",
-"preco": 24.9,
-"de": 88.93,
-"desconto": 72,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/sg-11134201-8258o-mvfb9cl2ty4pc4",
-"link": "https://s.shopee.com.br/8AYcYeXJX1",
-"nota": 4.7,
-"vendas": 227,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-21T23:27:44",
-"loja": null,
-"status": "ativa",
-"cat": "Cozinha"
-},
-{
-"item": "22893873080",
-"cod": "R16",
-"nome": "Jogo de Lençol 400 fios Toque Suave e Acetinado Berço Solteiro Casal Queen King 02 e 03 Peças",
-"preco": 15.89,
-"de": 158.9,
-"desconto": 90,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/br-11134207-7r98o-m82atd2bm5f53a",
-"link": "https://s.shopee.com.br/8poJLnoSnP",
-"nota": 4.8,
-"vendas": 16121,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-21T23:26:34",
-"loja": null,
-"status": "ativa",
-"cat": "Cama mesa e banho"
-},
-{
-"item": "MLB60396629",
-"cod": "R15",
-"nome": "Cesto Roupa Bambu Retangular Dobrável Eps-3903 Com Tampa Alças 60l Bege",
-"preco": 45.36,
-"de": 129.9,
-"desconto": 65,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_838061-MLA106576671027_022026-AB.jpg",
-"link": "https://meli.la/2oC6VY3",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-21T23:25:31",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 2175
+"n_anteriores": 2177
 }
