@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-23T23:41:58",
+"atualizado": "2026-12-23T23:54:50",
 "horas": 24,
 "relampago": [
 {
@@ -842,6 +842,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB75024289",
+"cod": "R07",
+"nome": "Ar Condicionado Split Tcl Brezeein Ai Branco Wi-fi",
+"preco": 2099.0,
+"de": 3566.0,
+"desconto": 41,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_992017-MLA113004602448_072026-AB.jpg",
+"link": "https://meli.la/1thWTHh",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-23T23:48:30",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Tech e informática"
+},
 {
 "item": "MLB63335606",
 "cod": "R06",
@@ -1755,5 +1774,5 @@
 "cat": "Celulares"
 }
 ],
-"n_anteriores": 2242
+"n_anteriores": 2241
 }
