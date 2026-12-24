@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-23T23:54:50",
+"atualizado": "2026-12-24T00:12:48",
 "horas": 24,
 "relampago": [
 {
@@ -842,6 +842,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB4656808041",
+"cod": "R08",
+"nome": "Tênis Asics Revelation Original Corrida Macio Envio imediato",
+"preco": 99.9,
+"de": 333.0,
+"desconto": 70,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_693359-MLB105969604982_022026-AB-tnis-asics-revelation-original-corrida-macio-envioimediato.jpg",
+"link": "https://meli.la/1a37sfo",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-24T00:08:47",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Moda"
+},
 {
 "item": "MLB75024289",
 "cod": "R07",
@@ -1753,26 +1772,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Fotos e vídeos"
-},
-{
-"item": "MLB77989104",
-"cod": "R14",
-"nome": "Xiaomi Poco X7 Pro Dual SIM NFC 5g 512gb Preto 12ram Global",
-"preco": 2736.0,
-"de": 4998.0,
-"desconto": 45,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_607620-MLA116546192761_082026-AB.jpg",
-"link": "https://meli.la/2mX6Q1W",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-23T00:05:31",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
 }
 ],
-"n_anteriores": 2241
+"n_anteriores": 2242
 }
