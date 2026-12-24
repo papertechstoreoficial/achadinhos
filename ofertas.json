@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-23T22:18:05",
+"atualizado": "2026-12-23T22:48:10",
 "horas": 24,
 "relampago": [
 {
@@ -842,6 +842,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB81242676",
+"cod": "R99",
+"nome": "Ar Condicionado Portátil 3 em 1 com Controle Remoto 10000BTU - Kian Branco",
+"preco": 2011.0,
+"de": 3739.0,
+"desconto": 46,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_916852-MLA120421141571_102026-AB.jpg",
+"link": "https://meli.la/2job68o",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-23T22:34:28",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB58590205",
 "cod": "R95",
@@ -1734,26 +1753,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Beleza"
-},
-{
-"item": "MLB68085223",
-"cod": "R07",
-"nome": "Celular Samsung Galaxy A37 5g 256gb, 8gb Ram, Câmera 50mp Branco",
-"preco": 1989.0,
-"de": 3899.0,
-"desconto": 48,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_932505-MLA112629935132_062026-AB.jpg",
-"link": "https://meli.la/1MQeZVs",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-22T22:37:24",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
 }
 ],
-"n_anteriores": 2237
+"n_anteriores": 2238
 }
