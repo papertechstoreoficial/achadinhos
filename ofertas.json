@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-24T11:22:27",
+"atualizado": "2026-12-24T11:46:44",
 "horas": 24,
 "relampago": [
 {
@@ -862,6 +862,25 @@
 "frete": [],
 "achado": [
 {
+"item": "MLB80304092",
+"cod": "R40",
+"nome": "Whey Protein Concentrado 450g Growth Supplements Chocolate",
+"preco": 67.0,
+"de": 169.9,
+"desconto": 60,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_887326-MLA118950132035_102026-AB.jpg",
+"link": "https://meli.la/25RyrNB",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-24T11:33:51",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Saúde e bem-estar"
+},
+{
 "item": "MLB25799077",
 "cod": "R39",
 "nome": "Batedeira Planetária Black 12 Velocidade Obat640 Oster 850w Cor Preto/Inox",
@@ -1715,26 +1734,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB81504518",
-"cod": "R48",
-"nome": "Smart TV Samsung 50\" Crystal UHD 4K Tizen, Crystal Processor 4K, HDR10+, Bluetooth, Wi-Fi - LH50BEHHVGGXZD",
-"preco": 2429.0,
-"de": 3499.0,
-"desconto": 30,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_953440-MLA121996670122_122026-AB.jpg",
-"link": "https://meli.la/1FXEBB8",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-23T11:43:20",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "TVs e Vídeo"
 }
 ],
-"n_anteriores": 2257
+"n_anteriores": 2258
 }
