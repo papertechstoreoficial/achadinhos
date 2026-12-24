@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-24T18:09:16",
+"atualizado": "2026-12-24T18:28:08",
 "horas": 24,
 "relampago": [
 {
@@ -823,6 +823,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB63138902",
+"cod": "R75",
+"nome": "Climatizador Portátil Symphony Ventus 7i Branco de 7 Litros",
+"preco": 414.0,
+"de": 697.79,
+"desconto": 40,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_766506-MLA101263098913_122025-AB.jpg",
+"link": "https://meli.la/2U2YEmc",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-24T18:23:51",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB4689433023",
 "cod": "R74",
@@ -1812,5 +1831,5 @@
 "cat": "Tech e informática"
 }
 ],
-"n_anteriores": 2268
+"n_anteriores": 2267
 }
