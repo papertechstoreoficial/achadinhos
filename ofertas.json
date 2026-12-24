@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-24T18:45:30",
+"atualizado": "2026-12-24T19:07:39",
 "horas": 24,
 "relampago": [
 {
@@ -823,6 +823,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB19603205",
+"cod": "R82",
+"nome": "Growth Supplements Creatina Monohidratada 100% Pura Pó 250g",
+"preco": 39.9,
+"de": 64.9,
+"desconto": 38,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_662415-MLA97812910758_112025-AB.jpg",
+"link": "https://meli.la/11JVwZP",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-24T19:04:34",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Saúde e bem-estar"
+},
 {
 "item": "MLB16133534",
 "cod": "R81",
@@ -1869,5 +1888,5 @@
 "cat": "Casa e decoração"
 }
 ],
-"n_anteriores": 2266
+"n_anteriores": 2265
 }
