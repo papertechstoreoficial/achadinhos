@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-23T21:11:39",
+"atualizado": "2026-12-23T21:42:33",
 "horas": 24,
 "relampago": [
 {
@@ -842,6 +842,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB56654849",
+"cod": "R94",
+"nome": "Fritadeira Air Fryer 11 Litros 8 Funções 1800w Philco PAF11B 220v",
+"preco": 296.1,
+"de": 530.34,
+"desconto": 44,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_660936-MLA92716452059_092025-AB.jpg",
+"link": "https://meli.la/1x9MJAX",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-23T21:31:19",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "MLB4217136989",
 "cod": "R90",
@@ -1734,45 +1753,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Beleza"
-},
-{
-"item": "MLB62639062",
-"cod": "R02",
-"nome": "Notebook Lenovo Ideapad Slim 3 Intel Core 3 8gb 256gb W11 Luna Grey",
-"preco": 3165.0,
-"de": 5999.0,
-"desconto": 47,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_691412-MLA99839019001_112025-AB.jpg",
-"link": "https://meli.la/2s4hg1Z",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-22T21:37:33",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Tech e informática"
-},
-{
-"item": "MLB68213841",
-"cod": "R01",
-"nome": "Celular Samsung Galaxy A57 5G 128GB, 8GB RAM, Câmera 50MP, IP68, Super AMOLED 6.7\", Recursos AI - Lilás",
-"preco": 1998.0,
-"de": 3799.0,
-"desconto": 47,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_953261-MLA114603178675_072026-AB.jpg",
-"link": "https://meli.la/2tpbynV",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-22T21:18:33",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
 }
 ],
-"n_anteriores": 2233
+"n_anteriores": 2234
 }
