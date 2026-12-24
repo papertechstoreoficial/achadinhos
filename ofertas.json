@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-24T15:47:49",
+"atualizado": "2026-12-24T16:13:05",
 "horas": 24,
 "relampago": [
 {
@@ -856,49 +856,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "53507583219",
-"cod": "R68",
-"nome": "Coleira Para Prevenção De Pulgas E Carrapatos Com 2 Pacotes | Proteção De 8 Meses Cães Gatos Design Impermeável Ajustáve",
-"preco": 35.9,
-"de": 85.8,
-"desconto": 58,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/cn-11134207-820l4-mm6tsh0aj6689d",
-"link": "https://s.shopee.com.br/AAJje7C6TO",
-"nota": 4.9,
-"vendas": 68,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-23T16:11:01",
-"loja": null,
-"status": "ativa",
-"cat": "Pet"
-},
-{
-"item": "12592518871",
-"cod": "R67",
-"nome": "Meia 3/4 Vitall Medical Média Compressão 18-21 mmHg Sem Ponteira Feminina",
-"preco": 79.18,
-"de": 209.9,
-"desconto": 62,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820la-mm7fm3rb8l52fb",
-"link": "https://s.shopee.com.br/3B9zJ8jqHV",
-"nota": 4.8,
-"vendas": 227,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-23T16:09:27",
-"loja": null,
-"status": "ativa",
-"cat": "Moda"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB15307381",
+"cod": "R65",
+"nome": "Circulador de Ar Britânia C50 Oscillation 200W Cor Prata 3 Pás",
+"preco": 370.19,
+"de": 699.0,
+"desconto": 47,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_753777-MLA84836068465_052025-AB.jpg",
+"link": "https://meli.la/1VAaiJn",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-24T16:06:41",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB79106111",
 "cod": "R64",
@@ -1848,26 +1829,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Gamers"
-},
-{
-"item": "MLB66454860",
-"cod": "R66",
-"nome": "Geladeira Electrolux Frost Free 380L AutoSense Inverter Duplex Branca (IF41)",
-"preco": 2526.0,
-"de": 3399.0,
-"desconto": 25,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_952475-MLA108569273143_032026-AB.jpg",
-"link": "https://meli.la/2MRn3fi",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-23T16:07:49",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 2263
+"n_anteriores": 2265
 }
