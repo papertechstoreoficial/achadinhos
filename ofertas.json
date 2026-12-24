@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-24T01:07:11",
+"atualizado": "2026-12-24T01:43:06",
 "horas": 24,
 "relampago": [
 {
@@ -842,6 +842,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB37700507",
+"cod": "R10",
+"nome": "Liquidificador Pratic Turbo, Mondial, 550W - L-98-B",
+"preco": 95.04,
+"de": 154.9,
+"desconto": 38,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_929681-MLA99450771766_112025-AB.jpg",
+"link": "https://meli.la/1UZGfhf",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-24T01:35:30",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "MLB70115651",
 "cod": "R09",
@@ -1734,45 +1753,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Casa e decoração"
-},
-{
-"item": "MLB65114795",
-"cod": "R17",
-"nome": "Celular Samsung Galaxy A17, 128gb, 4gb Ram - Preto",
-"preco": 920.55,
-"de": 1499.0,
-"desconto": 38,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_868127-MLA118013296557_092026-AB.jpg",
-"link": "https://meli.la/1bAnmmV",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-23T01:32:22",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
-},
-{
-"item": "MLB30379969",
-"cod": "R16",
-"nome": "Ar Condicionado Portátil Com Wi-fi Hisense 12.000 Btus Eletr",
-"preco": 2169.0,
-"de": 3599.0,
-"desconto": 39,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_711674-MLA99585997938_122025-AB.jpg",
-"link": "https://meli.la/2FrBtdY",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-23T01:09:56",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Tech e informática"
 }
 ],
-"n_anteriores": 2243
+"n_anteriores": 2244
 }
