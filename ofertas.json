@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-24T00:12:48",
+"atualizado": "2026-12-24T00:44:38",
 "horas": 24,
 "relampago": [
 {
@@ -842,6 +842,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB70115651",
+"cod": "R09",
+"nome": "Secador Multifuncional 5 em 1 Mondial Rosa Claro 1500W SM-01-BLDC-CP",
+"preco": 425.79,
+"de": 800.0,
+"desconto": 46,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_980373-MLA111078696426_052026-AB.jpg",
+"link": "https://meli.la/2adHR89",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-24T00:38:09",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Beleza"
+},
 {
 "item": "MLB4656808041",
 "cod": "R08",
@@ -1753,26 +1772,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Tech e informática"
-},
-{
-"item": "MLB47404276",
-"cod": "R15",
-"nome": "Kit 3 Câmera Ip Wifi Dome Rotativa Icsee Visão Noturna HW",
-"preco": 279.85,
-"de": 495.99,
-"desconto": 43,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_763313-MLA99459112722_112025-AB.jpg",
-"link": "https://meli.la/2EfrquD",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-23T00:27:48",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Fotos e vídeos"
 }
 ],
-"n_anteriores": 2242
+"n_anteriores": 2243
 }
