@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-24T19:35:03",
+"atualizado": "2026-12-24T19:56:41",
 "horas": 24,
 "relampago": [
 {
@@ -823,6 +823,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB54014512",
+"cod": "R84",
+"nome": "Roku Streaming Stick Para Tv Hd/fhd Controle Por Voz",
+"preco": 246.9,
+"de": 499.9,
+"desconto": 50,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_947612-MLA99369632726_112025-AB.jpg",
+"link": "https://meli.la/1qbXHpp",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-24T19:50:48",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "TVs e Vídeo"
+},
 {
 "item": "MLB47832146",
 "cod": "R83",
@@ -1810,25 +1829,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB84721396",
-"cod": "R87",
-"nome": "Monitor LG FHD Gamer & Office com telaIPS 24”, 1ms (MBR), 144Hz nativo, FreeSync, HDR10, sRGB, Modo leitura, Flicker Saf",
-"preco": 529.0,
-"de": 1500.0,
-"desconto": 64,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_750767-MLA120880534596_112026-AB.jpg",
-"link": "https://meli.la/1k9m83o",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-23T19:48:35",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Gamers"
 }
 ],
 "n_anteriores": 2268
