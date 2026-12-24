@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-24T02:42:59",
+"atualizado": "2026-12-24T02:57:08",
 "horas": 24,
 "relampago": [
+{
+"item": "22397659876",
+"cod": "R12",
+"nome": "Kit Gamer 5 em 1: Teclado Semi Mecânico Iluminado RGB + Mouse para Jogos + Mouse Pad + Caixa de Som",
+"preco": 93.94,
+"de": 500.0,
+"desconto": 81,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf8f48cbjjet78",
+"link": "https://s.shopee.com.br/7fcPNe7TwQ",
+"nota": 4.8,
+"vendas": 121,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-24T02:53:28",
+"loja": null,
+"status": "ativa",
+"cat": "Fones e áudio"
+},
 {
 "item": "12222475410",
 "cod": "R05",
@@ -1736,5 +1755,5 @@
 "cat": "Beleza"
 }
 ],
-"n_anteriores": 2245
+"n_anteriores": 2244
 }
