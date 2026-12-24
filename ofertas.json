@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-24T15:29:35",
+"atualizado": "2026-12-24T15:47:49",
 "horas": 24,
 "relampago": [
 {
@@ -894,49 +894,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "16987071276",
-"cod": "R65",
-"nome": "kit 3 Soutien Sutiã Para Amamentação em Microfibra de Poliéster pós parto maternidade",
-"preco": 35.9,
-"de": 69.99,
-"desconto": 49,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-7r98o-lrzvze9kjqbxc0",
-"link": "https://s.shopee.com.br/6VQRFMaxVR",
-"nota": 4.8,
-"vendas": 1090,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-23T15:42:13",
-"loja": null,
-"status": "ativa",
-"cat": "Moda"
-},
-{
-"item": "42080782777",
-"cod": "R64",
-"nome": "2 Câmeras WiFi Infravermelhas Sem Fio À Prova D'água-v720",
-"preco": 95.95,
-"de": 189.52,
-"desconto": 49,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/cn-11134207-820l4-mo3v2hmvw3d10b",
-"link": "https://s.shopee.com.br/9ARCQ8h6Hw",
-"nota": 4.7,
-"vendas": 1881,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-23T15:40:13",
-"loja": null,
-"status": "ativa",
-"cat": "Fotos e vídeos"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB79106111",
+"cod": "R64",
+"nome": "Parafusadeira Furadeira De Impacto 12V Sem Fio Epsilon EPS-8572 com 2 Baterias",
+"preco": 67.12,
+"de": 159.9,
+"desconto": 58,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_871828-MLA116834063374_092026-AB.jpg",
+"link": "https://meli.la/2ZBYXwr",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-24T15:44:08",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB5728484985",
 "cod": "R63",
@@ -1886,26 +1867,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB39063027",
-"cod": "R63",
-"nome": "Robô Aspirador Wap W96 30w Super Slim Varre E Aspira Cor Preto",
-"preco": 297.0,
-"de": 420.04,
-"desconto": 29,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_608785-MLA99555214216_122025-AB.jpg",
-"link": "https://meli.la/21terwm",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-23T15:38:18",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Casa e decoração"
 }
 ],
-"n_anteriores": 2260
+"n_anteriores": 2263
 }
