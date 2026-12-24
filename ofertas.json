@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-24T17:46:04",
+"atualizado": "2026-12-24T18:09:16",
 "horas": 24,
 "relampago": [
 {
@@ -823,6 +823,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB4689433023",
+"cod": "R74",
+"nome": "Kit 6 Cuecas Boxer Sem Costura Polo Wear Microfibra",
+"preco": 58.53,
+"de": 99.99,
+"desconto": 41,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_811713-MLB111942331663_052026-AB-kit-6-cuecas-boxer-sem-costura-polo-wear-microfibra.jpg",
+"link": "https://meli.la/2zadUar",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-24T18:00:35",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Moda"
+},
 {
 "item": "MLB51435621",
 "cod": "R73",
@@ -1791,25 +1810,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Tech e informática"
-},
-{
-"item": "MLB38455712",
-"cod": "R78",
-"nome": "Kit Braé Stages Blonding Shampoo 250ml + Condicionador 250ml",
-"preco": 59.9,
-"de": 127.82,
-"desconto": 53,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_706719-MLA119925929090_112026-AB.jpg",
-"link": "https://meli.la/2XivdaM",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-23T17:53:29",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Beleza"
 }
 ],
 "n_anteriores": 2268
