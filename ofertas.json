@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-24T16:13:05",
+"atualizado": "2026-12-24T16:35:08",
 "horas": 24,
 "relampago": [
 {
@@ -818,49 +818,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Infantil"
-},
-{
-"item": "11841681528",
-"cod": "R71",
-"nome": "Kit 10 Peças Roupa Infantil Menino Verão Premium Tamanhos 1 a 16",
-"preco": 104.41,
-"de": 199.99,
-"desconto": 48,
-"origem": "relampago",
-"img": "https://down-br.img.susercontent.com/file/id-11134258-81ztc-me3yjy0bgg02c5",
-"link": "https://s.shopee.com.br/BWNkpDpwU",
-"nota": 4.8,
-"vendas": 424,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-23T16:26:47",
-"loja": null,
-"status": "ativa",
-"cat": "Infantil"
-},
-{
-"item": "16984748586",
-"cod": "R70",
-"nome": "ANA 1108 Kit 24 pulseiras lindas infantis de miçanga",
-"preco": 20.97,
-"de": 40.0,
-"desconto": 48,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134201-820mc-mqxajy9wfsw54b",
-"link": "https://s.shopee.com.br/2VuIX1yF5R",
-"nota": 4.9,
-"vendas": 2449,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-23T16:25:38",
-"loja": null,
-"status": "ativa",
-"cat": "Moda"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB85535628",
+"cod": "R66",
+"nome": "Ar Condicionado Portátil 10.000 Btus 3 Em 1 Kian Preto Preto",
+"preco": 2369.0,
+"de": 4299.0,
+"desconto": 44,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_700417-MLA122945209617_122026-AB.jpg",
+"link": "https://meli.la/2wGyVgA",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-24T16:29:32",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB15307381",
 "cod": "R65",
@@ -1810,26 +1791,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB58623212",
-"cod": "R69",
-"nome": "Nintendo Switch Console Oled 64gb + Super Mario Bros Wonder",
-"preco": 1999.0,
-"de": 2699.0,
-"desconto": 25,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_911157-MLA122490855486_122026-AB.jpg",
-"link": "https://meli.la/2atX2z2",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-23T16:24:15",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Gamers"
 }
 ],
-"n_anteriores": 2265
+"n_anteriores": 2268
 }
