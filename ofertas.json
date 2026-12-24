@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-24T19:07:39",
+"atualizado": "2026-12-24T19:35:03",
 "horas": 24,
 "relampago": [
 {
@@ -823,6 +823,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB47832146",
+"cod": "R83",
+"nome": "Tablet Samsung Galaxy Tab S10 FE 5G 128GB 8GB RAM 10,9 S Pen",
+"preco": 2960.0,
+"de": 5999.0,
+"desconto": 50,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_927031-MLA83864289810_042025-AB.jpg",
+"link": "https://meli.la/2DYSXE8",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-24T19:26:41",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Celulares"
+},
 {
 "item": "MLB19603205",
 "cod": "R82",
@@ -1810,83 +1829,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Gamers"
-},
-{
-"item": "58200034184",
-"cod": "R86",
-"nome": "Marmita Elétrica Veicular Bivolt P/ Carro Casa Taxi Uber Caminhão 12V 24V 110V 220V C",
-"preco": 54.98,
-"de": 196.36,
-"desconto": 72,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg90u8sbzcas0d",
-"link": "https://s.shopee.com.br/4B2WiTFy3e",
-"nota": 4.7,
-"vendas": 1723,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-23T19:25:57",
-"loja": null,
-"status": "ativa",
-"cat": "AUTO - Peças e Acessórios"
-},
-{
-"item": "49968566195",
-"cod": "R85",
-"nome": "Kit 10 a 50 Xícaras Tradicionais 70 ml Especial Como Você – Lembrancinha para Presente Plástico",
-"preco": 34.5,
-"de": 156.82,
-"desconto": 78,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/br-11134207-820lo-murojzq8r8jn65",
-"link": "https://s.shopee.com.br/1qebw55ggt",
-"nota": 4.7,
-"vendas": 3433,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-23T19:24:34",
-"loja": null,
-"status": "ativa",
-"cat": "Cozinha"
-},
-{
-"item": "58256926114",
-"cod": "R84",
-"nome": "Carregador Portátil 5000Mah/10000Mah Indução Sem fio Bateria Carga",
-"preco": 31.93,
-"de": 118.26,
-"desconto": 73,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/br-11134207-820ln-mlske0kwri132f",
-"link": "https://s.shopee.com.br/5VXuIiPHmZ",
-"nota": 4.7,
-"vendas": 8738,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-23T19:23:02",
-"loja": null,
-"status": "ativa",
-"cat": "Acessórios para celular"
-},
-{
-"item": "58272890552",
-"cod": "R83",
-"nome": "Varal Multifuncional com 40 Prendedores Inox para Roupas Íntimas e Peças Pequenas",
-"preco": 19.9,
-"de": 199.0,
-"desconto": 90,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/sg-11134201-8259w-mvfs8xmv1w5k24",
-"link": "https://s.shopee.com.br/3LTPiafddi",
-"nota": 4.9,
-"vendas": 173,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-23T19:21:11",
-"loja": null,
-"status": "ativa",
-"cat": "Casa e decoração"
 }
 ],
-"n_anteriores": 2265
+"n_anteriores": 2268
 }
