@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-24T17:21:21",
+"atualizado": "2026-12-24T17:46:04",
 "horas": 24,
 "relampago": [
 {
@@ -823,6 +823,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB51435621",
+"cod": "R73",
+"nome": "Monitor Gamer Samsung Essential S3, 24\" FHD, 120 Hz, HDMI, Preto",
+"preco": 507.3,
+"de": 899.0,
+"desconto": 43,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_652104-MLA96195278152_102025-AB.jpg",
+"link": "https://meli.la/2S2Wbmo",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-24T17:40:25",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Gamers"
+},
 {
 "item": "MLB64212276",
 "cod": "R72",
@@ -1793,5 +1812,5 @@
 "cat": "Beleza"
 }
 ],
-"n_anteriores": 2269
+"n_anteriores": 2268
 }
