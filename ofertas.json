@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-24T12:35:30",
+"atualizado": "2026-12-24T12:45:41",
 "horas": 24,
 "relampago": [
 {
@@ -856,49 +856,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Fotos e vídeos"
-},
-{
-"item": "18199710506",
-"cod": "R54",
-"nome": "Novo Drone V88 Profissional Aéreo Câmera Dupla Wifi",
-"preco": 129.2,
-"de": 315.95,
-"desconto": 59,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7gakyuo50zw38",
-"link": "https://s.shopee.com.br/4fymrjgoyM",
-"nota": 4.6,
-"vendas": 484,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-23T12:43:06",
-"loja": null,
-"status": "ativa",
-"cat": "Fotos e vídeos"
-},
-{
-"item": "16326176621",
-"cod": "R53",
-"nome": "Caixa de som Bluetooth Potente Multimídia com LED RGB Subwoofer TWS Estéreo sem fio XDG-96-XTRAD",
-"preco": 109.22,
-"de": 299.98,
-"desconto": 64,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-7qukw-lg1fupf0d3zzca",
-"link": "https://s.shopee.com.br/3VmpTUeszO",
-"nota": 4.8,
-"vendas": 233,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-23T12:41:51",
-"loja": null,
-"status": "ativa",
-"cat": "Fones e áudio"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB45892587",
+"cod": "R47",
+"nome": "Estante Armário Prateleira De Aço 6 Bandeja Organizador Galvanizado Suporta 150kg 190cm X 90cm X 28cm Incolor Galvanizad",
+"preco": 136.99,
+"de": 269.0,
+"desconto": 49,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_816964-MLA116549305441_082026-AB.jpg",
+"link": "https://meli.la/2WNzNaG",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-24T12:40:52",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Organização e bolsas"
+},
 {
 "item": "23793617131",
 "cod": "R46",
@@ -1772,26 +1753,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Casa e decoração"
-},
-{
-"item": "MLB51842527",
-"cod": "R52",
-"nome": "Smart Tv Monitor 43'' Samsung Fhd Ls43f6000fgxzd - Preto",
-"preco": 1670.0,
-"de": 2299.0,
-"desconto": 27,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_893483-MLA101918794951_122025-AB.jpg",
-"link": "https://meli.la/1vreHyf",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-23T12:40:07",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "TVs e Vídeo"
 }
 ],
-"n_anteriores": 2259
+"n_anteriores": 2262
 }
