@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-24T20:23:09",
+"atualizado": "2026-12-24T20:48:51",
 "horas": 24,
 "relampago": [
 {
@@ -880,6 +880,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB10640848",
+"cod": "R89",
+"nome": "Piscina 1000L Retangular Botafogo Azul Aço Resistente PVC",
+"preco": 229.91,
+"de": 399.0,
+"desconto": 42,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_700045-MLA95706686998_102025-AB.jpg",
+"link": "https://meli.la/1svfKxn",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-24T20:41:12",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB22336595",
 "cod": "R88",
@@ -1867,26 +1886,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "MLB53658747",
-"cod": "R89",
-"nome": "Caixa de som bluetooth 5.4 sabala 200w 36H Portátil app eq ipx6 tws Potente DR-909 39000mAh Hifi EQ Estéreo 35hz - 20khz",
-"preco": 1051.0,
-"de": 1995.0,
-"desconto": 47,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_677836-MLA121982996719_112026-AB.jpg",
-"link": "https://meli.la/1vRgkZ7",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-23T20:39:42",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Fones e áudio"
 }
 ],
-"n_anteriores": 2265
+"n_anteriores": 2266
 }
