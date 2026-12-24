@@ -1,7 +1,45 @@
 {
-"atualizado": "2026-12-24T13:32:29",
+"atualizado": "2026-12-24T13:51:03",
 "horas": 24,
 "relampago": [
+{
+"item": "23228610296",
+"cod": "R54",
+"nome": "Kit Henê Rená Preto Café 180g C/6",
+"preco": 60.99,
+"de": 168.0,
+"desconto": 64,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/sg-11134201-23030-wjnqxskp66nve6",
+"link": "https://s.shopee.com.br/7pvqIFb48w",
+"nota": 5.0,
+"vendas": 224,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-24T13:38:41",
+"loja": null,
+"status": "ativa",
+"cat": "Achados"
+},
+{
+"item": "23098839073",
+"cod": "R53",
+"nome": "Calça Masculina Slim Alfaiataria Poliamida Elastano Premium Importada",
+"preco": 109.51,
+"de": 352.9,
+"desconto": 69,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/sg-11134201-8259m-mwlobhgrp81z20",
+"link": "https://s.shopee.com.br/9V44HDtHTZ",
+"nota": 4.9,
+"vendas": 110,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-24T13:37:16",
+"loja": null,
+"status": "ativa",
+"cat": "Moda"
+},
 {
 "item": "58266593861",
 "cod": "R51",
@@ -900,6 +938,25 @@
 "frete": [],
 "achado": [
 {
+"item": "MLB2114663311",
+"cod": "R52",
+"nome": "Smart Tv Philco 60 P60crb 4k Uhd Led Roku Dolby Audio Wi-fi",
+"preco": 2627.0,
+"de": 4999.0,
+"desconto": 47,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_816901-MLB118627270422_102026-AB.jpg",
+"link": "https://meli.la/22KyXot",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-24T13:36:00",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "TVs e Vídeo"
+},
+{
 "item": "MLB57032440",
 "cod": "R49",
 "nome": "Cadeira de Escritório Presidente Columbus Preto NR17 120kg Ergonômica Giratória com Tela Mesh HomeNow",
@@ -1791,25 +1848,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Casa e decoração"
-},
-{
-"item": "MLB79074250",
-"cod": "R56",
-"nome": "Power Bank 10000 mah Turbo 22.5w Carregador Portátil Display Digital Usb C Universal iPhone Samsung Xiaomi Motorola Audi",
-"preco": 63.56,
-"de": 139.0,
-"desconto": 54,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_848627-MLA116163074658_092026-AB.jpg",
-"link": "https://meli.la/2yxYV6X",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-23T13:32:39",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Acessórios para celular"
 }
 ],
 "n_anteriores": 2261
