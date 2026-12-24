@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-24T12:45:41",
+"atualizado": "2026-12-24T13:08:07",
 "horas": 24,
 "relampago": [
 {
@@ -861,6 +861,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB1054107103",
+"cod": "R48",
+"nome": "iPhone Air 512 GB - Dourado-claro - somente eSIM - Distribuidor Autorizado",
+"preco": 5669.0,
+"de": 11999.0,
+"desconto": 52,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_880392-MLA95398509144_102025-AB.jpg",
+"link": "https://meli.la/2Dc5VYz",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-24T12:59:11",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Celulares"
+},
 {
 "item": "MLB45892587",
 "cod": "R47",
@@ -1734,26 +1753,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Acessórios para celular"
-},
-{
-"item": "MLB72199856",
-"cod": "R55",
-"nome": "Lixeira Automática Inteligente 14L com Sensor Infravermelho Tampa Automática Sem Toque USB Recarregável Anti Odor",
-"preco": 66.99,
-"de": 257.99,
-"desconto": 74,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_784288-MLA111667925646_062026-AB.jpg",
-"link": "https://meli.la/2ZbmtVU",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-23T13:08:00",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Casa e decoração"
 }
 ],
-"n_anteriores": 2262
+"n_anteriores": 2263
 }
