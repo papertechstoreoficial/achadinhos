@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-24T15:23:52",
+"atualizado": "2026-12-24T15:29:35",
 "horas": 24,
 "relampago": [
 {
@@ -937,6 +937,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB5728484985",
+"cod": "R63",
+"nome": "Patinete Triciclo Infantil Drift Elétrico Brinquedo 100kg",
+"preco": 1199.0,
+"de": 2999.0,
+"desconto": 60,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_613926-MLB122217786360_122026-AB-patinete-triciclo-infantil-drift-eletrico-brinquedo-100kg-azul.jpg",
+"link": "https://meli.la/2T5BP3G",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-24T15:25:45",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Infantil"
+},
 {
 "item": "MLB59330343",
 "cod": "R60",
