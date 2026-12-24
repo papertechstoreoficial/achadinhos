@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-24T11:00:56",
+"atualizado": "2026-12-24T11:22:27",
 "horas": 24,
 "relampago": [
 {
@@ -862,6 +862,25 @@
 "frete": [],
 "achado": [
 {
+"item": "MLB25799077",
+"cod": "R39",
+"nome": "Batedeira Planetária Black 12 Velocidade Obat640 Oster 850w Cor Preto/Inox",
+"preco": 202.5,
+"de": 599.9,
+"desconto": 66,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_724372-MLA99503362964_112025-AB.jpg",
+"link": "https://meli.la/2fJzdBw",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-24T11:13:39",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
+{
 "item": "MLB81605861",
 "cod": "R36",
 "nome": "Varal De Chão Grande 3 Andares Dobrável Zelvi Com Rodinhas E Suporte Para Cabides Vertical Para Roupas Apartamento Lavan",
@@ -1715,26 +1734,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "TVs e Vídeo"
-},
-{
-"item": "MLB68834252",
-"cod": "R47",
-"nome": "Air Fryer Britânia 6,5L 1700W 8 Funções Painel Digital Redstone BAF65A",
-"preco": 319.0,
-"de": 456.18,
-"desconto": 30,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_606677-MLA115733886141_082026-AB.jpg",
-"link": "https://meli.la/2izeJMj",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-23T11:14:18",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Cozinha"
 }
 ],
-"n_anteriores": 2256
+"n_anteriores": 2257
 }
