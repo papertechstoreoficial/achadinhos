@@ -1,7 +1,45 @@
 {
-"atualizado": "2026-12-24T13:08:07",
+"atualizado": "2026-12-24T13:32:29",
 "horas": 24,
 "relampago": [
+{
+"item": "58266593861",
+"cod": "R51",
+"nome": "Compressor de Ar Portátil 4 em 1 Sem Fio + Auxiliar de Partida + Power Bank + Lanterna LED Carro Moto",
+"preco": 170.05,
+"de": 459.99,
+"desconto": 63,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-820lt-mvor992a3p4w15",
+"link": "https://s.shopee.com.br/2LatjKh0Jw",
+"nota": 4.8,
+"vendas": 82,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-24T13:26:38",
+"loja": null,
+"status": "ativa",
+"cat": "Acessórios para celular"
+},
+{
+"item": "58203063737",
+"cod": "R50",
+"nome": "Multimídia para Moto Carplay Android Auto Portátil À Prova D'água 5’’ Tela Touch",
+"preco": 283.57,
+"de": 789.0,
+"desconto": 64,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-81ztn-mks5vgdojg1s74",
+"link": "https://s.shopee.com.br/5qAltfEZZU",
+"nota": 4.9,
+"vendas": 281,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-24T13:25:27",
+"loja": null,
+"status": "ativa",
+"cat": "AUTO - Peças e Acessórios"
+},
 {
 "item": "58267007336",
 "cod": "R43",
@@ -861,6 +899,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB57032440",
+"cod": "R49",
+"nome": "Cadeira de Escritório Presidente Columbus Preto NR17 120kg Ergonômica Giratória com Tela Mesh HomeNow",
+"preco": 336.99,
+"de": 659.0,
+"desconto": 48,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_651752-MLA95643261450_102025-AB.jpg",
+"link": "https://meli.la/11BpgUU",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-24T13:23:52",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB1054107103",
 "cod": "R48",
@@ -1755,5 +1812,5 @@
 "cat": "Acessórios para celular"
 }
 ],
-"n_anteriores": 2263
+"n_anteriores": 2261
 }
