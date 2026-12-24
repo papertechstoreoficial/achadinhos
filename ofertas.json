@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-24T09:12:39",
+"atualizado": "2026-12-24T09:31:22",
 "horas": 24,
 "relampago": [
 {
@@ -862,6 +862,25 @@
 "frete": [],
 "achado": [
 {
+"item": "MLB5396883034",
+"cod": "R29",
+"nome": "Calça Cargo Feminina Wide Leg Cintura Alta Jeans Stillger",
+"preco": 59.84,
+"de": 110.9,
+"desconto": 46,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_659521-MLB121241068984_122026-AB-calca-cargo-feminina-wide-leg-cintura-alta-jeans-stillger.jpg",
+"link": "https://meli.la/1sLyfZW",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-24T09:18:19",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Moda"
+},
+{
 "item": "MLB7636300404",
 "cod": "R25",
 "nome": "Fone De Ouvido Bluetooth 6.0 Esportivo À Prova D'água Inova",
@@ -1717,5 +1736,5 @@
 "cat": "Cozinha"
 }
 ],
-"n_anteriores": 2254
+"n_anteriores": 2253
 }
