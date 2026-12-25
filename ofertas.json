@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-24T21:51:48",
+"atualizado": "2026-12-24T22:00:51",
 "horas": 24,
 "relampago": [
 {
@@ -823,6 +823,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB74127052",
+"cod": "R93",
+"nome": "Caixa De Som Sabala DR-909200w bluetooth 5.4 39000mah 36H Ipx6 Tws Preto",
+"preco": 1051.0,
+"de": 1999.0,
+"desconto": 47,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_870749-MLA123693957751_122026-AB.jpg",
+"link": "https://meli.la/141qJ8i",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-24T21:55:36",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Fones e áudio"
+},
 {
 "item": "MLB3919297417",
 "cod": "R92",
@@ -1850,5 +1869,5 @@
 "cat": "Celulares"
 }
 ],
-"n_anteriores": 2270
+"n_anteriores": 2269
 }
