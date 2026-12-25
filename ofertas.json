@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-24T21:29:54",
+"atualizado": "2026-12-24T21:51:48",
 "horas": 24,
 "relampago": [
 {
@@ -823,6 +823,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB3919297417",
+"cod": "R92",
+"nome": "Kit 8 Camisas Sandrini Dry- Fit Masculina Caminhada Academia",
+"preco": 109.99,
+"de": 249.99,
+"desconto": 56,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_882027-MLB107639375636_032026-AB-kit-8-camisas-sandrini-dry-fit-masculina-caminhada-academia.jpg",
+"link": "https://meli.la/2qivXfc",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-24T21:44:16",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Moda"
+},
 {
 "item": "MLB81048040",
 "cod": "R91",
@@ -1829,26 +1848,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Celulares"
-},
-{
-"item": "MLB56654849",
-"cod": "R94",
-"nome": "Fritadeira Air Fryer 11 Litros 8 Funções 1800w Philco PAF11B 220v",
-"preco": 296.1,
-"de": 530.34,
-"desconto": 44,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_660936-MLA92716452059_092025-AB.jpg",
-"link": "https://meli.la/1x9MJAX",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-23T21:31:19",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Cozinha"
 }
 ],
-"n_anteriores": 2269
+"n_anteriores": 2270
 }
