@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-25T20:17:33",
+"atualizado": "2026-12-25T20:41:43",
 "horas": 24,
 "relampago": [
 {
@@ -615,6 +615,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB37866637",
+"cod": "R12",
+"nome": "Guarda Sol Ombrelone Capri Piscina E Jardim 3m X 3m Chalesco Cor Bege Lisa",
+"preco": 451.0,
+"de": 808.42,
+"desconto": 44,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_823026-MLA109460078637_032026-AB.jpg",
+"link": "https://meli.la/18SiWnW",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-25T20:36:59",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB67817130",
 "cod": "R11",
@@ -2305,26 +2324,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB10640848",
-"cod": "R89",
-"nome": "Piscina 1000L Retangular Botafogo Azul Aço Resistente PVC",
-"preco": 229.91,
-"de": 399.0,
-"desconto": 42,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_700045-MLA95706686998_102025-AB.jpg",
-"link": "https://meli.la/1svfKxn",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-24T20:41:12",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 2306
+"n_anteriores": 2307
 }
