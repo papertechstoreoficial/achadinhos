@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-25T20:41:43",
+"atualizado": "2026-12-25T20:50:49",
 "horas": 24,
 "relampago": [
 {
@@ -615,6 +615,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB42780995",
+"cod": "R13",
+"nome": "Purificador de Água Gelada Fria e Natural PE15P Electrolux Compacto Eletronico Placa Filtro refil 6 meses ou 3000l Bivol",
+"preco": 589.99,
+"de": 999.9,
+"desconto": 40,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_732498-MLA84535435390_052025-AB.jpg",
+"link": "https://meli.la/17DoAMn",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-25T20:43:00",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB37866637",
 "cod": "R12",
