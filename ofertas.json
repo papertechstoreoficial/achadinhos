@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-25T13:43:10",
+"atualizado": "2026-12-25T14:07:40",
 "horas": 24,
 "relampago": [
 {
@@ -824,6 +824,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB14594010",
+"cod": "R68",
+"nome": "Panela De Arroz Fast Rice 5 Premium Mondial NPE-08-5X",
+"preco": 137.97,
+"de": 244.9,
+"desconto": 43,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_980379-MLA100008293867_122025-AB.jpg",
+"link": "https://meli.la/19CQ1hr",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-25T13:57:58",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "MLB21571991",
 "cod": "R67",
@@ -2134,25 +2153,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Celulares"
-},
-{
-"item": "MLB21961481",
-"cod": "R55",
-"nome": "Ômega 3 Omegafor Plus 240 Cápsulas Óleo de peixe - Vitafor",
-"preco": 221.85,
-"de": 416.0,
-"desconto": 46,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_833529-MLA99522251584_122025-AB.jpg",
-"link": "https://meli.la/1WmEwui",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-24T14:04:50",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
 "n_anteriores": 2287
