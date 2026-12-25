@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-25T02:08:50",
+"atualizado": "2026-12-25T02:30:57",
 "horas": 24,
 "relampago": [
 {
@@ -900,6 +900,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB83255679",
+"cod": "R19",
+"nome": "Caixa De Som Boombox Sabala DR-500-2BOOMBOX Bluetooth 6.0 81000mah Tws preto",
+"preco": 2287.0,
+"de": 3999.0,
+"desconto": 42,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_607342-MLA119908403764_112026-AB.jpg",
+"link": "https://meli.la/2JfXFNC",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-25T02:26:30",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Fones e áudio"
+},
 {
 "item": "MLB19444510",
 "cod": "R18",
