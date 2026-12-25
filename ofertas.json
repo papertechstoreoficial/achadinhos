@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-25T10:39:32",
+"atualizado": "2026-12-25T10:58:55",
 "horas": 24,
 "relampago": [
 {
@@ -799,44 +799,6 @@
 "loja": null,
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "58212076866",
-"cod": "R38",
-"nome": "Máquina de Cortar Cabelo Elétrica Profissional com Visor Digital – Essencial para Homens Estilosos, Uso Doméstico e Barb",
-"preco": 34.88,
-"de": 99.0,
-"desconto": 65,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820l5-mp651wmbdp8ja0",
-"link": "https://s.shopee.com.br/60UBvQECo0",
-"nota": 4.7,
-"vendas": 3245,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-24T10:51:44",
-"loja": null,
-"status": "ativa",
-"cat": "Achados"
-},
-{
-"item": "58212470692",
-"cod": "R37",
-"nome": "Aparador Profissional Masculino com Tela Digital, Elétrico para Corte de Cabelo",
-"preco": 30.99,
-"de": 89.0,
-"desconto": 65,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820lp-mpg02wyemdj9c5",
-"link": "https://s.shopee.com.br/7KzZVmkgMX",
-"nota": 4.6,
-"vendas": 404,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-24T10:50:34",
-"loja": null,
-"status": "ativa",
-"cat": "Beleza"
 }
 ],
 "cupom": [],
@@ -862,6 +824,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB67530059",
+"cod": "R51",
+"nome": "Climatizador Ar Frio Portátil Umidificador De Ar Industrial E Residencial 45 Litros Climatizador Evaporativo Silencioso ",
+"preco": 1229.0,
+"de": 2500.0,
+"desconto": 50,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_989452-MLA112545096292_062026-AB.jpg",
+"link": "https://meli.la/2PUdzjz",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-25T10:54:52",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Saúde e bem-estar"
+},
 {
 "item": "MLB29327397",
 "cod": "R50",
@@ -2172,26 +2153,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB81605861",
-"cod": "R36",
-"nome": "Varal De Chão Grande 3 Andares Dobrável Zelvi Com Rodinhas E Suporte Para Cabides Vertical Para Roupas Apartamento Lavan",
-"preco": 69.0,
-"de": 249.0,
-"desconto": 72,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_644235-MLA120951077307_112026-AB.jpg",
-"link": "https://meli.la/2WRZkow",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-24T10:48:58",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Organização e bolsas"
 }
 ],
-"n_anteriores": 2278
+"n_anteriores": 2281
 }
