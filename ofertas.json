@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-25T01:45:43",
+"atualizado": "2026-12-25T02:08:50",
 "horas": 24,
 "relampago": [
+{
+"item": "58218879284",
+"cod": "R17",
+"nome": "Colchão Inflável Queen Size Com Bomba Inflável De Bateria De Lítio 200*150*22cm Com Encosto Removível Para Proteção",
+"preco": 312.55,
+"de": 1999.0,
+"desconto": 84,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-820lm-mtq8yd9lnh8jb5",
+"link": "https://s.shopee.com.br/AUwcHwzjlM",
+"nota": 4.9,
+"vendas": 210,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-25T01:58:44",
+"loja": null,
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "58261452126",
 "cod": "R13",
@@ -881,6 +900,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB19444510",
+"cod": "R18",
+"nome": "Processador AMD Ryzen 5 5500 Boxed 100-100000457BOX AM4 Zen 3 6 Núcleos 12 Threads 3,6GHz Boost 4,2GHz Cache 19MB TDP 65",
+"preco": 634.4,
+"de": 1220.0,
+"desconto": 48,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_956174-MLA122186941244_122026-AB.jpg",
+"link": "https://meli.la/1sEYkJJ",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-25T02:00:47",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "MLB41085642",
 "cod": "R16",
@@ -2022,5 +2060,5 @@
 "cat": "Achados"
 }
 ],
-"n_anteriores": 2271
+"n_anteriores": 2269
 }
