@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-25T19:22:28",
+"atualizado": "2026-12-25T19:44:28",
 "horas": 24,
 "relampago": [
 {
@@ -653,6 +653,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB69225042",
+"cod": "R06",
+"nome": "Ventilador De Coluna Série 1000 Philips Walita - Cx1225",
+"preco": 379.9,
+"de": 810.0,
+"desconto": 53,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_936072-MLA111275988133_052026-AB.jpg",
+"link": "https://meli.la/2aCaitc",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-25T19:38:28",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Casa e decoração"
+},
 {
 "item": "MLB87759926",
 "cod": "R05",
@@ -2305,26 +2324,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "TVs e Vídeo"
-},
-{
-"item": "MLB47832146",
-"cod": "R83",
-"nome": "Tablet Samsung Galaxy Tab S10 FE 5G 128GB 8GB RAM 10,9 S Pen",
-"preco": 2960.0,
-"de": 5999.0,
-"desconto": 50,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_927031-MLA83864289810_042025-AB.jpg",
-"link": "https://meli.la/2DYSXE8",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-24T19:26:41",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
 }
 ],
-"n_anteriores": 2302
+"n_anteriores": 2303
 }
