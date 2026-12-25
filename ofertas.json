@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-25T17:28:30",
+"atualizado": "2026-12-25T17:34:58",
 "horas": 24,
 "relampago": [
 {
@@ -710,6 +710,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB25165527",
+"cod": "R93",
+"nome": "Ventilador de Parede Ventex Tex6 Oscilante Max Turbo de 60cm Bivolt",
+"preco": 273.27,
+"de": 488.0,
+"desconto": 44,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_740366-MLA122323587984_122026-AB.jpg",
+"link": "https://meli.la/2GAQ74q",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-25T17:31:31",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Casa e decoração"
+},
 {
 "item": "MLB3925474800",
 "cod": "R92",
