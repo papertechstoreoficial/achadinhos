@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-25T06:25:55",
+"atualizado": "2026-12-25T06:46:31",
 "horas": 24,
 "relampago": [
+{
+"item": "58254687759",
+"cod": "R26",
+"nome": "MAIMEITE Modelador De Cachos Alisador De Cabelo E Chapinha 2 Em 1 Mini Alisador Profissional Bivolt Liso/Cachos S638",
+"preco": 92.06,
+"de": 428.0,
+"desconto": 78,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-820lg-msfgivuanz7oc3",
+"link": "https://s.shopee.com.br/5Av6FOZIc0",
+"nota": 4.8,
+"vendas": 225,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-25T06:38:53",
+"loja": null,
+"status": "ativa",
+"cat": "Beleza"
+},
 {
 "item": "45159465233",
 "cod": "R24",
@@ -919,6 +938,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB4136485883",
+"cod": "R27",
+"nome": "Frente Titan 2025 Completa Cg Titan 160 Adaptada 2014 A 2024",
+"preco": 309.7,
+"de": 537.5,
+"desconto": 42,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_717275-MLB101662952393_122025-AB-frente-titan-2025-completa-cg-titan-160-adaptada-2014-a-2024.jpg",
+"link": "https://meli.la/1xMLzeA",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-25T06:41:50",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB75495706",
 "cod": "R25",
@@ -2117,5 +2155,5 @@
 "cat": "Acessórios para celular"
 }
 ],
-"n_anteriores": 2270
+"n_anteriores": 2268
 }
