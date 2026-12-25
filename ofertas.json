@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-25T02:49:13",
+"atualizado": "2026-12-25T03:14:18",
 "horas": 24,
 "relampago": [
+{
+"item": "58204499997",
+"cod": "R21",
+"nome": "Óculos Inteligentes YJ-11 Lentes De Substituição bluetooth De Sol Chamada Para Homens Mulheres",
+"preco": 45.89,
+"de": 189.0,
+"desconto": 76,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/sg-11134201-82610-mk8g638gh2q030",
+"link": "https://s.shopee.com.br/6L73Oo81Bu",
+"nota": 4.7,
+"vendas": 125,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-25T03:04:20",
+"loja": null,
+"status": "ativa",
+"cat": "Fotos e vídeos"
+},
 {
 "item": "58218879284",
 "cod": "R17",
@@ -856,25 +875,6 @@
 "loja": null,
 "status": "ativa",
 "cat": "Cama mesa e banho"
-},
-{
-"item": "22397659876",
-"cod": "R12",
-"nome": "Kit Gamer 5 em 1: Teclado Semi Mecânico Iluminado RGB + Mouse para Jogos + Mouse Pad + Caixa de Som",
-"preco": 93.94,
-"de": 500.0,
-"desconto": 81,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf8f48cbjjet78",
-"link": "https://s.shopee.com.br/7fcPNe7TwQ",
-"nota": 4.8,
-"vendas": 121,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-24T02:53:28",
-"loja": null,
-"status": "ativa",
-"cat": "Fones e áudio"
 }
 ],
 "cupom": [],
@@ -900,6 +900,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB45305465",
+"cod": "R22",
+"nome": "Caixa de Som Portátil Boombox Bluetooth WAAW by Alok Hyperboom 1000 A Prova D’Água 180W",
+"preco": 1167.0,
+"de": 1963.0,
+"desconto": 40,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_730152-MLA100476465356_122025-AB.jpg",
+"link": "https://meli.la/2Gzkawn",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-25T03:05:55",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Fones e áudio"
+},
 {
 "item": "MLB80331394",
 "cod": "R20",
