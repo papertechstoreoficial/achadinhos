@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-25T17:34:58",
+"atualizado": "2026-12-25T17:53:30",
 "horas": 24,
 "relampago": [
 {
@@ -710,6 +710,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB70514531",
+"cod": "R94",
+"nome": "Carregador Portátil Power Bank 20.000mah Turbo Celular Carga Rápida 22.5w Premium Display Visor Grande Universal Usb-c V",
+"preco": 78.99,
+"de": 129.9,
+"desconto": 39,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_957533-MLA124063118235_122026-AB.jpg",
+"link": "https://meli.la/1evBfeU",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-25T17:49:57",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Acessórios para celular"
+},
 {
 "item": "MLB25165527",
 "cod": "R93",
@@ -2286,25 +2305,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "MLB51435621",
-"cod": "R73",
-"nome": "Monitor Gamer Samsung Essential S3, 24\" FHD, 120 Hz, HDMI, Preto",
-"preco": 507.3,
-"de": 899.0,
-"desconto": 43,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_652104-MLA96195278152_102025-AB.jpg",
-"link": "https://meli.la/2S2Wbmo",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-24T17:40:25",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Gamers"
 }
 ],
 "n_anteriores": 2296
