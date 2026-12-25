@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-24T23:18:06",
+"atualizado": "2026-12-24T23:38:16",
 "horas": 24,
 "relampago": [
 {
@@ -805,6 +805,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB47109375",
+"cod": "R06",
+"nome": "Smartphone Samsung Galaxy A36 5G 128GB 6GB RAM Câmera Tripla de até 50MP Selfie de 12MP IP67 Super AMOLED 6.7'' NFC Recu",
+"preco": 1398.0,
+"de": 2212.0,
+"desconto": 36,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_968548-MLA99944961199_112025-AB.jpg",
+"link": "https://meli.la/1g6Q2ew",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-24T23:34:53",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Celulares"
+},
 {
 "item": "MLB53297390",
 "cod": "R05",
@@ -1887,25 +1906,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Tech e informática"
-},
-{
-"item": "MLB63335606",
-"cod": "R06",
-"nome": "Celular Samsung Galaxy A17 5G Com IA, 128gb, 4gb Ram, Câm De 50mp, Tela De 6.7\", Nfc, Ip54 - Preto",
-"preco": 1059.0,
-"de": 1855.0,
-"desconto": 42,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_864503-MLA118251143201_092026-AB.jpg",
-"link": "https://meli.la/2Av1jvN",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-23T23:36:01",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
 }
 ],
 "n_anteriores": 2270
