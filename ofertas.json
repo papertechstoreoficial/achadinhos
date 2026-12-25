@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-25T18:05:42",
+"atualizado": "2026-12-25T18:29:34",
 "horas": 24,
 "relampago": [
 {
@@ -710,6 +710,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB52300325",
+"cod": "R96",
+"nome": "Máquina de Lavar Electrolux 13kg Cesto Inox LDA13 Branco",
+"preco": 1745.0,
+"de": 2399.0,
+"desconto": 27,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_634227-MLA99979901073_112025-AB.jpg",
+"link": "https://meli.la/1Lp46qN",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-25T18:18:10",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB80275098",
 "cod": "R95",
@@ -2286,26 +2305,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB63138902",
-"cod": "R75",
-"nome": "Climatizador Portátil Symphony Ventus 7i Branco de 7 Litros",
-"preco": 414.0,
-"de": 697.79,
-"desconto": 40,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_766506-MLA101263098913_122025-AB.jpg",
-"link": "https://meli.la/2U2YEmc",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-24T18:23:51",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 2297
+"n_anteriores": 2298
 }
