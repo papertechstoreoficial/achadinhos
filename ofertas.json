@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-25T12:27:59",
+"atualizado": "2026-12-25T12:51:33",
 "horas": 24,
 "relampago": [
 {
@@ -862,6 +862,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB62101338",
+"cod": "R62",
+"nome": "Kit Amend Seca Sem Frizz + Acidificante O Queridinho",
+"preco": 59.99,
+"de": 125.27,
+"desconto": 52,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_692277-MLA97684426532_112025-AB.jpg",
+"link": "https://meli.la/24Qqgyu",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-25T12:44:46",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB65276331",
 "cod": "R61",
@@ -2172,26 +2191,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Celulares"
-},
-{
-"item": "MLB45892587",
-"cod": "R47",
-"nome": "Estante Armário Prateleira De Aço 6 Bandeja Organizador Galvanizado Suporta 150kg 190cm X 90cm X 28cm Incolor Galvanizad",
-"preco": 136.99,
-"de": 269.0,
-"desconto": 49,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_816964-MLA116549305441_082026-AB.jpg",
-"link": "https://meli.la/2WNzNaG",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-24T12:40:52",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Organização e bolsas"
 }
 ],
-"n_anteriores": 2283
+"n_anteriores": 2284
 }
