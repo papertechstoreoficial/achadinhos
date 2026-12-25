@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-25T13:32:55",
+"atualizado": "2026-12-25T13:43:10",
 "horas": 24,
 "relampago": [
 {
@@ -799,44 +799,6 @@
 "loja": null,
 "status": "ativa",
 "cat": "Organização e bolsas"
-},
-{
-"item": "23228610296",
-"cod": "R54",
-"nome": "Kit Henê Rená Preto Café 180g C/6",
-"preco": 60.99,
-"de": 168.0,
-"desconto": 64,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/sg-11134201-23030-wjnqxskp66nve6",
-"link": "https://s.shopee.com.br/7pvqIFb48w",
-"nota": 5.0,
-"vendas": 224,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-24T13:38:41",
-"loja": null,
-"status": "ativa",
-"cat": "Achados"
-},
-{
-"item": "23098839073",
-"cod": "R53",
-"nome": "Calça Masculina Slim Alfaiataria Poliamida Elastano Premium Importada",
-"preco": 109.51,
-"de": 352.9,
-"desconto": 69,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/sg-11134201-8259m-mwlobhgrp81z20",
-"link": "https://s.shopee.com.br/9V44HDtHTZ",
-"nota": 4.9,
-"vendas": 110,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-24T13:37:16",
-"loja": null,
-"status": "ativa",
-"cat": "Moda"
 }
 ],
 "cupom": [],
@@ -862,6 +824,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB21571991",
+"cod": "R67",
+"nome": "Box Harry Potter Premium Vermelho (7 Livros em capa dura) - Rowling, J.K. - Rocco - Capa Dura",
+"preco": 445.24,
+"de": 799.9,
+"desconto": 44,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_649900-MLA120804162538_112026-AB.jpg",
+"link": "https://meli.la/2MFstZY",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-25T13:39:14",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB85595088",
 "cod": "R66",
@@ -2172,26 +2153,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB2114663311",
-"cod": "R52",
-"nome": "Smart Tv Philco 60 P60crb 4k Uhd Led Roku Dolby Audio Wi-fi",
-"preco": 2627.0,
-"de": 4999.0,
-"desconto": 47,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_816901-MLB118627270422_102026-AB.jpg",
-"link": "https://meli.la/22KyXot",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-24T13:36:00",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "TVs e Vídeo"
 }
 ],
-"n_anteriores": 2285
+"n_anteriores": 2287
 }
