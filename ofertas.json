@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-25T12:51:33",
+"atualizado": "2026-12-25T13:09:17",
 "horas": 24,
 "relampago": [
 {
@@ -862,6 +862,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB39335649",
+"cod": "R63",
+"nome": "Berço Portátil Infantil Cercado Desmontável 2 Alturas Mosquiteiro Colchonete Até 15kg Lazy Maxi Baby",
+"preco": 378.39,
+"de": 699.99,
+"desconto": 45,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_888998-MLA121095021444_122026-AB.jpg",
+"link": "https://meli.la/1TsvzYE",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-25T13:04:49",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Infantil"
+},
 {
 "item": "MLB62101338",
 "cod": "R62",
@@ -2172,25 +2191,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB1054107103",
-"cod": "R48",
-"nome": "iPhone Air 512 GB - Dourado-claro - somente eSIM - Distribuidor Autorizado",
-"preco": 5669.0,
-"de": 11999.0,
-"desconto": 52,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_880392-MLA95398509144_102025-AB.jpg",
-"link": "https://meli.la/2Dc5VYz",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-24T12:59:11",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
 }
 ],
 "n_anteriores": 2284
