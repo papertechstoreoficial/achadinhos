@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-25T01:24:36",
+"atualizado": "2026-12-25T01:45:43",
 "horas": 24,
 "relampago": [
 {
@@ -881,6 +881,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB41085642",
+"cod": "R16",
+"nome": "Ar-condicionado Portátil Rheem Quente e Frio 12000 Btu Branco",
+"preco": 2999.0,
+"de": 4799.0,
+"desconto": 37,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_867243-MLA99525075268_122025-AB.jpg",
+"link": "https://meli.la/2tYtkzs",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-25T01:39:03",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB74063004",
 "cod": "R15",
@@ -2001,26 +2020,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB37700507",
-"cod": "R10",
-"nome": "Liquidificador Pratic Turbo, Mondial, 550W - L-98-B",
-"preco": 95.04,
-"de": 154.9,
-"desconto": 38,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_929681-MLA99450771766_112025-AB.jpg",
-"link": "https://meli.la/1UZGfhf",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-24T01:35:30",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Cozinha"
 }
 ],
-"n_anteriores": 2270
+"n_anteriores": 2271
 }
