@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-24T20:48:51",
+"atualizado": "2026-12-24T21:08:19",
 "horas": 24,
 "relampago": [
 {
@@ -818,68 +818,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "57712643004",
-"cod": "R93",
-"nome": "Câmera De Segurança Infravermelha À Prova D'água Com 360 ° Luz LED Externa Sem Fio , Wi-Fi 2.4G , G4",
-"preco": 95.95,
-"de": 180.0,
-"desconto": 47,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/cn-11134207-820l4-mpt1m4enf6yqbd",
-"link": "https://s.shopee.com.br/AUwaN7fPUr",
-"nota": 4.6,
-"vendas": 839,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-23T21:08:04",
-"loja": null,
-"status": "ativa",
-"cat": "Fotos e vídeos"
-},
-{
-"item": "49858878639",
-"cod": "R92",
-"nome": "Câmera De Segurança Infravermelha Sem Fio Com Lâmpada À Prova D'água",
-"preco": 95.95,
-"de": 188.9,
-"desconto": 49,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/sg-11134201-81zwf-mn2mmuhxmhoo45",
-"link": "https://s.shopee.com.br/7KzYbExPc3",
-"nota": 4.7,
-"vendas": 956,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-23T21:06:47",
-"loja": null,
-"status": "ativa",
-"cat": "Fotos e vídeos"
-},
-{
-"item": "6775634330",
-"cod": "R91",
-"nome": "Espelho Maquiagem Aumento 10x Dupla Luz Led Organizador Usb",
-"preco": 29.96,
-"de": 62.0,
-"desconto": 52,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/64d27cab088c1d191765295c3e7ebc1c",
-"link": "https://s.shopee.com.br/8Ks5mxrxqt",
-"nota": 4.8,
-"vendas": 1130,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-23T21:05:30",
-"loja": null,
-"status": "ativa",
-"cat": "Beleza"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB56550237",
+"cod": "R90",
+"nome": "Fritadeira Air Fryer Oven 11 Litros 1800w 8 Funções Philco PAF11B",
+"preco": 329.0,
+"de": 530.45,
+"desconto": 37,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_633098-MLA92276027266_092025-AB.jpg",
+"link": "https://meli.la/1EHhAxJ",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-24T21:04:15",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "MLB10640848",
 "cod": "R89",
@@ -1867,26 +1829,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB4217136989",
-"cod": "R90",
-"nome": "Tênis Treino Academia Anti Impacto Original Nb Respirável",
-"preco": 218.86,
-"de": 399.99,
-"desconto": 45,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_733851-MLB114205392329_072026-AB-tnis-treino-academia-anti-impacto-original-nb-respiravel.jpg",
-"link": "https://meli.la/1yTarQC",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-23T21:04:04",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Moda"
 }
 ],
-"n_anteriores": 2266
+"n_anteriores": 2269
 }
