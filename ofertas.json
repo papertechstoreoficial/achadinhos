@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-24T22:26:53",
+"atualizado": "2026-12-24T22:48:09",
 "horas": 24,
 "relampago": [
 {
@@ -823,6 +823,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB4746424594",
+"cod": "R01",
+"nome": "Esmerilhadeira Angular Corte E Desbaste 115mm 850w Makita",
+"preco": 292.0,
+"de": 479.9,
+"desconto": 39,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_639212-MLB121526523243_112026-AB-esmerilhadeira-angular-corte-e-desbaste-115mm-850w-makita.jpg",
+"link": "https://meli.la/2SjqT86",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-24T22:45:04",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB59660744",
 "cod": "R99",
@@ -1886,25 +1905,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Fones e áudio"
-},
-{
-"item": "MLB81242676",
-"cod": "R99",
-"nome": "Ar Condicionado Portátil 3 em 1 com Controle Remoto 10000BTU - Kian Branco",
-"preco": 2011.0,
-"de": 3739.0,
-"desconto": 46,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_916852-MLA120421141571_102026-AB.jpg",
-"link": "https://meli.la/2job68o",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-23T22:34:28",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
 "n_anteriores": 2268
