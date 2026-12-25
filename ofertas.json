@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-25T00:06:13",
+"atualizado": "2026-12-25T00:29:45",
 "horas": 24,
 "relampago": [
+{
+"item": "58251682786",
+"cod": "R11",
+"nome": "Fogareiro Fogão A Gás Portátil Multiuso Com Maleta Para Transporte Acampamento Pesca",
+"preco": 78.96,
+"de": 199.96,
+"desconto": 61,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi1pa8ezcow617",
+"link": "https://s.shopee.com.br/3g6I2Xd2TE",
+"nota": 4.9,
+"vendas": 50,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-25T00:18:52",
+"loja": null,
+"status": "ativa",
+"cat": "Esporte"
+},
 {
 "item": "50002628414",
 "cod": "R08",
@@ -843,6 +862,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB61060326",
+"cod": "R12",
+"nome": "Caixa de som Amplificada Bluetooth Rádio Fm 250w Rms Tws Led Rgb Portatil Sem Fio Usb Tcs300 Cor Preto The Black Tools",
+"preco": 169.97,
+"de": 309.9,
+"desconto": 45,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_761569-MLA99976843717_112025-AB.jpg",
+"link": "https://meli.la/1KXxYrN",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-25T00:23:12",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Fones e áudio"
+},
 {
 "item": "MLB54083752",
 "cod": "R10",
@@ -1944,26 +1982,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Beleza"
-},
-{
-"item": "MLB4656808041",
-"cod": "R08",
-"nome": "Tênis Asics Revelation Original Corrida Macio Envio imediato",
-"preco": 99.9,
-"de": 333.0,
-"desconto": 70,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_693359-MLB105969604982_022026-AB-tnis-asics-revelation-original-corrida-macio-envioimediato.jpg",
-"link": "https://meli.la/1a37sfo",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-24T00:08:47",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Moda"
 }
 ],
-"n_anteriores": 2269
+"n_anteriores": 2270
 }
