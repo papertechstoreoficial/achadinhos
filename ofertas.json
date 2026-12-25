@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-25T19:11:02",
+"atualizado": "2026-12-25T19:22:28",
 "horas": 24,
 "relampago": [
 {
@@ -653,6 +653,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB87759926",
+"cod": "R05",
+"nome": "GODZero Climatizador evaporativo portátil 17L com controle remoto, 3 níveis de velocidade, refresca e umidifica o ar",
+"preco": 739.99,
+"de": 999.0,
+"desconto": 25,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_870036-MLA121761991392_122026-AB.jpg",
+"link": "https://meli.la/1W6Kpsn",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-25T19:12:31",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB85581369",
 "cod": "R04",
