@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-25T07:25:26",
+"atualizado": "2026-12-25T07:48:11",
 "horas": 24,
 "relampago": [
 {
@@ -919,6 +919,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB61977372",
+"cod": "R32",
+"nome": "Climatizador De Ar Frio Portátil Itatiaia 20 Litros 4 Em 1 - Branco",
+"preco": 413.06,
+"de": 649.99,
+"desconto": 36,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_821901-MLA97743187377_112025-AB.jpg",
+"link": "https://meli.la/2mwm2fV",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-25T07:44:04",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB1040287790",
 "cod": "R31",
