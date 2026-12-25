@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-25T15:48:36",
+"atualizado": "2026-12-25T16:00:13",
 "horas": 24,
 "relampago": [
 {
@@ -767,6 +767,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB52936702",
+"cod": "R81",
+"nome": "Notebook Acer Aspire Go 15 com Processador Intel Core i3 13ª Geração 8GB de Memória RAM DDR5 Armazenamento 256GB SSD Tel",
+"preco": 3059.0,
+"de": 4299.0,
+"desconto": 28,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_692920-MLA100061644521_122025-AB.jpg",
+"link": "https://meli.la/2ukq2Ga",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-25T15:56:38",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "MLB23370533",
 "cod": "R80",
