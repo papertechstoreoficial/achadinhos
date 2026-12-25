@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-25T18:40:16",
+"atualizado": "2026-12-25T19:11:02",
 "horas": 24,
 "relampago": [
 {
@@ -653,6 +653,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB85581369",
+"cod": "R04",
+"nome": "Ar Condicionado Hw Aufit Inverter Connect Wi-fi 9k Frio",
+"preco": 1599.0,
+"de": 2150.0,
+"desconto": 25,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_852603-MLA121160930072_122026-AB.jpg",
+"link": "https://meli.la/1cDQ4wS",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-25T19:07:53",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Tech e informática"
+},
 {
 "item": "MLB49822923",
 "cod": "R03",
@@ -2286,83 +2305,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Celulares"
-},
-{
-"item": "MLB19603205",
-"cod": "R82",
-"nome": "Growth Supplements Creatina Monohidratada 100% Pura Pó 250g",
-"preco": 39.9,
-"de": 64.9,
-"desconto": 38,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_662415-MLA97812910758_112025-AB.jpg",
-"link": "https://meli.la/11JVwZP",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-24T19:04:34",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Saúde e bem-estar"
-},
-{
-"item": "MLB16133534",
-"cod": "R81",
-"nome": "Gin Tanqueray London Dry - 750ml",
-"preco": 80.97,
-"de": 131.9,
-"desconto": 38,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_839427-MLA122304453111_112026-AB.jpg",
-"link": "https://meli.la/2Lvgjnv",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-24T18:41:43",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
-},
-{
-"item": "MLB55044657",
-"cod": "R80",
-"nome": "Celular Samsung Galaxy A17 Com Ia, 128gb, 4gb Ram, Câm De 50mp, Tela De 6.7, Nfc, Ip54 - Cinza",
-"preco": 920.55,
-"de": 1499.0,
-"desconto": 38,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_807545-MLA91949036595_092025-AB.jpg",
-"link": "https://meli.la/2n3Rvru",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-24T18:40:52",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
-},
-{
-"item": "MLB64883674",
-"cod": "R79",
-"nome": "Hoverboard skate elétrico 6.5 LED cor roxo galaxia Brinovar",
-"preco": 599.99,
-"de": 997.0,
-"desconto": 39,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_815457-MLB119117431820_112026-AB.jpg",
-"link": "https://meli.la/1UFLDJN",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-24T18:40:21",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 2298
+"n_anteriores": 2302
 }
