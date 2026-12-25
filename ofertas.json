@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-25T02:30:57",
+"atualizado": "2026-12-25T02:49:13",
 "horas": 24,
 "relampago": [
 {
@@ -900,6 +900,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB80331394",
+"cod": "R20",
+"nome": "Ar Condicionado Portátil 3 em 1 com Controle Remoto 9000BTU Branco - Kian",
+"preco": 2218.0,
+"de": 3799.0,
+"desconto": 41,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_980362-MLA119038603021_102026-AB.jpg",
+"link": "https://meli.la/2kJv9K7",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-25T02:45:12",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB83255679",
 "cod": "R19",
@@ -2058,26 +2077,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "MLB80789642",
-"cod": "R11",
-"nome": "Colchão Inflável Northmarch Solteiro, Confortável e Alto, com Bomba Elétrica Integrada e Kit Completo",
-"preco": 271.93,
-"de": 799.0,
-"desconto": 65,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_608236-MLA119977361669_102026-AB.jpg",
-"link": "https://meli.la/2MeZSnW",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-24T02:33:41",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 2269
+"n_anteriores": 2270
 }
