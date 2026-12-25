@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-25T01:02:44",
+"atualizado": "2026-12-25T01:24:36",
 "horas": 24,
 "relampago": [
 {
@@ -881,6 +881,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB74063004",
+"cod": "R15",
+"nome": "Jipe Carrinho Buggy Elétrico Infantil Uvt 12v 4x4 2 Lugares! Cor Branco",
+"preco": 2099.0,
+"de": 3408.0,
+"desconto": 38,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_850463-MLA112316648902_062026-AB.jpg",
+"link": "https://meli.la/1cPcadw",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-25T01:20:01",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Infantil"
+},
 {
 "item": "MLB31541424",
 "cod": "R14",
