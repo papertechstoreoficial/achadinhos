@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-25T11:47:04",
+"atualizado": "2026-12-25T12:12:20",
 "horas": 24,
 "relampago": [
 {
@@ -799,44 +799,6 @@
 "loja": null,
 "status": "ativa",
 "cat": "AUTO - Peças e Acessórios"
-},
-{
-"item": "58267007336",
-"cod": "R43",
-"nome": "KIT 6 HENÊ RENÁ PRETO NATURAL",
-"preco": 60.99,
-"de": 168.0,
-"desconto": 64,
-"origem": "relampago",
-"img": "https://down-br.img.susercontent.com/file/id-11134258-81ztc-me3yjy0bgg02c5",
-"link": "https://s.shopee.com.br/5qAlns18EL",
-"nota": 5.0,
-"vendas": 193,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-24T12:00:43",
-"loja": null,
-"status": "ativa",
-"cat": "Achados"
-},
-{
-"item": "58209495735",
-"cod": "R42",
-"nome": "GOKOCO Escova alisadora alisamento instantâneo aquecimento rápido quatro configurações de temperatura íons negativos 3M",
-"preco": 174.8,
-"de": 500.0,
-"desconto": 65,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820mc-mnjsrg7spix0b3",
-"link": "https://s.shopee.com.br/gSfeHaUbT",
-"nota": 4.9,
-"vendas": 490,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-24T11:59:40",
-"loja": null,
-"status": "ativa",
-"cat": "Achados"
 }
 ],
 "cupom": [],
@@ -862,6 +824,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB62391404",
+"cod": "R57",
+"nome": "Air Fryer Oven Britânia 11L 8 Funções 1800W Painel Digital BAF11A",
+"preco": 329.0,
+"de": 473.1,
+"desconto": 30,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_788191-MLA105750115584_022026-AB.jpg",
+"link": "https://meli.la/1TMAr3s",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-25T12:06:31",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "MLB4096917772",
 "cod": "R56",
@@ -2191,26 +2172,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Casa e decoração"
-},
-{
-"item": "MLB78889321",
-"cod": "R41",
-"nome": "Smartphone Motorola Moto G37 5G - 128GB 4GB RAM + 8GB RAM Boost, Camera 50MP com editor magico, Bateria de 5200 mAh e te",
-"preco": 989.1,
-"de": 2399.0,
-"desconto": 58,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_701453-MLA115696737028_092026-AB.jpg",
-"link": "https://meli.la/28WHRYT",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-24T11:58:22",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
 }
 ],
-"n_anteriores": 2280
+"n_anteriores": 2282
 }
