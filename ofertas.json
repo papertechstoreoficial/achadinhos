@@ -1,7 +1,45 @@
 {
-"atualizado": "2026-12-24T23:38:16",
+"atualizado": "2026-12-25T00:06:13",
 "horas": 24,
 "relampago": [
+{
+"item": "50002628414",
+"cod": "R08",
+"nome": "Kemei 1593 1595 Aparadores De Cabelo Profissional Barbeiro Máquina De Cortar F1-Super Motor Externo Sem Escova Corte",
+"preco": 141.55,
+"de": 364.0,
+"desconto": 61,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/cn-11134207-820l4-mhvmrpfskd8k17",
+"link": "https://s.shopee.com.br/6q3Jmjs6Oi",
+"nota": 4.8,
+"vendas": 106,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-24T23:55:22",
+"loja": null,
+"status": "ativa",
+"cat": "Beleza"
+},
+{
+"item": "58257305905",
+"cod": "R07",
+"nome": "Smartwatch Microwear Ultra 5 Pro 49mm 2 Pulseiras Series 11 IP68 Aprova d'agua Responde Chatgpt GPS",
+"preco": 122.93,
+"de": 319.99,
+"desconto": 62,
+"origem": "relampago",
+"img": "https://cf.shopee.com.br/file/br-11134207-820lx-mm21e7dp01dz2b",
+"link": "https://s.shopee.com.br/5frMOU3lr7",
+"nota": 4.9,
+"vendas": 257,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-24T23:53:46",
+"loja": null,
+"status": "ativa",
+"cat": "Relógios"
+},
 {
 "item": "56602981661",
 "cod": "R03",
@@ -805,6 +843,44 @@
 }
 ],
 "achado": [
+{
+"item": "MLB54083752",
+"cod": "R10",
+"nome": "Piscina Estrutural Mor Estampada 5200 L",
+"preco": 651.93,
+"de": 1499.0,
+"desconto": 56,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_786651-MLA92638699171_092025-AB.jpg",
+"link": "https://meli.la/1qK54o9",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-24T23:58:38",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
+{
+"item": "MLB65119967",
+"cod": "R09",
+"nome": "Projetor portátil EpsonSmart EF-30 Cinza Titanium",
+"preco": 1619.0,
+"de": 4499.0,
+"desconto": 63,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_621975-MLA106257713123_012026-AB.jpg",
+"link": "https://meli.la/192VJmo",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-24T23:57:31",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "TVs e Vídeo"
+},
 {
 "item": "MLB47109375",
 "cod": "R06",
@@ -1887,26 +1963,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "MLB75024289",
-"cod": "R07",
-"nome": "Ar Condicionado Split Tcl Brezeein Ai Branco Wi-fi",
-"preco": 2099.0,
-"de": 3566.0,
-"desconto": 41,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_992017-MLA113004602448_072026-AB.jpg",
-"link": "https://meli.la/1thWTHh",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-23T23:48:30",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Tech e informática"
 }
 ],
-"n_anteriores": 2270
+"n_anteriores": 2269
 }
