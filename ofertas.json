@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-25T14:07:40",
+"atualizado": "2026-12-25T14:22:53",
 "horas": 24,
 "relampago": [
 {
@@ -824,6 +824,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB80713504",
+"cod": "R69",
+"nome": "Caixa De Som Bluetooth6.0 Sabala Dr500 Tws 3 Mais Estéreo 46H 500w 81000mah Portátil Boombox karaoke App ipx6 Potente Hi",
+"preco": 2287.0,
+"de": 3999.0,
+"desconto": 42,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_726286-MLA119814720109_102026-AB.jpg",
+"link": "https://meli.la/18b1xtc",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-25T14:19:16",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Fones e áudio"
+},
 {
 "item": "MLB14594010",
 "cod": "R68",
@@ -2155,5 +2174,5 @@
 "cat": "Celulares"
 }
 ],
-"n_anteriores": 2287
+"n_anteriores": 2286
 }
