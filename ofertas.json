@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-25T08:59:38",
+"atualizado": "2026-12-25T09:25:43",
 "horas": 24,
 "relampago": [
 {
@@ -837,25 +837,6 @@
 "loja": null,
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "58260506423",
-"cod": "R28",
-"nome": "GOKOCO Escova Alisadora placas Alisa mais rápido 4 configurações de calor Cuidado capilar iônico Alisa e cacheia bivolt",
-"preco": 169.1,
-"de": 500.0,
-"desconto": 66,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820la-mqzz44y0gu1284",
-"link": "https://s.shopee.com.br/70MizZrQIn",
-"nota": 4.9,
-"vendas": 300,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-24T09:00:04",
-"loja": null,
-"status": "ativa",
-"cat": "Achados"
 }
 ],
 "cupom": [],
@@ -881,6 +862,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB75994421",
+"cod": "R41",
+"nome": "Samsung Smart TV 50\" Mini LED 4K M75H 26/2027",
+"preco": 2510.0,
+"de": 3799.0,
+"desconto": 33,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_829406-MLA116062248430_092026-AB.jpg",
+"link": "https://meli.la/2EoJnjW",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-25T09:16:28",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "TVs e Vídeo"
+},
 {
 "item": "MLB5732206528",
 "cod": "R40",
@@ -2134,26 +2134,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Celulares"
-},
-{
-"item": "MLB5396883034",
-"cod": "R29",
-"nome": "Calça Cargo Feminina Wide Leg Cintura Alta Jeans Stillger",
-"preco": 59.84,
-"de": 110.9,
-"desconto": 46,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_659521-MLB121241068984_122026-AB-calca-cargo-feminina-wide-leg-cintura-alta-jeans-stillger.jpg",
-"link": "https://meli.la/1sLyfZW",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-24T09:18:19",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Moda"
 }
 ],
-"n_anteriores": 2274
+"n_anteriores": 2276
 }
