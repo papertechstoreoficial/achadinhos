@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-26T18:24:29",
+"atualizado": "2026-12-26T18:30:54",
 "horas": 24,
 "relampago": [
 {
@@ -25,6 +25,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB1027172669",
+"cod": "R44",
+"nome": "Apple iPhone 15 (256 GB) - Preto - Distribuidor Autorizado",
+"preco": 4369.0,
+"de": 8095.0,
+"desconto": 46,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_841858-MLA95934002967_102025-AB.jpg",
+"link": "https://meli.la/2AcB6qx",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T18:25:32",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Celulares"
+},
 {
 "item": "MLB84721396",
 "cod": "R43",
@@ -2762,5 +2781,5 @@
 "cat": "Pet"
 }
 ],
-"n_anteriores": 2352
+"n_anteriores": 2351
 }
