@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-26T19:30:40",
+"atualizado": "2026-12-26T19:53:53",
 "horas": 24,
 "relampago": [
 {
@@ -25,6 +25,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB24591748",
+"cod": "R53",
+"nome": "Sofirn SP35T 3800 lm 280 m Cor Preto 6000 K luz",
+"preco": 250.86,
+"de": 339.0,
+"desconto": 26,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_618675-MLA113240189753_062026-AB.jpg",
+"link": "https://meli.la/2oaN1FS",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T19:47:52",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB65040475",
 "cod": "R52",
@@ -2760,26 +2779,7 @@
 "loja": null,
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "MLB69225042",
-"cod": "R06",
-"nome": "Ventilador De Coluna Série 1000 Philips Walita - Cx1225",
-"preco": 379.9,
-"de": 810.0,
-"desconto": 53,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_936072-MLA111275988133_052026-AB.jpg",
-"link": "https://meli.la/2aCaitc",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-25T19:38:28",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Casa e decoração"
 }
 ],
-"n_anteriores": 2355
+"n_anteriores": 2356
 }
