@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-25T21:22:34",
+"atualizado": "2026-12-25T21:40:18",
 "horas": 24,
 "relampago": [
 {
@@ -615,6 +615,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB61394702",
+"cod": "R15",
+"nome": "Piscina Circular Estrutural Steel Pro 5.000 Litros Bestway Marrom Lisa",
+"preco": 789.9,
+"de": 1299.0,
+"desconto": 39,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_874748-MLA99557462858_122025-AB.jpg",
+"link": "https://meli.la/1Jb2vC1",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-25T21:36:08",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB66772165",
 "cod": "R14",
@@ -2324,25 +2343,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "MLB81048040",
-"cod": "R91",
-"nome": "Smart TV Rig Vizzion 50\" 4K LED com Google TV e Dolby Audio",
-"preco": 1999.0,
-"de": 3199.0,
-"desconto": 37,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_707891-MLA118580356652_102026-AB.jpg",
-"link": "https://meli.la/24Hdt5F",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-24T21:24:27",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "TVs e Vídeo"
 }
 ],
 "n_anteriores": 2308
