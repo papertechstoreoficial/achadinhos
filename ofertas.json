@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-26T13:56:55",
+"atualizado": "2026-12-26T14:06:29",
 "horas": 24,
 "relampago": [
 {
@@ -44,6 +44,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB65684181",
+"cod": "R03",
+"nome": "Ração Quatree Supreme Gatos Castrados Salmão 10kg",
+"preco": 199.11,
+"de": 273.0,
+"desconto": 27,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_967407-MLA121205262827_112026-AB.jpg",
+"link": "https://meli.la/2dz8W7k",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T14:00:24",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Pet"
+},
 {
 "item": "MLB62998911",
 "cod": "R02",
@@ -2513,26 +2532,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Fones e áudio"
-},
-{
-"item": "MLB14594010",
-"cod": "R68",
-"nome": "Panela De Arroz Fast Rice 5 Premium Mondial NPE-08-5X",
-"preco": 137.97,
-"de": 244.9,
-"desconto": 43,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_980379-MLA100008293867_122025-AB.jpg",
-"link": "https://meli.la/19CQ1hr",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-25T13:57:58",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Cozinha"
 }
 ],
-"n_anteriores": 2339
+"n_anteriores": 2340
 }
