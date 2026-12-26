@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-26T18:02:10",
+"atualizado": "2026-12-26T18:24:29",
 "horas": 24,
 "relampago": [
 {
@@ -25,6 +25,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB84721396",
+"cod": "R43",
+"nome": "Monitor LG FHD Gamer & Office com telaIPS 24”, 1ms (MBR), 144Hz nativo, FreeSync, HDR10, sRGB, Modo leitura, Flicker Saf",
+"preco": 529.0,
+"de": 1500.0,
+"desconto": 64,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_750767-MLA120880534596_112026-AB.jpg",
+"link": "https://meli.la/1k9m83o",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T18:17:59",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Gamers"
+},
 {
 "item": "MLB5004194280",
 "cod": "R42",
@@ -2741,25 +2760,6 @@
 "loja": null,
 "status": "ativa",
 "cat": "Pet"
-},
-{
-"item": "MLB52300325",
-"cod": "R96",
-"nome": "Máquina de Lavar Electrolux 13kg Cesto Inox LDA13 Branco",
-"preco": 1745.0,
-"de": 2399.0,
-"desconto": 27,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_634227-MLA99979901073_112025-AB.jpg",
-"link": "https://meli.la/1Lp46qN",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-25T18:18:10",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
 "n_anteriores": 2352
