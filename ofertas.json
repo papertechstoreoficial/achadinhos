@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-26T09:23:04",
+"atualizado": "2026-12-26T09:28:55",
 "horas": 24,
 "relampago": [
 {
@@ -234,6 +234,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB65952157",
+"cod": "R61",
+"nome": "Smartphone Samsung Galaxy A36 5g 128gb 6gb Ram Câmera Tripla De Até 50mp Selfie De 12mp Ip67 Super Amoled 6.7'' Nfc Recu",
+"preco": 1399.0,
+"de": 2538.0,
+"desconto": 44,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_944288-MLA116511342948_092026-AB.jpg",
+"link": "https://meli.la/1CmffVb",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T09:25:09",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Celulares"
+},
 {
 "item": "MLB55829716",
 "cod": "R60",
@@ -2249,5 +2268,5 @@
 "cat": "Achados"
 }
 ],
-"n_anteriores": 2333
+"n_anteriores": 2332
 }
