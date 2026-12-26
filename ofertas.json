@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-26T13:28:54",
+"atualizado": "2026-12-26T13:37:53",
 "horas": 24,
 "relampago": [
 {
@@ -44,6 +44,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB54954113",
+"cod": "R01",
+"nome": "Pneu Pirelli 265/65R17 Scorpion AT Plus Com Letras Brancas",
+"preco": 1112.0,
+"de": 1799.0,
+"desconto": 38,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_879495-MLB121711447936_122026-AB.jpg",
+"link": "https://meli.la/1RtgH6X",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T13:35:06",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "AUTO - Peças e Acessórios"
+},
 {
 "item": "MLB58661685",
 "cod": "R99",
