@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-26T07:20:36",
+"atualizado": "2026-12-26T07:36:30",
 "horas": 24,
 "relampago": [
 {
@@ -291,6 +291,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB66734549",
+"cod": "R45",
+"nome": "Fone de Ouvido Bluetooth TWS Esportivo com Gancho para Academia e Corrida",
+"preco": 49.49,
+"de": 94.9,
+"desconto": 47,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_851890-MLA108089943024_032026-AB.jpg",
+"link": "https://meli.la/1JhvoNT",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T07:32:57",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Fones e áudio"
+},
 {
 "item": "MLB68609492",
 "cod": "R44",
