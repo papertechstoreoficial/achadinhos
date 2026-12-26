@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-26T06:40:14",
+"atualizado": "2026-12-26T06:48:56",
 "horas": 24,
 "relampago": [
 {
@@ -329,6 +329,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB68921537",
+"cod": "R41",
+"nome": "Bicicleta Ergométrica Fitness Para Cardio E Musculação Com Base Cor Preto E Vermelho 8kg Inercia Marca BrusFit",
+"preco": 410.36,
+"de": 1139.0,
+"desconto": 64,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_858795-MLA110164357264_042026-AB.jpg",
+"link": "https://meli.la/2eDDiBs",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T06:44:47",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Esporte"
+},
 {
 "item": "58266329333",
 "cod": "R40",
@@ -2133,26 +2152,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Fones e áudio"
-},
-{
-"item": "MLB4136485883",
-"cod": "R27",
-"nome": "Frente Titan 2025 Completa Cg Titan 160 Adaptada 2014 A 2024",
-"preco": 309.7,
-"de": 537.5,
-"desconto": 42,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_717275-MLB101662952393_122025-AB-frente-titan-2025-completa-cg-titan-160-adaptada-2014-a-2024.jpg",
-"link": "https://meli.la/1xMLzeA",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-25T06:41:50",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 2328
+"n_anteriores": 2329
 }
