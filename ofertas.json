@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-26T15:00:41",
+"atualizado": "2026-12-26T15:18:00",
 "horas": 24,
 "relampago": [
 {
@@ -25,6 +25,44 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "22999372705",
+"cod": "R11",
+"nome": "Organize sua Casa com Estilo: Caixa 140L para Roupas e Tecidos",
+"preco": 16.99,
+"de": 40.45,
+"desconto": 58,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-820mh-mnhg7vturxfo96",
+"link": "https://s.shopee.com.br/6L75nrSAT8",
+"nota": 4.6,
+"vendas": 16540,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T15:13:45",
+"loja": null,
+"status": "ativa",
+"cat": "Achados"
+},
+{
+"item": "20098271687",
+"cod": "R10",
+"nome": "Tiras de Banho de Silicone Esfoliante de Corpo Prática",
+"preco": 12.99,
+"de": 30.21,
+"desconto": 57,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-820lt-mugginkhuayo03",
+"link": "https://s.shopee.com.br/6L75npbdbM",
+"nota": 4.8,
+"vendas": 2500,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T15:13:19",
+"loja": null,
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB11407045",
 "cod": "R09",
@@ -2513,26 +2551,7 @@
 "loja": null,
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB55254425",
-"cod": "R75",
-"nome": "Smartphone Samsung Galaxy A17 8GB 256GB 50MP 6.7\"",
-"preco": 1349.0,
-"de": 2099.0,
-"desconto": 35,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_781103-MLA99983064831_112025-AB.jpg",
-"link": "https://meli.la/1zdUGmh",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-25T15:11:12",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
 }
 ],
-"n_anteriores": 2344
+"n_anteriores": 2345
 }
