@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-26T08:12:28",
+"atualizado": "2026-12-26T08:22:40",
 "horas": 24,
 "relampago": [
 {
@@ -291,6 +291,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB17331957",
+"cod": "R53",
+"nome": "Whisky Johnnie Walker Red Label 1.0L",
+"preco": 74.2,
+"de": 115.9,
+"desconto": 35,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_968730-MLA114116802461_072026-AB.jpg",
+"link": "https://meli.la/2ifYSCH",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T08:16:43",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB61630221",
 "cod": "R52",
@@ -2249,5 +2268,5 @@
 "cat": "Esporte"
 }
 ],
-"n_anteriores": 2328
+"n_anteriores": 2327
 }
