@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-25T20:50:49",
+"atualizado": "2026-12-25T21:22:34",
 "horas": 24,
 "relampago": [
 {
@@ -615,6 +615,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB66772165",
+"cod": "R14",
+"nome": "Ventilador De Teto Com Luz Led Silencioso Controle Remoto 86 Cm 50hz/60hz Branco Abs 3",
+"preco": 279.36,
+"de": 481.67,
+"desconto": 42,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_636178-MLA116363181468_092026-AB.jpg",
+"link": "https://meli.la/1Wy6v5z",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-25T21:12:14",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Casa e decoração"
+},
 {
 "item": "MLB42780995",
 "cod": "R13",
@@ -2324,26 +2343,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "TVs e Vídeo"
-},
-{
-"item": "MLB56550237",
-"cod": "R90",
-"nome": "Fritadeira Air Fryer Oven 11 Litros 1800w 8 Funções Philco PAF11B",
-"preco": 329.0,
-"de": 530.45,
-"desconto": 37,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_633098-MLA92276027266_092025-AB.jpg",
-"link": "https://meli.la/1EHhAxJ",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-24T21:04:15",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Cozinha"
 }
 ],
-"n_anteriores": 2307
+"n_anteriores": 2308
 }
