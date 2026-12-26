@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-26T01:39:40",
+"atualizado": "2026-12-26T01:50:30",
 "horas": 24,
 "relampago": [
 {
@@ -424,6 +424,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB23725797",
+"cod": "R35",
+"nome": "Climatizador De Ar Quente E Frio Com Controle Remoto Philco Cor Branco",
+"preco": 621.1,
+"de": 799.0,
+"desconto": 22,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_689459-MLU73204720786_122023-AB.jpg",
+"link": "https://meli.la/23HZkjj",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T01:44:07",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB67157400",
 "cod": "R34",
@@ -2230,5 +2249,5 @@
 "cat": "Cozinha"
 }
 ],
-"n_anteriores": 2319
+"n_anteriores": 2318
 }
