@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-26T20:36:10",
+"atualizado": "2026-12-26T20:51:31",
 "horas": 24,
 "relampago": [],
 "cupom": [],
@@ -2759,45 +2759,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Casa e decoração"
-},
-{
-"item": "MLB42780995",
-"cod": "R13",
-"nome": "Purificador de Água Gelada Fria e Natural PE15P Electrolux Compacto Eletronico Placa Filtro refil 6 meses ou 3000l Bivol",
-"preco": 589.99,
-"de": 999.9,
-"desconto": 40,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_732498-MLA84535435390_052025-AB.jpg",
-"link": "https://meli.la/17DoAMn",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-25T20:43:00",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
-},
-{
-"item": "MLB37866637",
-"cod": "R12",
-"nome": "Guarda Sol Ombrelone Capri Piscina E Jardim 3m X 3m Chalesco Cor Bege Lisa",
-"preco": 451.0,
-"de": 808.42,
-"desconto": 44,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_823026-MLA109460078637_032026-AB.jpg",
-"link": "https://meli.la/18SiWnW",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-25T20:36:59",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 2360
+"n_anteriores": 2362
 }
