@@ -1,10 +1,29 @@
 {
-"atualizado": "2026-12-26T20:26:55",
+"atualizado": "2026-12-26T20:36:10",
 "horas": 24,
 "relampago": [],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB58590205",
+"cod": "R59",
+"nome": "Smartphone Motorola Edge 60 Neo 5g - 512gb 12gb Ram + 12gb Ram Boost, 50mp Sony Camera Moto Ai E Tela 1.5k Super Hd - Ci",
+"preco": 2399.0,
+"de": 3999.0,
+"desconto": 40,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_865556-MLA100068634689_122025-AB.jpg",
+"link": "https://meli.la/2ZJi5z1",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T20:30:33",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Celulares"
+},
 {
 "item": "MLB50752796",
 "cod": "R58",
@@ -2780,5 +2799,5 @@
 "cat": "Achados"
 }
 ],
-"n_anteriores": 2361
+"n_anteriores": 2360
 }
