@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-26T09:28:55",
+"atualizado": "2026-12-26T09:52:26",
 "horas": 24,
 "relampago": [
 {
@@ -234,6 +234,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB53402717",
+"cod": "R62",
+"nome": "Impressora 3d Creality Hi Cor Cinza-escuro",
+"preco": 2068.0,
+"de": 3698.0,
+"desconto": 44,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_846941-MLA99498368583_112025-AB.jpg",
+"link": "https://meli.la/2mDiKSr",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T09:44:16",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Tech e informática"
+},
 {
 "item": "MLB65952157",
 "cod": "R61",
@@ -2247,26 +2266,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB59571403",
-"cod": "R42",
-"nome": "Ar-condicionado Split 9000 Btu/h Prime Air 9fc Frio Branco",
-"preco": 1682.0,
-"de": 2471.0,
-"desconto": 31,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_969183-MLA99888990131_112025-AB.jpg",
-"link": "https://meli.la/2VkA8Kb",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-25T09:39:59",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 2332
+"n_anteriores": 2333
 }
