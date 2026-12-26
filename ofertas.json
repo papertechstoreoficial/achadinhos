@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-26T01:20:06",
+"atualizado": "2026-12-26T01:39:40",
 "horas": 24,
 "relampago": [
 {
@@ -424,6 +424,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB67157400",
+"cod": "R34",
+"nome": "Impressora 3D Bambu Lab A1 Combo AMS Lite Bivolt",
+"preco": 4073.0,
+"de": 6207.0,
+"desconto": 34,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_655688-MLA108658783524_032026-AB.jpg",
+"link": "https://meli.la/2o68A3L",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T01:32:34",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Tech e informática"
+},
 {
 "item": "MLB66271625",
 "cod": "R33",
@@ -2209,26 +2228,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB41085642",
-"cod": "R16",
-"nome": "Ar-condicionado Portátil Rheem Quente e Frio 12000 Btu Branco",
-"preco": 2999.0,
-"de": 4799.0,
-"desconto": 37,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_867243-MLA99525075268_122025-AB.jpg",
-"link": "https://meli.la/2tYtkzs",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-25T01:39:03",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 2318
+"n_anteriores": 2319
 }
