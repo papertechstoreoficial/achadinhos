@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-26T14:06:29",
+"atualizado": "2026-12-26T14:28:30",
 "horas": 24,
 "relampago": [
 {
@@ -44,6 +44,63 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB1599405",
+"cod": "R06",
+"nome": "Ventilador De Coluna 40cm Super Power Vsp40c 6 Pás 127v",
+"preco": 271.59,
+"de": 409.0,
+"desconto": 33,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_917650-MLB123884708737_122026-AB-ventilador-de-coluna-40cm-super-power-vsp40c-6-pas-127v-40-cm-preto-127v-6.jpg",
+"link": "https://meli.la/15hwjR4",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T14:20:40",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Casa e decoração"
+},
+{
+"item": "22094228471",
+"cod": "R05",
+"nome": "Guarda Chuva Dupla Face Reforçado Contra Raios UV Dobrável Compacto Manual Portátil Secagem Rápida",
+"preco": 19.3,
+"de": 44.88,
+"desconto": 57,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcthhzzdi8zlef",
+"link": "https://s.shopee.com.br/3qPklTZop8",
+"nota": 4.6,
+"vendas": 1354,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T14:18:36",
+"loja": null,
+"status": "ativa",
+"cat": "Achados"
+},
+{
+"item": "22993203986",
+"cod": "R04",
+"nome": "Creatine Protein Bar Display 12 uni - Dark Lab",
+"preco": 78.9,
+"de": 187.86,
+"desconto": 58,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-7r98o-lympor2a2hlhc7",
+"link": "https://s.shopee.com.br/5VXykVhLMQ",
+"nota": 4.9,
+"vendas": 141,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T14:18:08",
+"loja": null,
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB65684181",
 "cod": "R03",
@@ -2513,25 +2570,6 @@
 "loja": null,
 "status": "ativa",
 "cat": "Saúde e bem-estar"
-},
-{
-"item": "MLB80713504",
-"cod": "R69",
-"nome": "Caixa De Som Bluetooth6.0 Sabala Dr500 Tws 3 Mais Estéreo 46H 500w 81000mah Portátil Boombox karaoke App ipx6 Potente Hi",
-"preco": 2287.0,
-"de": 3999.0,
-"desconto": 42,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_726286-MLA119814720109_102026-AB.jpg",
-"link": "https://meli.la/18b1xtc",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-25T14:19:16",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Fones e áudio"
 }
 ],
 "n_anteriores": 2340
