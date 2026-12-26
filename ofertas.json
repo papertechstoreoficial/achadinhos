@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-26T16:25:00",
+"atualizado": "2026-12-26T16:32:00",
 "horas": 24,
 "relampago": [
 {
@@ -25,6 +25,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB15699906",
+"cod": "R27",
+"nome": "Liquidificador Turbo Power Mondial 550W L-99 FR",
+"preco": 100.65,
+"de": 172.9,
+"desconto": 41,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_745491-MLA100000195535_112025-AB.jpg",
+"link": "https://meli.la/1JDH8sb",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T16:26:09",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "MLB26797988",
 "cod": "R26",
@@ -2627,26 +2646,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB68213841",
-"cod": "R86",
-"nome": "Celular Samsung Galaxy A57 5G 128GB, 8GB RAM, Câmera 50MP, IP68, Super AMOLED 6.7\", Recursos AI - Lilás",
-"preco": 1998.0,
-"de": 3799.0,
-"desconto": 47,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_953261-MLA114603178675_072026-AB.jpg",
-"link": "https://meli.la/2tpbynV",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-25T16:27:36",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
 }
 ],
-"n_anteriores": 2349
+"n_anteriores": 2350
 }
