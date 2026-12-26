@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-26T12:24:24",
+"atualizado": "2026-12-26T12:31:11",
 "horas": 24,
 "relampago": [
 {
@@ -82,6 +82,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB51539641",
+"cod": "R84",
+"nome": "Mini Projeto Hy300 Smart Portátil Full Hd 4k Android 11 Wi-fi Bluetooth Mini Projetor Home Theater Cinema Em Casa TV Ima",
+"preco": 179.99,
+"de": 227.32,
+"desconto": 20,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_624953-MLA106205004742_022026-AB.jpg",
+"link": "https://meli.la/1HYDmxL",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T12:25:55",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "TVs e Vídeo"
+},
 {
 "item": "MLB82682796",
 "cod": "R83",
@@ -2304,45 +2323,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB65276331",
-"cod": "R61",
-"nome": "Starlink Mini X Internet Via Satélite Com Antena Mini E Roteador Wi-fi 6",
-"preco": 403.88,
-"de": 569.65,
-"desconto": 29,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_906463-MLA118742749100_102026-AB.jpg",
-"link": "https://meli.la/2f2prFF",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-25T12:25:24",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Tech e informática"
-},
-{
-"item": "MLB19617679",
-"cod": "R60",
-"nome": "Micro-ondas Electrolux Branco 23L Efficient ME23B",
-"preco": 461.3,
-"de": 659.0,
-"desconto": 30,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_742060-MLA99449598594_112025-AB.jpg",
-"link": "https://meli.la/2sLhZdd",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-25T12:25:20",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 2342
+"n_anteriores": 2343
 }
