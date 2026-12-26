@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-26T19:03:24",
+"atualizado": "2026-12-26T19:24:44",
 "horas": 24,
 "relampago": [
 {
@@ -25,6 +25,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB55911008",
+"cod": "R51",
+"nome": "Piscina Inflável Redonda Jilong Avenli de 1000 L, Azul com Kit Reparo",
+"preco": 144.88,
+"de": 204.09,
+"desconto": 29,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_867960-MLB121991004990_122026-AB.jpg",
+"link": "https://meli.la/2phQQAN",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T19:18:06",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB50829128",
 "cod": "R50",
@@ -2741,45 +2760,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Casa e decoração"
-},
-{
-"item": "MLB87759926",
-"cod": "R05",
-"nome": "GODZero Climatizador evaporativo portátil 17L com controle remoto, 3 níveis de velocidade, refresca e umidifica o ar",
-"preco": 739.99,
-"de": 999.0,
-"desconto": 25,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_870036-MLA121761991392_122026-AB.jpg",
-"link": "https://meli.la/1W6Kpsn",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-25T19:12:31",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
-},
-{
-"item": "MLB85581369",
-"cod": "R04",
-"nome": "Ar Condicionado Hw Aufit Inverter Connect Wi-fi 9k Frio",
-"preco": 1599.0,
-"de": 2150.0,
-"desconto": 25,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_852603-MLA121160930072_122026-AB.jpg",
-"link": "https://meli.la/1cDQ4wS",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-25T19:07:53",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Tech e informática"
 }
 ],
-"n_anteriores": 2353
+"n_anteriores": 2355
 }
