@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-26T02:15:52",
+"atualizado": "2026-12-26T02:34:13",
 "horas": 24,
 "relampago": [
 {
@@ -405,6 +405,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB75491465",
+"cod": "R37",
+"nome": "Caixa De Som Sabala 300 200w 39000mah Bluetooth 5.4 Ip65",
+"preco": 1250.0,
+"de": 2399.0,
+"desconto": 47,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_774647-MLA113346618748_072026-AB.jpg",
+"link": "https://meli.la/2yjUzHF",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T02:27:43",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Fones e áudio"
+},
 {
 "item": "MLB4270892783",
 "cod": "R36",
@@ -2209,26 +2228,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB83255679",
-"cod": "R19",
-"nome": "Caixa De Som Boombox Sabala DR-500-2BOOMBOX Bluetooth 6.0 81000mah Tws preto",
-"preco": 2287.0,
-"de": 3999.0,
-"desconto": 42,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_607342-MLA119908403764_112026-AB.jpg",
-"link": "https://meli.la/2JfXFNC",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-25T02:26:30",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Fones e áudio"
 }
 ],
-"n_anteriores": 2320
+"n_anteriores": 2321
 }
