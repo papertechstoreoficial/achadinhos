@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-26T08:56:57",
+"atualizado": "2026-12-26T09:23:04",
 "horas": 24,
 "relampago": [
 {
@@ -234,6 +234,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB55829716",
+"cod": "R60",
+"nome": "Kit 10 Pote De Vidro Marmita Hermético 640ml Freezer Fitness Borossilicato 4 Travas Micro-ondas Azul-Escuro",
+"preco": 93.0,
+"de": 174.0,
+"desconto": 46,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_628438-MLA116953128816_092026-AB.jpg",
+"link": "https://meli.la/1ZM5Vux",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T09:16:01",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "MLB78270054",
 "cod": "R59",
@@ -2228,26 +2247,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB75994421",
-"cod": "R41",
-"nome": "Samsung Smart TV 50\" Mini LED 4K M75H 26/2027",
-"preco": 2510.0,
-"de": 3799.0,
-"desconto": 33,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_829406-MLA116062248430_092026-AB.jpg",
-"link": "https://meli.la/2EoJnjW",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-25T09:16:28",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "TVs e Vídeo"
 }
 ],
-"n_anteriores": 2332
+"n_anteriores": 2333
 }
