@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-26T18:48:26",
+"atualizado": "2026-12-26T19:03:24",
 "horas": 24,
 "relampago": [
 {
@@ -25,6 +25,101 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB50829128",
+"cod": "R50",
+"nome": "Cooktop 5 Bocas A Gás Atlas Agile Up Mega Chama Preto",
+"preco": 416.0,
+"de": 602.07,
+"desconto": 30,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_861641-MLA100053796807_122025-AB.jpg",
+"link": "https://meli.la/2phQQAN",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T18:59:43",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
+{
+"item": "MLB18995413",
+"cod": "R49",
+"nome": "Proteína Black Skull Whey 100% HD em pó sabor Chocolate x 900g",
+"preco": 94.59,
+"de": 149.9,
+"desconto": 36,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_908090-MLB123467972053_122026-AB.jpg",
+"link": "https://meli.la/1zjFJry",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T18:59:41",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Saúde e bem-estar"
+},
+{
+"item": "58256926114",
+"cod": "R48",
+"nome": "Carregador Portátil 5000Mah/10000Mah Indução Sem fio Bateria Carga",
+"preco": 31.93,
+"de": 118.26,
+"desconto": 73,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-820ln-mlske0kwri132f",
+"link": "https://s.shopee.com.br/4fys4BMz8Y",
+"nota": 4.7,
+"vendas": 7402,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T18:57:44",
+"loja": null,
+"status": "ativa",
+"cat": "Acessórios para celular"
+},
+{
+"item": "58200034184",
+"cod": "R47",
+"nome": "Marmita Elétrica Veicular Bivolt P/ Carro Casa Taxi Uber Caminhão 12V 24V 110V 220V C",
+"preco": 54.98,
+"de": 196.36,
+"desconto": 72,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg90u8sbzcas0d",
+"link": "https://s.shopee.com.br/1W1qIKQho0",
+"nota": 4.7,
+"vendas": 1739,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T18:57:17",
+"loja": null,
+"status": "ativa",
+"cat": "AUTO - Peças e Acessórios"
+},
+{
+"item": "22094484158",
+"cod": "R46",
+"nome": "Kit 100 Bolas Natal + Estrela ou Kit 50 Enfeite Árvore Natalina Mista Vermelha Dourada Glitter Lisa",
+"preco": 44.9,
+"de": 149.67,
+"desconto": 70,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/sg-11134201-825ar-muvbeex50h6o62",
+"link": "https://s.shopee.com.br/AKdEoVqN2T",
+"nota": 4.9,
+"vendas": 964,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T18:56:32",
+"loja": null,
+"status": "ativa",
+"cat": "Casa e decoração"
+},
 {
 "item": "MLB53658747",
 "cod": "R45",
@@ -2686,5 +2781,5 @@
 "cat": "Tech e informática"
 }
 ],
-"n_anteriores": 2356
+"n_anteriores": 2353
 }
