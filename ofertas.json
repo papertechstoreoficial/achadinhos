@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-26T17:25:59",
+"atualizado": "2026-12-26T17:31:07",
 "horas": 24,
 "relampago": [
 {
@@ -25,6 +25,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB53283843",
+"cod": "R35",
+"nome": "Ar Cond Split Inverter Midea Ia Ecomaster 18k Btus Frio",
+"preco": 3410.0,
+"de": 4571.0,
+"desconto": 25,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_600836-MLA99450552862_112025-AB.jpg",
+"link": "https://meli.la/1mQWBTM",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T17:27:18",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB6077910",
 "cod": "R34",
