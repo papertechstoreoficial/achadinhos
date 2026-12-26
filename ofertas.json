@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-26T11:27:09",
+"atualizado": "2026-12-26T11:33:24",
 "horas": 24,
 "relampago": [
 {
@@ -120,6 +120,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB18597577",
+"cod": "R77",
+"nome": "Escada Articulada 4x3 Alumínio 3,40m 12 Degraus – Reisam",
+"preco": 474.99,
+"de": 716.36,
+"desconto": 33,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_671272-MLA95703822000_102025-AB.jpg",
+"link": "https://meli.la/1c3kA1F",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T11:29:06",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB64858420",
 "cod": "R76",
