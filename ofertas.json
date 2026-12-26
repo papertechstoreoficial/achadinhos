@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-26T10:54:44",
+"atualizado": "2026-12-26T11:02:44",
 "horas": 24,
 "relampago": [
 {
@@ -158,6 +158,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB26454796",
+"cod": "R72",
+"nome": "Whey Protein Concentrado 100% 900g Refil Dark Lab Sabor Morango",
+"preco": 129.99,
+"de": 499.99,
+"desconto": 74,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_622912-MLA119411606982_112026-AB.jpg",
+"link": "https://meli.la/2WczNcK",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T10:56:19",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Saúde e bem-estar"
+},
 {
 "item": "MLB66452309",
 "cod": "R71",
@@ -2266,25 +2285,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Celulares"
-},
-{
-"item": "MLB67530059",
-"cod": "R51",
-"nome": "Climatizador Ar Frio Portátil Umidificador De Ar Industrial E Residencial 45 Litros Climatizador Evaporativo Silencioso ",
-"preco": 1229.0,
-"de": 2500.0,
-"desconto": 50,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_989452-MLA112545096292_062026-AB.jpg",
-"link": "https://meli.la/2PUdzjz",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-25T10:54:52",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Saúde e bem-estar"
 }
 ],
 "n_anteriores": 2341
