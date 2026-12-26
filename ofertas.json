@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-25T23:32:16",
+"atualizado": "2026-12-25T23:42:11",
 "horas": 24,
 "relampago": [
 {
@@ -500,6 +500,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB69700673",
+"cod": "R27",
+"nome": "Smartphone Motorola Moto G Max 5G 256GB 8GB RAM Câmera Principal 200MP + 8MP Câmera Frontal 32MP Tela 6.8\" Bateria 5200 ",
+"preco": 1799.0,
+"de": 2355.0,
+"desconto": 23,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_698621-MLA110748614648_052026-AB.jpg",
+"link": "https://meli.la/2NquHYQ",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-25T23:39:06",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Celulares"
+},
 {
 "item": "MLB79132070",
 "cod": "R26",
@@ -2266,25 +2285,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "TVs e Vídeo"
-},
-{
-"item": "MLB47109375",
-"cod": "R06",
-"nome": "Smartphone Samsung Galaxy A36 5G 128GB 6GB RAM Câmera Tripla de até 50MP Selfie de 12MP IP67 Super AMOLED 6.7'' NFC Recu",
-"preco": 1398.0,
-"de": 2212.0,
-"desconto": 36,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_968548-MLA99944961199_112025-AB.jpg",
-"link": "https://meli.la/1g6Q2ew",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-24T23:34:53",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
 }
 ],
 "n_anteriores": 2313
