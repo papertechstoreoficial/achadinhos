@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-26T07:52:26",
+"atualizado": "2026-12-26T08:12:28",
 "horas": 24,
 "relampago": [
 {
@@ -291,6 +291,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB61630221",
+"cod": "R52",
+"nome": "Whey Protein Adaptogen Science Tasty Gourmet 3w Em Pó Sabor Original X 900g",
+"preco": 202.35,
+"de": 320.0,
+"desconto": 36,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_786360-MLA117211810828_102026-AB.jpg",
+"link": "https://meli.la/1U1CruC",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T08:04:35",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Saúde e bem-estar"
+},
 {
 "item": "MLB81047200",
 "cod": "R51",
@@ -2228,25 +2247,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Esporte"
-},
-{
-"item": "MLB80540644",
-"cod": "R33",
-"nome": "Fone de Ouvido Inova Bluetooth 6.0 Esportivo, com Gancho e Cancelamento de Ruído IPX5",
-"preco": 78.0,
-"de": 120.0,
-"desconto": 35,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_635982-MLA117703991862_102026-AB.jpg",
-"link": "https://meli.la/1X5zn2r",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-25T08:04:29",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Fones e áudio"
 }
 ],
 "n_anteriores": 2328
