@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-26T06:04:48",
+"atualizado": "2026-12-26T06:19:48",
 "horas": 24,
 "relampago": [
 {
@@ -343,49 +343,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Beleza"
-},
-{
-"item": "45159465233",
-"cod": "R24",
-"nome": "Suporte De Carregamento Rápido 240W | Carregador Dobrável P-D3.1 QC5 Com Para Telefone , Estação De Mesa Portátil Viagen",
-"preco": 22.99,
-"de": 105.95,
-"desconto": 78,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/sg-11134201-820m4-mndqcwt2sbns32",
-"link": "https://s.shopee.com.br/8fUyOJObvl",
-"nota": 4.9,
-"vendas": 237,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-25T06:16:51",
-"loja": null,
-"status": "ativa",
-"cat": "Acessórios para celular"
-},
-{
-"item": "58270521939",
-"cod": "R23",
-"nome": "Protetor Solar TIMMI Beauty 50 FPS PA+++ Aloe Vera 50g Proteção UVB/UVA",
-"preco": 26.99,
-"de": 169.0,
-"desconto": 84,
-"origem": "relampago",
-"img": "https://down-br.img.susercontent.com/file/id-11134258-81ztc-me3yjy0bgg02c5",
-"link": "https://s.shopee.com.br/40j8pd9fgd",
-"nota": 4.9,
-"vendas": 863,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-25T06:15:18",
-"loja": null,
-"status": "ativa",
-"cat": "Beleza"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "23197416358",
+"cod": "R39",
+"nome": "Parafusadeira Furadeira de Impacto Sem Fio 21V Bivolt 110/220V Kit Maleta com 2 Baterias 28 Peças",
+"preco": 134.99,
+"de": 435.45,
+"desconto": 69,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-820m6-mwse3qeciewyc3",
+"link": "https://s.shopee.com.br/3LTTdILRpU",
+"nota": 4.8,
+"vendas": 888,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T06:14:15",
+"loja": null,
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB81001347",
 "cod": "R38",
@@ -2192,5 +2173,5 @@
 "cat": "Saúde e bem-estar"
 }
 ],
-"n_anteriores": 2324
+"n_anteriores": 2326
 }
