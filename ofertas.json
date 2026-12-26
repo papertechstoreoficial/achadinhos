@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-26T12:02:19",
+"atualizado": "2026-12-26T12:24:24",
 "horas": 24,
 "relampago": [
 {
@@ -77,49 +77,30 @@
 "loja": null,
 "status": "ativa",
 "cat": "Saúde e bem-estar"
-},
-{
-"item": "58263468965",
-"cod": "R59",
-"nome": "GOKOCO 3 Em 1 Multifuncional Paramodelar Modelador De Cachos Aparelho Cabelo liso Cachos Curtos E Grandese Ondulados",
-"preco": 298.3,
-"de": 800.0,
-"desconto": 63,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-820l6-msbb78hp1m9w52",
-"link": "https://s.shopee.com.br/LpqsJGAUd",
-"nota": 4.9,
-"vendas": 220,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-25T12:24:19",
-"loja": null,
-"status": "ativa",
-"cat": "Beleza"
-},
-{
-"item": "58202184782",
-"cod": "R58",
-"nome": "Capacete aberto para motocicleta",
-"preco": 94.05,
-"de": 259.99,
-"desconto": 64,
-"origem": "relampago",
-"img": "https://cf.shopee.com.br/file/br-11134207-81ztc-mivud7cfjyf5a8",
-"link": "https://s.shopee.com.br/8poOztbPCc",
-"nota": 4.6,
-"vendas": 291,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-25T12:23:52",
-"loja": null,
-"status": "ativa",
-"cat": "AUTO - Peças e Acessórios"
 }
 ],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB82682796",
+"cod": "R83",
+"nome": "Piscina Inflável Redonda 1400 Litros PVC 1.83 x 1.83m Kit Reparo Válvula Drenagem Wiki Maxi Toys",
+"preco": 159.9,
+"de": 199.9,
+"desconto": 20,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_939877-MLA120072840884_112026-AB.jpg",
+"link": "https://meli.la/2Zt2J1j",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T12:18:17",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB53782017",
 "cod": "R82",
@@ -2361,26 +2342,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB62391404",
-"cod": "R57",
-"nome": "Air Fryer Oven Britânia 11L 8 Funções 1800W Painel Digital BAF11A",
-"preco": 329.0,
-"de": 473.1,
-"desconto": 30,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_788191-MLA105750115584_022026-AB.jpg",
-"link": "https://meli.la/1TMAr3s",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-25T12:06:31",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Cozinha"
 }
 ],
-"n_anteriores": 2340
+"n_anteriores": 2342
 }
