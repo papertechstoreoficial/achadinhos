@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-26T15:57:34",
+"atualizado": "2026-12-26T16:05:08",
 "horas": 24,
 "relampago": [
 {
@@ -25,6 +25,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB67514179",
+"cod": "R25",
+"nome": "Ventilador de Teto 42\" Com Luz LED, 5 Pás, Motor Silencioso e Controle Remoto Para Sala ou Quarto",
+"preco": 242.49,
+"de": 499.0,
+"desconto": 51,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_831739-MLA110058390457_042026-AB.jpg",
+"link": "https://meli.la/2siz3gS",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T15:58:39",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Casa e decoração"
+},
 {
 "item": "MLB25929487",
 "cod": "R24",
@@ -2686,5 +2705,5 @@
 "cat": "AUTO - Peças e Acessórios"
 }
 ],
-"n_anteriores": 2347
+"n_anteriores": 2346
 }
