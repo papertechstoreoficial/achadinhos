@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-26T13:37:53",
+"atualizado": "2026-12-26T13:56:55",
 "horas": 24,
 "relampago": [
 {
@@ -44,6 +44,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB62998911",
+"cod": "R02",
+"nome": "Impressora Multifuncional HP DeskJet Ink Advantage 2975 Colorida 1 USB 2.0 de alta velocidade Wi-Fi de banda dupla - 100",
+"preco": 499.99,
+"de": 712.86,
+"desconto": 29,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_641445-MLA107256158981_022026-AB.jpg",
+"link": "https://meli.la/32ZNreN",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T13:54:25",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Tech e informática"
+},
 {
 "item": "MLB54954113",
 "cod": "R01",
@@ -2513,25 +2532,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB21571991",
-"cod": "R67",
-"nome": "Box Harry Potter Premium Vermelho (7 Livros em capa dura) - Rowling, J.K. - Rocco - Capa Dura",
-"preco": 445.24,
-"de": 799.9,
-"desconto": 44,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_649900-MLA120804162538_112026-AB.jpg",
-"link": "https://meli.la/2MFstZY",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-25T13:39:14",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
 "n_anteriores": 2339
