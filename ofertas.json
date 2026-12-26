@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-25T23:14:50",
+"atualizado": "2026-12-25T23:32:16",
 "horas": 24,
 "relampago": [
 {
@@ -500,6 +500,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB79132070",
+"cod": "R26",
+"nome": "Ar Condicionado Janela Haier 10000 Btus Frio Classe A 127v Branco",
+"preco": 1536.0,
+"de": 1999.0,
+"desconto": 23,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_798884-MLA117438544267_092026-AB.jpg",
+"link": "https://meli.la/1bS1o1a",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-25T23:27:44",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB18393205",
 "cod": "R25",
