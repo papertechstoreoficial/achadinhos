@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-26T14:28:30",
+"atualizado": "2026-12-26T14:34:35",
 "horas": 24,
 "relampago": [
 {
@@ -44,6 +44,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB78996429",
+"cod": "R07",
+"nome": "Piscina Com Armação Circular 3.600l Mor",
+"preco": 619.9,
+"de": 837.37,
+"desconto": 25,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_971196-MLA117243144667_092026-AB.jpg",
+"link": "https://meli.la/15hwjR4",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T14:32:01",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB1599405",
 "cod": "R06",
