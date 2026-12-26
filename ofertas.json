@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-26T19:53:53",
+"atualizado": "2026-12-26T20:01:25",
 "horas": 24,
 "relampago": [
 {
@@ -25,6 +25,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB85175863",
+"cod": "R54",
+"nome": "Triciclo Eletrico Drift Infantil 350w Bluetooth 3 Rodas 8,5 Com Luzes Led Brinquedo Para Passeio Diversão e Lazer das Cr",
+"preco": 1299.0,
+"de": 1624.0,
+"desconto": 20,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_642268-MLA122508998974_122026-AB.jpg",
+"link": "https://meli.la/11FkGed",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T19:57:29",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Infantil"
+},
 {
 "item": "MLB24591748",
 "cod": "R53",
