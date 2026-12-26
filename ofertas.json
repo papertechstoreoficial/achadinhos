@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-26T09:52:26",
+"atualizado": "2026-12-26T09:58:22",
 "horas": 24,
 "relampago": [
 {
@@ -234,6 +234,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB3879196517",
+"cod": "R63",
+"nome": "Bermuda Jeans Feminina Comprida Jorts Cintura Alta Casual",
+"preco": 69.0,
+"de": 109.7,
+"desconto": 37,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_972874-MLB85669656407_062025-AB-bermuda-jeans-feminina-comprida-jorts-cintura-alta-casual.jpg",
+"link": "https://meli.la/1NNWswq",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T09:55:50",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Moda"
+},
 {
 "item": "MLB53402717",
 "cod": "R62",
