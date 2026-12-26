@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-26T14:54:36",
+"atualizado": "2026-12-26T15:00:41",
 "horas": 24,
 "relampago": [
 {
@@ -25,6 +25,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB11407045",
+"cod": "R09",
+"nome": "Cortador De Grama Elétrico Tramontina CE35P 1300w Cor Laranja/preto 220v",
+"preco": 649.39,
+"de": 852.79,
+"desconto": 23,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_763027-MLA99930202519_112025-AB.jpg",
+"link": "https://meli.la/1dqVVFG",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T14:55:49",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB52027456",
 "cod": "R08",
