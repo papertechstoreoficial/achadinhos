@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-26T16:47:29",
+"atualizado": "2026-12-26T17:01:35",
 "horas": 24,
 "relampago": [
 {
@@ -25,6 +25,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB54982411",
+"cod": "R32",
+"nome": "Celular Samsung Galaxy A17 Com Ia, 256gb, 8gb Ram, Câm De 50mp, Tela De 6.7 , Nfc, Ip54 - Azul",
+"preco": 1499.0,
+"de": 2099.0,
+"desconto": 28,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_889169-MLA96868779849_102025-AB.jpg",
+"link": "https://meli.la/2oNNr2u",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T16:57:26",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Celulares"
+},
 {
 "item": "MLB87676689",
 "cod": "R31",
@@ -2646,83 +2665,7 @@
 "loja": null,
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "MLB37317227",
-"cod": "R90",
-"nome": "Purificador de Água Gelada Fria e Natural Motor Compressor reservatório de 1,7L total Alerta troca de Filtro refil 6 mes",
-"preco": 700.0,
-"de": 1549.0,
-"desconto": 54,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_853892-MLA116382970047_082026-AB.jpg",
-"link": "https://meli.la/2Q1z6Mm",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-25T17:01:15",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
-},
-{
-"item": "57317827440",
-"cod": "R89",
-"nome": "Kit Jogo De Tapetes Para Cozinha Passadeira 2 Peças Antiderrapante Belga",
-"preco": 24.99,
-"de": 69.42,
-"desconto": 64,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/br-11134207-820mc-mrn0vckep4at4e",
-"link": "https://s.shopee.com.br/6VQUWTE3Qa",
-"nota": 4.9,
-"vendas": 2161,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-25T16:58:32",
-"loja": null,
-"status": "ativa",
-"cat": "Cozinha"
-},
-{
-"item": "58222557476",
-"cod": "R88",
-"nome": "Varal Suspenso de Aço Inoxidável 40 Prendedores Giratório 360° Multiuso para Meias e Roupas",
-"preco": 25.0,
-"de": 131.58,
-"desconto": 81,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/sg-11134201-8257s-mvbeikff7cwaef",
-"link": "https://s.shopee.com.br/30qcM0wz5R",
-"nota": 4.9,
-"vendas": 154,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-25T16:58:08",
-"loja": null,
-"status": "ativa",
-"cat": "Casa e decoração"
-},
-{
-"item": "MLB25401959",
-"cod": "R87",
-"nome": "Fritadeira Sem Óleo Air Fryer 6L, Mondial, 1900W - AFN-60-BI",
-"preco": 377.99,
-"de": 512.06,
-"desconto": 26,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_833395-MLA100021830151_122025-AB.jpg",
-"link": "https://meli.la/2n4dh9k",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-25T16:47:50",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Cozinha"
 }
 ],
-"n_anteriores": 2348
+"n_anteriores": 2351
 }
