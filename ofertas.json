@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-26T11:33:24",
+"atualizado": "2026-12-26T11:56:30",
 "horas": 24,
 "relampago": [
 {
@@ -120,6 +120,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB22370299",
+"cod": "R78",
+"nome": "Climatizador Industrial Cli45 Pro2-01 45l 210w Ventisol Cor Branco",
+"preco": 1344.0,
+"de": 1781.0,
+"desconto": 24,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_882756-MLA74805955363_022024-AB.jpg",
+"link": "https://meli.la/2fuaJNm",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T11:49:23",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB18597577",
 "cod": "R77",
@@ -2285,26 +2304,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB4096917772",
-"cod": "R56",
-"nome": "Short Masculino Bermuda Praia 2 Bolsos Zíper Secagem Rápida",
-"preco": 29.1,
-"de": 44.99,
-"desconto": 35,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_913708-MLB79953362788_102024-AB-short-masculino-bermuda-praia-2-bolsos-ziper-secagem-rapida.jpg",
-"link": "https://meli.la/2NoEB6g",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-25T11:39:09",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Moda"
 }
 ],
-"n_anteriores": 2341
+"n_anteriores": 2342
 }
