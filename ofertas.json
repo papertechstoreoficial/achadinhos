@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-27T19:09:28",
+"atualizado": "2026-12-27T19:31:16",
 "horas": 24,
 "relampago": [],
 "cupom": [],
@@ -25,6 +25,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB34140594",
+"cod": "R07",
+"nome": "Kit Shampoo + Condicionador Invigo Nutri Enrich Wella 1l Cad",
+"preco": 188.0,
+"de": 397.89,
+"desconto": 52,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_802647-MLA99864314199_112025-AB.jpg",
+"link": "https://meli.la/16eEEZg",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-27T19:23:36",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Beleza"
+},
 {
 "item": "MLB59660744",
 "cod": "R06",
@@ -2912,45 +2931,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB65040475",
-"cod": "R52",
-"nome": "Máquina De Gelo Portátil Em Inox Kookin KNMG-12, Até 12 Kg Por Dia, 9 Cubos Por Ciclo, 2 Tamanhos De Gelo E Função De Au",
-"preco": 510.27,
-"de": 699.0,
-"desconto": 27,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_645494-MLA113797482827_062026-AB.jpg",
-"link": "https://meli.la/23kqe1c",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-26T19:25:33",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
-},
-{
-"item": "MLB55911008",
-"cod": "R51",
-"nome": "Piscina Inflável Redonda Jilong Avenli de 1000 L, Azul com Kit Reparo",
-"preco": 144.88,
-"de": 204.09,
-"desconto": 29,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_867960-MLB121991004990_122026-AB.jpg",
-"link": "https://meli.la/2phQQAN",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-26T19:18:06",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 2445
+"n_anteriores": 2447
 }
