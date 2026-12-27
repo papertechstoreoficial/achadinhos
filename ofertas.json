@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-27T08:18:19",
+"atualizado": "2026-12-27T08:36:00",
 "horas": 24,
 "relampago": [],
 "cupom": [],
@@ -25,6 +25,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB62533637",
+"cod": "R29",
+"nome": "Hoverboard Com Música, Bluetooth E Rodas Iluminadas Cor Violeta",
+"preco": 560.28,
+"de": 945.0,
+"desconto": 40,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_641107-MLA113372088186_072026-AB.jpg",
+"link": "https://meli.la/1LFtKtm",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-27T08:32:51",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB70514530",
 "cod": "R28",
