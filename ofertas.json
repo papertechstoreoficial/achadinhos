@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-27T16:03:47",
+"atualizado": "2026-12-27T16:22:57",
 "horas": 24,
 "relampago": [],
 "cupom": [],
@@ -25,6 +25,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB54014512",
+"cod": "R89",
+"nome": "Roku Streaming Stick Para Tv Hd/fhd Controle Por Voz",
+"preco": 259.9,
+"de": 499.9,
+"desconto": 48,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_947612-MLA99369632726_112025-AB.jpg",
+"link": "https://meli.la/1qbXHpp",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-27T16:18:14",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "TVs e Vídeo"
+},
 {
 "item": "MLB54984333",
 "cod": "R88",
@@ -3083,25 +3102,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB26797988",
-"cod": "R26",
-"nome": "Extratora de Sujeira Portátil WAP Spot Cleaner W3 Borrifa Esfrega e Extrai 1450W de Potência e Bico de Autolimpeza",
-"preco": 505.91,
-"de": 948.57,
-"desconto": 46,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_945436-MLA100025553119_122025-AB.jpg",
-"link": "https://meli.la/1C7is8b",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-26T16:19:29",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
 "n_anteriores": 2432
