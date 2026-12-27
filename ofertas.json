@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-27T01:55:08",
+"atualizado": "2026-12-27T02:05:38",
 "horas": 24,
 "relampago": [],
 "cupom": [],
@@ -3330,26 +3330,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Fones e áudio"
-},
-{
-"item": "MLB4270892783",
-"cod": "R36",
-"nome": "Fone De Ouvido Sem Fio Bluetooth Led Microfone Com Clipe",
-"preco": 62.0,
-"de": 149.0,
-"desconto": 58,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_851849-MLB96130314769_102025-AB-fone-de-ouvido-sem-fio-bluetooth-led-microfone-com-clipe-preto.jpg",
-"link": "https://meli.la/1QSeYFC",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-26T02:03:04",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Fones e áudio"
 }
 ],
-"n_anteriores": 2367
+"n_anteriores": 2368
 }
