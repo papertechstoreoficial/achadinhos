@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-27T09:15:53",
+"atualizado": "2026-12-27T09:25:10",
 "horas": 24,
 "relampago": [],
 "cupom": [],
@@ -25,6 +25,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB58005500",
+"cod": "R36",
+"nome": "Ventilador de Mão Basike, Portátil com Resfriamento a Semicondutor e Bateria 6000mAh",
+"preco": 74.29,
+"de": 112.73,
+"desconto": 34,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_981996-MLA104961989153_012026-AB.jpg",
+"link": "https://meli.la/2py2fPM",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-27T09:21:02",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Casa e decoração"
+},
 {
 "item": "MLB75519511",
 "cod": "R35",
@@ -3292,45 +3311,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Tech e informática"
-},
-{
-"item": "MLB65952157",
-"cod": "R61",
-"nome": "Smartphone Samsung Galaxy A36 5g 128gb 6gb Ram Câmera Tripla De Até 50mp Selfie De 12mp Ip67 Super Amoled 6.7'' Nfc Recu",
-"preco": 1399.0,
-"de": 2538.0,
-"desconto": 44,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_944288-MLA116511342948_092026-AB.jpg",
-"link": "https://meli.la/1CmffVb",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-26T09:25:09",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
-},
-{
-"item": "MLB55829716",
-"cod": "R60",
-"nome": "Kit 10 Pote De Vidro Marmita Hermético 640ml Freezer Fitness Borossilicato 4 Travas Micro-ondas Azul-Escuro",
-"preco": 93.0,
-"de": 174.0,
-"desconto": 46,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_628438-MLA116953128816_092026-AB.jpg",
-"link": "https://meli.la/1ZM5Vux",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-26T09:16:01",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Cozinha"
 }
 ],
-"n_anteriores": 2382
+"n_anteriores": 2384
 }
