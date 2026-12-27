@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-27T00:48:06",
+"atualizado": "2026-12-27T00:58:18",
 "horas": 24,
 "relampago": [],
 "cupom": [],
@@ -25,6 +25,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB17846989",
+"cod": "R09",
+"nome": "Ventilador de Teto Ventex Valen LED 3 Pás MDF Preto 1.1m Diâmetro Silencioso",
+"preco": 208.99,
+"de": 342.0,
+"desconto": 38,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_773043-MLA96155484003_102025-AB.jpg",
+"link": "https://meli.la/1Xh7a3U",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-27T00:55:29",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Casa e decoração"
+},
 {
 "item": "MLB26908451",
 "cod": "R08",
