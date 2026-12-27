@@ -1,10 +1,29 @@
 {
-"atualizado": "2026-12-26T22:24:21",
+"atualizado": "2026-12-26T22:32:07",
 "horas": 24,
 "relampago": [],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB70374952",
+"cod": "R94",
+"nome": "Lixeira Inteligente Automático 16l Para Casas Cozinhas Banho Cinza",
+"preco": 61.99,
+"de": 257.99,
+"desconto": 75,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_688820-MLA112336872333_052026-AB.jpg",
+"link": "https://meli.la/1WmT7eD",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T22:26:29",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "42623430366",
 "cod": "R93",
