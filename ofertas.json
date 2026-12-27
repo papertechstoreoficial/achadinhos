@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-27T09:25:10",
+"atualizado": "2026-12-27T09:48:37",
 "horas": 24,
 "relampago": [],
 "cupom": [],
@@ -25,6 +25,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB16033454",
+"cod": "R37",
+"nome": "No Break Nobreak Ragtech Senoidal Puro 1200VA 840W Bivolt Preto",
+"preco": 700.71,
+"de": 959.88,
+"desconto": 27,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_950602-MLA119738023634_112026-AB.jpg",
+"link": "https://meli.la/1KXSTxx",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-27T09:39:29",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB58005500",
 "cod": "R36",
@@ -3292,26 +3311,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "MLB53402717",
-"cod": "R62",
-"nome": "Impressora 3d Creality Hi Cor Cinza-escuro",
-"preco": 2068.0,
-"de": 3698.0,
-"desconto": 44,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_846941-MLA99498368583_112025-AB.jpg",
-"link": "https://meli.la/2mDiKSr",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-26T09:44:16",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Tech e informática"
 }
 ],
-"n_anteriores": 2384
+"n_anteriores": 2385
 }
