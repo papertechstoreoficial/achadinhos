@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-26T23:58:20",
+"atualizado": "2026-12-27T00:15:03",
 "horas": 24,
 "relampago": [],
 "cupom": [],
@@ -3311,45 +3311,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "MLB22569962",
-"cod": "R31",
-"nome": "Câmera Intelbras iM4 C Wi-Fi Full HD 360°",
-"preco": 194.92,
-"de": 339.9,
-"desconto": 42,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_990761-MLA99963806517_112025-AB.jpg",
-"link": "https://meli.la/1sh7c2o",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-26T00:01:45",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Fotos e vídeos"
-},
-{
-"item": "MLB68085223",
-"cod": "R30",
-"nome": "Celular Samsung Galaxy A37 5g 256gb, 8gb Ram, Câmera 50mp Branco",
-"preco": 1989.0,
-"de": 3899.0,
-"desconto": 48,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_932505-MLA112629935132_062026-AB.jpg",
-"link": "https://meli.la/1MQeZVs",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-26T00:01:41",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
 }
 ],
-"n_anteriores": 2362
+"n_anteriores": 2364
 }
