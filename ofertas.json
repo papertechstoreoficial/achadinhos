@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-27T10:57:33",
+"atualizado": "2026-12-27T11:04:02",
 "horas": 24,
 "relampago": [],
 "cupom": [],
@@ -25,6 +25,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB61862927",
+"cod": "R53",
+"nome": "Jogo De Panelas Induçao Antiaderente Cerâmica 10 Peças Ppg Pfoa Free Grafite",
+"preco": 334.97,
+"de": 683.88,
+"desconto": 51,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_759016-MLA97124665410_112025-AB.jpg",
+"link": "https://meli.la/21m1BLs",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-27T10:59:03",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "MLB60709398",
 "cod": "R52",
@@ -3408,5 +3427,5 @@
 "cat": "Organização e bolsas"
 }
 ],
-"n_anteriores": 2392
+"n_anteriores": 2391
 }
