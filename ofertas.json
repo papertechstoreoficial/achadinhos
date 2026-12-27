@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-27T16:52:24",
+"atualizado": "2026-12-27T17:05:20",
 "horas": 24,
 "relampago": [],
 "cupom": [],
@@ -25,6 +25,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB27988013",
+"cod": "R94",
+"nome": "Armário Aéreo de Cozinha Itatiaia Rose 3 Portas 105 cm Branco",
+"preco": 199.11,
+"de": 275.84,
+"desconto": 27,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_737076-MLA124191106469_122026-AB.jpg",
+"link": "https://meli.la/1LBHoSK",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-27T16:58:17",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "MLB81820039",
 "cod": "R93",
@@ -3064,26 +3083,7 @@
 "loja": null,
 "status": "ativa",
 "cat": "Acessórios para celular"
-},
-{
-"item": "MLB54982411",
-"cod": "R32",
-"nome": "Celular Samsung Galaxy A17 Com Ia, 256gb, 8gb Ram, Câm De 50mp, Tela De 6.7 , Nfc, Ip54 - Azul",
-"preco": 1499.0,
-"de": 2099.0,
-"desconto": 28,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_889169-MLA96868779849_102025-AB.jpg",
-"link": "https://meli.la/2oNNr2u",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-26T16:57:26",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
 }
 ],
-"n_anteriores": 2436
+"n_anteriores": 2437
 }
