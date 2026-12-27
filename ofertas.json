@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-27T06:08:57",
+"atualizado": "2026-12-27T06:25:32",
 "horas": 24,
 "relampago": [],
 "cupom": [],
@@ -25,6 +25,25 @@
 }
 ],
 "achado": [
+{
+"item": "58218003654",
+"cod": "R16",
+"nome": "Desentupidor de Vaso Pia Caixa de Gordura Cozinha Ação Imediata",
+"preco": 7.99,
+"de": 19.97,
+"desconto": 60,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-820le-mvcjwtv0r5du88",
+"link": "https://s.shopee.com.br/8KsBBxEi1o",
+"nota": 4.7,
+"vendas": 1138,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-27T06:22:44",
+"loja": null,
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "MLB23520454",
 "cod": "R15",
@@ -3330,26 +3349,7 @@
 "loja": null,
 "status": "ativa",
 "cat": "Acessórios para celular"
-},
-{
-"item": "23197416358",
-"cod": "R39",
-"nome": "Parafusadeira Furadeira de Impacto Sem Fio 21V Bivolt 110/220V Kit Maleta com 2 Baterias 28 Peças",
-"preco": 134.99,
-"de": 435.45,
-"desconto": 69,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/br-11134207-820m6-mwse3qeciewyc3",
-"link": "https://s.shopee.com.br/3LTTdILRpU",
-"nota": 4.8,
-"vendas": 888,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-26T06:14:15",
-"loja": null,
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 2367
+"n_anteriores": 2368
 }
