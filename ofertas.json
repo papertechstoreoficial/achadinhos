@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-27T13:10:14",
+"atualizado": "2026-12-27T13:38:49",
 "horas": 24,
 "relampago": [],
 "cupom": [],
@@ -25,6 +25,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB71582321",
+"cod": "R76",
+"nome": "Esteira Elétrica Dobrável QBuen para Casa e Apartamento, 2.5HP, 12km/h, Suporta 120kg, Bluetooth, App, Tela LED e Bivolt",
+"preco": 979.98,
+"de": 2799.0,
+"desconto": 65,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_643052-MLB124341750717_122026-AB.jpg",
+"link": "https://meli.la/1rSs4iN",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-27T13:34:27",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "22495070421",
 "cod": "R75",
@@ -3311,45 +3330,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Tech e informática"
-},
-{
-"item": "MLB54954113",
-"cod": "R01",
-"nome": "Pneu Pirelli 265/65R17 Scorpion AT Plus Com Letras Brancas",
-"preco": 1112.0,
-"de": 1799.0,
-"desconto": 38,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_879495-MLB121711447936_122026-AB.jpg",
-"link": "https://meli.la/1RtgH6X",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-26T13:35:06",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "AUTO - Peças e Acessórios"
-},
-{
-"item": "MLB58661685",
-"cod": "R99",
-"nome": "Percarbonato De Sódio 100% Puro | Sem Cloro, Tira Manchas e Branqueador 1kg",
-"preco": 23.1,
-"de": 50.0,
-"desconto": 53,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_852613-MLA122591670645_112026-AB.jpg",
-"link": "https://meli.la/1i1Hq5b",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-26T13:24:09",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 2409
+"n_anteriores": 2411
 }
