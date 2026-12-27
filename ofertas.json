@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-27T02:20:35",
+"atualizado": "2026-12-27T02:38:39",
 "horas": 24,
 "relampago": [],
 "cupom": [],
@@ -25,6 +25,25 @@
 }
 ],
 "achado": [
+{
+"item": "23199020709",
+"cod": "R13",
+"nome": "Cozedor de Ovos Elétrico Portátil Cozinha à Vapor 110V/220V Cores disponíveis （Branco Azul Rosa Amarelo）",
+"preco": 30.98,
+"de": 99.94,
+"desconto": 69,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfytb2po8gzk07",
+"link": "https://s.shopee.com.br/7AgDY67ow4",
+"nota": 4.9,
+"vendas": 4801,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-27T02:33:53",
+"loja": null,
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "MLB17417858",
 "cod": "R12",
@@ -3311,25 +3330,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "TVs e Vídeo"
-},
-{
-"item": "MLB75491465",
-"cod": "R37",
-"nome": "Caixa De Som Sabala 300 200w 39000mah Bluetooth 5.4 Ip65",
-"preco": 1250.0,
-"de": 2399.0,
-"desconto": 47,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_774647-MLA113346618748_072026-AB.jpg",
-"link": "https://meli.la/2yjUzHF",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-26T02:27:43",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Fones e áudio"
 }
 ],
 "n_anteriores": 2368
