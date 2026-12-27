@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-27T00:28:17",
+"atualizado": "2026-12-27T00:48:06",
 "horas": 24,
 "relampago": [],
 "cupom": [],
@@ -25,6 +25,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB26908451",
+"cod": "R08",
+"nome": "Umidificador De Ar Ultrassônico Umi Pop Health Dellamed Bivolt",
+"preco": 69.9,
+"de": 129.0,
+"desconto": 45,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_796573-MLU78868626071_092024-AB.jpg",
+"link": "https://meli.la/2sYcMUo",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-27T00:44:34",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Saúde e bem-estar"
+},
 {
 "item": "58211414156",
 "cod": "R07",
@@ -3311,26 +3330,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB4903101001",
-"cod": "R32",
-"nome": "Kit 10 Cuecas Boxer Sem Costura Polo Wear Sortido",
-"preco": 95.0,
-"de": 149.9,
-"desconto": 36,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_645529-MLB114653565895_072026-AB-kit-10-cuecas-boxer-sem-costura-polo-wear-sortido.jpg",
-"link": "https://meli.la/1tswzaJ",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-26T00:46:11",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Moda"
 }
 ],
-"n_anteriores": 2363
+"n_anteriores": 2364
 }
