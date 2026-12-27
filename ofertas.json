@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-27T08:36:00",
+"atualizado": "2026-12-27T08:46:29",
 "horas": 24,
 "relampago": [],
 "cupom": [],
@@ -25,6 +25,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB80743912",
+"cod": "R30",
+"nome": "Caixa De Som Bluetooth Potente 140w Basike Boombox Portátil Sem Fio Bateria 12000mAh Com A Prova D'agua,Luz Led Rgb, Bas",
+"preco": 426.56,
+"de": 774.16,
+"desconto": 44,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_603413-MLA118246232754_102026-AB.jpg",
+"link": "https://meli.la/1S5e4Va",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-27T08:43:48",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Fones e áudio"
+},
 {
 "item": "MLB62533637",
 "cod": "R29",
@@ -3311,25 +3330,6 @@
 "loja": null,
 "status": "ativa",
 "cat": "Casa e decoração"
-},
-{
-"item": "MLB45254298",
-"cod": "R54",
-"nome": "Tv Stick Android Streaming Hdmi Wifi 4k 128gb",
-"preco": 137.94,
-"de": 209.0,
-"desconto": 34,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_736919-MLA95970509444_102025-AB.jpg",
-"link": "https://meli.la/21tr1mQ",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-26T08:37:50",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "TVs e Vídeo"
 }
 ],
 "n_anteriores": 2379
