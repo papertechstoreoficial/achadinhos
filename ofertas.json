@@ -1,10 +1,29 @@
 {
-"atualizado": "2026-12-26T22:53:42",
+"atualizado": "2026-12-26T22:59:37",
 "horas": 24,
 "relampago": [],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB6107536426",
+"cod": "R96",
+"nome": "Kit 2 Ventiladores 70cm Bivolt 3 Pás Industrial 270w Goar",
+"preco": 929.99,
+"de": 1714.0,
+"desconto": 45,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_771151-MLB114324233556_082026-AB-kit-2-ventiladores-70cm-bivolt-3-pas-industrial-270w-goar-50-cm-preto-127220v-3.jpg",
+"link": "https://meli.la/2vtiLsk",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T22:55:08",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Casa e decoração"
+},
 {
 "item": "MLB58550876",
 "cod": "R95",
