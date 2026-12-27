@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-27T11:32:49",
+"atualizado": "2026-12-27T11:53:44",
 "horas": 24,
 "relampago": [],
 "cupom": [],
@@ -25,6 +25,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB80562184",
+"cod": "R59",
+"nome": "Supercoffee 3.0 380g Em Pó Creme De Avelã Caffeine Army",
+"preco": 172.0,
+"de": 216.9,
+"desconto": 20,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_713089-MLA124103602637_122026-AB.jpg",
+"link": "https://meli.la/14Do7sS",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-27T11:48:06",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Beleza"
+},
 {
 "item": "MLB88830067",
 "cod": "R58",
@@ -3406,26 +3425,7 @@
 "loja": null,
 "status": "ativa",
 "cat": "Casa e decoração"
-},
-{
-"item": "MLB22370299",
-"cod": "R78",
-"nome": "Climatizador Industrial Cli45 Pro2-01 45l 210w Ventisol Cor Branco",
-"preco": 1344.0,
-"de": 1781.0,
-"desconto": 24,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_882756-MLA74805955363_022024-AB.jpg",
-"link": "https://meli.la/2fuaJNm",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-26T11:49:23",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 2394
+"n_anteriores": 2395
 }
