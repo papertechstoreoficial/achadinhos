@@ -1,10 +1,29 @@
 {
-"atualizado": "2026-12-26T23:27:41",
+"atualizado": "2026-12-26T23:49:35",
 "horas": 24,
 "relampago": [],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB67488397",
+"cod": "R03",
+"nome": "Máquina De Gelo Easy Ice 12kg Com Painel De Led Branca Elgin Branco",
+"preco": 490.49,
+"de": 669.0,
+"desconto": 26,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_980963-MLA109926250237_042026-AB.jpg",
+"link": "https://meli.la/16sgWqC",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T23:42:44",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB63335697",
 "cod": "R02",
@@ -3291,45 +3310,7 @@
 "loja": null,
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB69700673",
-"cod": "R27",
-"nome": "Smartphone Motorola Moto G Max 5G 256GB 8GB RAM Câmera Principal 200MP + 8MP Câmera Frontal 32MP Tela 6.8\" Bateria 5200 ",
-"preco": 1799.0,
-"de": 2355.0,
-"desconto": 23,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_698621-MLA110748614648_052026-AB.jpg",
-"link": "https://meli.la/2NquHYQ",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-25T23:39:06",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
-},
-{
-"item": "MLB79132070",
-"cod": "R26",
-"nome": "Ar Condicionado Janela Haier 10000 Btus Frio Classe A 127v Branco",
-"preco": 1536.0,
-"de": 1999.0,
-"desconto": 23,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_798884-MLA117438544267_092026-AB.jpg",
-"link": "https://meli.la/1bS1o1a",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-25T23:27:44",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 2358
+"n_anteriores": 2360
 }
