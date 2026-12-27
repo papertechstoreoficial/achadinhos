@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-27T07:17:28",
+"atualizado": "2026-12-27T07:38:35",
 "horas": 24,
 "relampago": [],
 "cupom": [],
@@ -25,6 +25,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB67529458",
+"cod": "R21",
+"nome": "Climatizador Ar Frio Portátil Umidificador De Ar Industrial E Residencial 20 Litros Climatizador Evaporativo Silencioso ",
+"preco": 717.49,
+"de": 1433.0,
+"desconto": 49,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_732998-MLA112544922620_062026-AB.jpg",
+"link": "https://meli.la/1mTUqMh",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-27T07:33:42",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Saúde e bem-estar"
+},
 {
 "item": "MLB5651587381",
 "cod": "R20",
@@ -3311,26 +3330,7 @@
 "loja": null,
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB66734549",
-"cod": "R45",
-"nome": "Fone de Ouvido Bluetooth TWS Esportivo com Gancho para Academia e Corrida",
-"preco": 49.49,
-"de": 94.9,
-"desconto": 47,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_851890-MLA108089943024_032026-AB.jpg",
-"link": "https://meli.la/1JhvoNT",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-26T07:32:57",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Fones e áudio"
 }
 ],
-"n_anteriores": 2372
+"n_anteriores": 2373
 }
