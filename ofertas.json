@@ -1,10 +1,29 @@
 {
-"atualizado": "2026-12-26T23:18:10",
+"atualizado": "2026-12-26T23:27:41",
 "horas": 24,
 "relampago": [],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB63335697",
+"cod": "R02",
+"nome": "Cadeira Escritorio Ajustavel Apoio Braço Tecido Respiravel Preto",
+"preco": 194.11,
+"de": 288.9,
+"desconto": 32,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_964975-MLA101905163275_122025-AB.jpg",
+"link": "https://meli.la/1drw5UL",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-26T23:23:42",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB63331544",
 "cod": "R01",
