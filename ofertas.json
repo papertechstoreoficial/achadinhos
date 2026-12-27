@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-27T16:22:57",
+"atualizado": "2026-12-27T16:31:08",
 "horas": 24,
 "relampago": [],
 "cupom": [],
@@ -25,6 +25,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB8046621448",
+"cod": "R90",
+"nome": "Ar Condicionado Elgin Eco Pro Inverter Connect 9000 Btu 220v",
+"preco": 1898.0,
+"de": 2882.0,
+"desconto": 34,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_952634-MLB122287747343_112026-AB-ar-condicionado-elgin-eco-pro-inverter-connect-9000-btu-220v-220v.jpg",
+"link": "https://meli.la/1qwrxXU",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-27T16:24:37",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB54014512",
 "cod": "R89",
@@ -3083,26 +3102,7 @@
 "loja": null,
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB15699906",
-"cod": "R27",
-"nome": "Liquidificador Turbo Power Mondial 550W L-99 FR",
-"preco": 100.65,
-"de": 172.9,
-"desconto": 41,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_745491-MLA100000195535_112025-AB.jpg",
-"link": "https://meli.la/1JDH8sb",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-26T16:26:09",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Cozinha"
 }
 ],
-"n_anteriores": 2432
+"n_anteriores": 2433
 }
