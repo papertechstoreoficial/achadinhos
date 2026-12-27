@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-27T06:42:18",
+"atualizado": "2026-12-27T07:07:16",
 "horas": 24,
 "relampago": [],
 "cupom": [],
@@ -25,6 +25,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB73186589",
+"cod": "R18",
+"nome": "Sérum Facial Anti-idade Peptídeo Cobre Zencial 30ml Todo Tipo De Pele Dia/noite",
+"preco": 147.9,
+"de": 399.0,
+"desconto": 62,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_742433-MLA116412953906_092026-AB.jpg",
+"link": "https://meli.la/1yhiNdt",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-27T06:58:39",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Beleza"
+},
 {
 "item": "MLB5225236028",
 "cod": "R17",
@@ -3292,64 +3311,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB1010954920",
-"cod": "R43",
-"nome": "Kit 6 Cuecas Lupo Boxer Box Sem Costura Basic Microfibra",
-"preco": 132.76,
-"de": 288.63,
-"desconto": 54,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_600424-MLB119244521316_112026-AB-kit-6-cuecas-lupo-boxer-box-sem-costura-basic-microfibra.jpg",
-"link": "https://meli.la/1W4rSJn",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-26T07:03:13",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Moda"
-},
-{
-"item": "46416304631",
-"cod": "R42",
-"nome": "Espelho Flame Com Moldura Em Couro Orgânico Hall Sala Closet Quarto Luxo",
-"preco": 49.0,
-"de": 272.22,
-"desconto": 82,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/br-11134207-820m8-ms35tbxdrqiu49",
-"link": "https://s.shopee.com.br/4LM0sSVI3J",
-"nota": 4.7,
-"vendas": 3949,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-26T07:02:42",
-"loja": null,
-"status": "ativa",
-"cat": "Casa e decoração"
-},
-{
-"item": "MLB68921537",
-"cod": "R41",
-"nome": "Bicicleta Ergométrica Fitness Para Cardio E Musculação Com Base Cor Preto E Vermelho 8kg Inercia Marca BrusFit",
-"preco": 410.36,
-"de": 1139.0,
-"desconto": 64,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_858795-MLA110164357264_042026-AB.jpg",
-"link": "https://meli.la/2eDDiBs",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-26T06:44:47",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Esporte"
 }
 ],
-"n_anteriores": 2368
+"n_anteriores": 2371
 }
