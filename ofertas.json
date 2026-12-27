@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-27T15:41:11",
+"atualizado": "2026-12-27T15:56:37",
 "horas": 24,
 "relampago": [],
 "cupom": [],
@@ -25,6 +25,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB4689433023",
+"cod": "R84",
+"nome": "Kit 6 Cuecas Boxer Sem Costura Polo Wear Microfibra",
+"preco": 58.53,
+"de": 99.99,
+"desconto": 41,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_811713-MLB111942331663_052026-AB-kit-6-cuecas-boxer-sem-costura-polo-wear-microfibra.jpg",
+"link": "https://meli.la/2zadUar",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-27T15:54:46",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Moda"
+},
 {
 "item": "MLB4212353409",
 "cod": "R83",
@@ -3026,25 +3045,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Casa e decoração"
-},
-{
-"item": "MLB25929487",
-"cod": "R24",
-"nome": "Creatina Monohidratada 1kg 100% Pura - Dark Lab",
-"preco": 68.99,
-"de": 159.9,
-"desconto": 56,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_603981-MLA115262802698_082026-AB.jpg",
-"link": "https://meli.la/1jVVYoL",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-26T15:48:58",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Saúde e bem-estar"
 }
 ],
 "n_anteriores": 2432
