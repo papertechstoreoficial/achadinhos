@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-27T11:53:44",
+"atualizado": "2026-12-27T11:57:52",
 "horas": 24,
 "relampago": [],
 "cupom": [],
@@ -25,6 +25,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB42684445",
+"cod": "R60",
+"nome": "SuperCoffee Língua de Gato - Economic Size (380g) - Caffeine Army",
+"preco": 180.0,
+"de": 226.9,
+"desconto": 20,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_748138-MLA121670658217_112026-AB.jpg",
+"link": "https://meli.la/1eqp1NL",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-27T11:55:12",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Pet"
+},
 {
 "item": "MLB80562184",
 "cod": "R59",
