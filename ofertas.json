@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-27T18:13:57",
+"atualizado": "2026-12-27T18:42:52",
 "horas": 24,
 "relampago": [],
 "cupom": [],
@@ -25,6 +25,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB66914508",
+"cod": "R99",
+"nome": "Cadeira De Praia Alumínio Alta Preta Jardim Piscina Mor Preto",
+"preco": 77.99,
+"de": 110.0,
+"desconto": 29,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_946549-MLA108658658292_032026-AB.jpg",
+"link": "https://meli.la/2jZdwfo",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-27T18:37:34",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB7143036284",
 "cod": "R98",
@@ -2931,45 +2950,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Fones e áudio"
-},
-{
-"item": "MLB1027172669",
-"cod": "R44",
-"nome": "Apple iPhone 15 (256 GB) - Preto - Distribuidor Autorizado",
-"preco": 4369.0,
-"de": 8095.0,
-"desconto": 46,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_841858-MLA95934002967_102025-AB.jpg",
-"link": "https://meli.la/2AcB6qx",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-26T18:25:32",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
-},
-{
-"item": "MLB84721396",
-"cod": "R43",
-"nome": "Monitor LG FHD Gamer & Office com telaIPS 24”, 1ms (MBR), 144Hz nativo, FreeSync, HDR10, sRGB, Modo leitura, Flicker Saf",
-"preco": 529.0,
-"de": 1500.0,
-"desconto": 64,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_750767-MLA120880534596_112026-AB.jpg",
-"link": "https://meli.la/1k9m83o",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-26T18:17:59",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Gamers"
 }
 ],
-"n_anteriores": 2443
+"n_anteriores": 2444
 }
