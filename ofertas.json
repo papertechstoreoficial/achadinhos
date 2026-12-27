@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-27T09:48:37",
+"atualizado": "2026-12-27T09:55:13",
 "horas": 24,
 "relampago": [],
 "cupom": [],
@@ -25,6 +25,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB74263984",
+"cod": "R38",
+"nome": "Ventilador De Coluna Turbo Silencioso Oscilante Potente 43 Cm Preto Plástico 4",
+"preco": 154.9,
+"de": 196.0,
+"desconto": 20,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_646300-MLA117043397202_102026-AB.jpg",
+"link": "https://meli.la/15GxcgH",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-27T09:52:26",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Casa e decoração"
+},
 {
 "item": "MLB16033454",
 "cod": "R37",
