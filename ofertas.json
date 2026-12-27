@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-27T01:16:33",
+"atualizado": "2026-12-27T01:32:18",
 "horas": 24,
 "relampago": [],
 "cupom": [],
@@ -25,6 +25,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB62565606",
+"cod": "R11",
+"nome": "Roçadeira Gasolina 75cc Profissional 6 Em 1 Com 80 Dentes",
+"preco": 555.93,
+"de": 799.0,
+"desconto": 30,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_962765-MLA99155008484_112025-AB.jpg",
+"link": "https://meli.la/2eLiz2G",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-27T01:25:19",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB64090053",
 "cod": "R10",
