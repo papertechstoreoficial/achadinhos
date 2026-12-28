@@ -1,30 +1,29 @@
 {
-"atualizado": "2026-12-27T23:52:44",
+"atualizado": "2026-12-28T00:11:31",
 "horas": 24,
 "relampago": [],
 "cupom": [],
-"frete": [
+"frete": [],
+"achado": [
 {
-"item": "MLB74731650",
-"cod": "R06",
-"nome": "Piscina Inflável 3.400 Litros Mor Com Kit Reparo Azul",
-"preco": 284.05,
-"de": 376.0,
-"desconto": 24,
+"item": "MLB70108915",
+"cod": "R45",
+"nome": "Samsung Galaxy A37 5g 8gb RAM 256Gb Lavanda",
+"preco": 1989.0,
+"de": 3899.0,
+"desconto": 48,
 "origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_850482-MLA113974079375_062026-AB.jpg",
-"link": "https://meli.la/1XxpPJY",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_874713-MLA110548543683_042026-AB.jpg",
+"link": "https://meli.la/1pmX3U7",
 "nota": null,
 "vendas": 0,
-"frete_gratis": true,
+"frete_gratis": false,
 "cupom": false,
-"quando": "2026-12-26T23:54:36",
+"quando": "2026-12-28T00:07:36",
 "loja": "Mercado Livre",
 "status": "ativa",
-"cat": "Achados"
-}
-],
-"achado": [
+"cat": "Celulares"
+},
 {
 "item": "MLB81076248",
 "cod": "R44",
@@ -2627,64 +2626,7 @@
 "loja": null,
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB74731650",
-"cod": "R06",
-"nome": "Piscina Inflável 3.400 Litros Mor Com Kit Reparo Azul",
-"preco": 284.05,
-"de": 376.0,
-"desconto": 24,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_850482-MLA113974079375_062026-AB.jpg",
-"link": "https://meli.la/1XxpPJY",
-"nota": null,
-"vendas": 0,
-"frete_gratis": true,
-"cupom": false,
-"quando": "2026-12-26T23:54:36",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
-},
-{
-"item": "58202231060",
-"cod": "R05",
-"nome": "Novo Smartwatch Relógio Inteligente Assistente De Voz Bluetooth Chamada À Prova D'água Homens Mulheres Fitness Esportivo",
-"preco": 78.6,
-"de": 151.15,
-"desconto": 48,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/br-11134207-81z1k-mifw3g727rb70d",
-"link": "https://s.shopee.com.br/2gDo0qvdvV",
-"nota": 4.7,
-"vendas": 2386,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-26T23:54:05",
-"loja": null,
-"status": "ativa",
-"cat": "Relógios"
-},
-{
-"item": "58262596606",
-"cod": "R04",
-"nome": "Kit 3 Quadros Sala E Quarto Moderno Vasos Com Flores Douradas Moldura Elegante Tela Decorativa Paleta Preta E Ouro",
-"preco": 28.9,
-"de": 55.58,
-"desconto": 48,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/br-11134207-820lj-murriqbnllohca",
-"link": "https://s.shopee.com.br/AKdF8uTg25",
-"nota": 4.7,
-"vendas": 2777,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-26T23:53:33",
-"loja": null,
-"status": "ativa",
-"cat": "Casa e decoração"
 }
 ],
-"n_anteriores": 2476
+"n_anteriores": 2478
 }
