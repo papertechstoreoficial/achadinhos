@@ -1,10 +1,49 @@
 {
-"atualizado": "2026-12-28T17:13:47",
+"atualizado": "2026-12-28T17:21:06",
 "horas": 24,
 "relampago": [],
 "cupom": [],
-"frete": [],
+"frete": [
+{
+"item": "MLB78312988",
+"cod": "R03",
+"nome": "Notebook HP 200 G2i Intel Core 3 100U 16\" Com 8GB RAM e SSD de 256GB",
+"preco": 3099.0,
+"de": 4493.0,
+"desconto": 31,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_722710-MLA116718642433_082026-AB.jpg",
+"link": "https://meli.la/2QpdFoX",
+"nota": null,
+"vendas": 0,
+"frete_gratis": true,
+"cupom": false,
+"quando": "2026-12-28T17:16:18",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Tech e informática"
+}
+],
 "achado": [
+{
+"item": "MLB78312988",
+"cod": "R03",
+"nome": "Notebook HP 200 G2i Intel Core 3 100U 16\" Com 8GB RAM e SSD de 256GB",
+"preco": 3099.0,
+"de": 4493.0,
+"desconto": 31,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_722710-MLA116718642433_082026-AB.jpg",
+"link": "https://meli.la/2QpdFoX",
+"nota": null,
+"vendas": 0,
+"frete_gratis": true,
+"cupom": false,
+"quando": "2026-12-28T17:16:18",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Tech e informática"
+},
 {
 "item": "MLB5739053570",
 "cod": "R02",
@@ -1980,45 +2019,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Celulares"
-},
-{
-"item": "MLB5513844630",
-"cod": "R96",
-"nome": "Camisa Polo Tommy Masculina",
-"preco": 145.79,
-"de": 350.0,
-"desconto": 58,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_702222-MLB106597080109_022026-AB-camisa-polo-tommy-masculina.jpg",
-"link": "https://meli.la/1CjMrLV",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-27T17:18:58",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Moda"
-},
-{
-"item": "22398543547",
-"cod": "R95",
-"nome": "Blusa Regata Feminina do G1 ao G5 Regata PLUS SIZE DUNA TOP",
-"preco": 24.99,
-"de": 44.62,
-"desconto": 44,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/br-11134207-820lx-mmqva92gkirr28",
-"link": "https://s.shopee.com.br/8AYlieVqMi",
-"nota": 4.7,
-"vendas": 5494,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-27T17:18:03",
-"loja": null,
-"status": "ativa",
-"cat": "Moda"
 }
 ],
-"n_anteriores": 2540
+"n_anteriores": 2542
 }
