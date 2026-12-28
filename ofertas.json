@@ -1,10 +1,29 @@
 {
-"atualizado": "2026-12-28T10:29:20",
+"atualizado": "2026-12-28T10:50:52",
 "horas": 24,
 "relampago": [],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB17384486",
+"cod": "R81",
+"nome": "Whisky Ballantine's Finest Blended 1L Escoces",
+"preco": 64.47,
+"de": 94.7,
+"desconto": 31,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_847272-MLA114117651367_072026-AB.jpg",
+"link": "https://meli.la/1EFaDPt",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-28T10:43:19",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB60416809",
 "cod": "R80",
@@ -2417,26 +2436,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB60709398",
-"cod": "R52",
-"nome": "Ventilador Portátil Hivento 30W com 2 Baterias e Luz LED",
-"preco": 209.76,
-"de": 460.0,
-"desconto": 54,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_714540-MLA117498017419_092026-AB.jpg",
-"link": "https://meli.la/31jDe6B",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-27T10:49:30",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Casa e decoração"
 }
 ],
-"n_anteriores": 2503
+"n_anteriores": 2504
 }
