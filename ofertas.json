@@ -1,10 +1,29 @@
 {
-"atualizado": "2026-12-28T02:37:43",
+"atualizado": "2026-12-28T02:54:29",
 "horas": 24,
 "relampago": [],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB46990477",
+"cod": "R53",
+"nome": "Câmera de Segurança Externa Yoosee Wi-Fi Full HD 360° Visão Noturna IP66",
+"preco": 86.03,
+"de": 156.42,
+"desconto": 45,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_781712-MLA89131722950_082025-AB.jpg",
+"link": "https://meli.la/1qJAoQP",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-28T02:48:50",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Fotos e vídeos"
+},
 {
 "item": "MLB23223959",
 "cod": "R52",
