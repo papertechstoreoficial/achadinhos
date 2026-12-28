@@ -1,10 +1,29 @@
 {
-"atualizado": "2026-12-28T00:40:13",
+"atualizado": "2026-12-28T00:52:27",
 "horas": 24,
 "relampago": [],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB80204901",
+"cod": "R47",
+"nome": "Bicicleta Ergometrica Spinning Wizbo Profissional Para Cardio Fitness Musculação Atividade Física Inercia Cor Preto e Ve",
+"preco": 598.0,
+"de": 990.0,
+"desconto": 39,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_928752-MLA124281349685_122026-AB.jpg",
+"link": "https://meli.la/32XMzpf",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-28T00:48:16",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Esporte"
+},
 {
 "item": "MLB6974183818",
 "cod": "R46",
@@ -2607,26 +2626,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Casa e decoração"
-},
-{
-"item": "MLB26908451",
-"cod": "R08",
-"nome": "Umidificador De Ar Ultrassônico Umi Pop Health Dellamed Bivolt",
-"preco": 69.9,
-"de": 129.0,
-"desconto": 45,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_796573-MLU78868626071_092024-AB.jpg",
-"link": "https://meli.la/2sYcMUo",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-27T00:44:34",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Saúde e bem-estar"
 }
 ],
-"n_anteriores": 2479
+"n_anteriores": 2480
 }
