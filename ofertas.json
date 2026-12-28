@@ -1,10 +1,29 @@
 {
-"atualizado": "2026-12-28T01:18:45",
+"atualizado": "2026-12-28T01:40:07",
 "horas": 24,
 "relampago": [],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB75625924",
+"cod": "R49",
+"nome": "Mochila sem gênero, impermeável, reforçada, com capacidade ampliada de 30-42L, adequada para portátil, viagens diárias, ",
+"preco": 65.6,
+"de": 216.0,
+"desconto": 69,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_764106-MLB122149406355_112026-AB.jpg",
+"link": "https://meli.la/1p38B7e",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-28T01:36:14",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Organização e bolsas"
+},
 {
 "item": "MLB19592785",
 "cod": "R48",
@@ -2588,25 +2607,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Casa e decoração"
-},
-{
-"item": "MLB62565606",
-"cod": "R11",
-"nome": "Roçadeira Gasolina 75cc Profissional 6 Em 1 Com 80 Dentes",
-"preco": 555.93,
-"de": 799.0,
-"desconto": 30,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_962765-MLA99155008484_112025-AB.jpg",
-"link": "https://meli.la/2eLiz2G",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-27T01:25:19",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
 "n_anteriores": 2481
