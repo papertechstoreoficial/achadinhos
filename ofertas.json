@@ -1,10 +1,29 @@
 {
-"atualizado": "2026-12-28T01:52:20",
+"atualizado": "2026-12-28T02:14:56",
 "horas": 24,
 "relampago": [],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB65588451",
+"cod": "R51",
+"nome": "Carregador Portátil Hardline Turbo 20000mAh com Display Digital e 3 Portas USB-C",
+"preco": 66.99,
+"de": 129.9,
+"desconto": 48,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_753409-MLA110029138996_042026-AB.jpg",
+"link": "https://meli.la/2XCt7pE",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-28T02:07:41",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Acessórios para celular"
+},
 {
 "item": "MLB25336599",
 "cod": "R50",
