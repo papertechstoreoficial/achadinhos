@@ -1,10 +1,29 @@
 {
-"atualizado": "2026-12-28T06:09:31",
+"atualizado": "2026-12-28T06:27:40",
 "horas": 24,
 "relampago": [],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "58202992254",
+"cod": "R54",
+"nome": "Chinelo Havaianas Masculino Sandália Power Ortopédica Top 2.0 Macia Antiderrapante Tiras Grossas",
+"preco": 25.9,
+"de": 49.81,
+"desconto": 48,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj8cpryfxipv53",
+"link": "https://s.shopee.com.br/40jDcbu2d5",
+"nota": 4.6,
+"vendas": 1315,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-28T06:18:42",
+"loja": null,
+"status": "ativa",
+"cat": "Moda"
+},
 {
 "item": "MLB46990477",
 "cod": "R53",
@@ -2588,26 +2607,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Relógios"
-},
-{
-"item": "58218003654",
-"cod": "R16",
-"nome": "Desentupidor de Vaso Pia Caixa de Gordura Cozinha Ação Imediata",
-"preco": 7.99,
-"de": 19.97,
-"desconto": 60,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/br-11134207-820le-mvcjwtv0r5du88",
-"link": "https://s.shopee.com.br/8KsBBxEi1o",
-"nota": 4.7,
-"vendas": 1138,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-27T06:22:44",
-"loja": null,
-"status": "ativa",
-"cat": "Cozinha"
 }
 ],
-"n_anteriores": 2483
+"n_anteriores": 2484
 }
