@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-28T02:54:29",
+"atualizado": "2026-12-28T03:10:16",
 "horas": 24,
 "relampago": [],
 "cupom": [],
@@ -2607,45 +2607,7 @@
 "loja": null,
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB23520454",
-"cod": "R15",
-"nome": "Ombrelone Guarda Sol Star C/ Base 3x3m Metros Piscina Jardim Cor Bege",
-"preco": 749.99,
-"de": 1462.0,
-"desconto": 48,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_896439-MLB122292202547_112026-AB.jpg",
-"link": "https://meli.la/17rYt73",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-27T03:04:34",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
-},
-{
-"item": "MLB4277171251",
-"cod": "R14",
-"nome": "Cabo Flexivel 2,5mm Rolo Com 100 Metros 750v Fio Unipolar",
-"preco": 50.0,
-"de": 124.9,
-"desconto": 59,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_929160-MLB97631893148_112025-AB-cabo-flexivel-25mm-rolo-com-100-metros-750v-fio-unipolar.jpg",
-"link": "https://meli.la/1sET6Mf",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-27T02:55:14",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 2482
+"n_anteriores": 2483
 }
