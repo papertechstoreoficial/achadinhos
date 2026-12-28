@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-27T21:20:46",
+"atualizado": "2026-12-27T21:37:28",
 "horas": 24,
 "relampago": [],
 "cupom": [],
@@ -25,6 +25,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB72199856",
+"cod": "R25",
+"nome": "Lixeira Automática Inteligente 14L com Sensor Infravermelho Tampa Automática Sem Toque USB Recarregável Anti Odor",
+"preco": 62.99,
+"de": 257.99,
+"desconto": 75,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_784288-MLA111667925646_062026-AB.jpg",
+"link": "https://meli.la/2ZbmtVU",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-27T21:33:10",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Casa e decoração"
+},
 {
 "item": "MLB47816179",
 "cod": "R24",
@@ -2779,25 +2798,6 @@
 "loja": null,
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB4656808041",
-"cod": "R77",
-"nome": "Tênis Asics Revelation Original Corrida Macio Envio imediato",
-"preco": 99.9,
-"de": 333.0,
-"desconto": 70,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_693359-MLB105969604982_022026-AB-tnis-asics-revelation-original-corrida-macio-envioimediato.jpg",
-"link": "https://meli.la/1a37sfo",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-26T21:27:20",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Moda"
 }
 ],
 "n_anteriores": 2463
