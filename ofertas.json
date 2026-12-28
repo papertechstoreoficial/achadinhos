@@ -1,10 +1,29 @@
 {
-"atualizado": "2026-12-28T12:39:47",
+"atualizado": "2026-12-28T13:13:15",
 "horas": 24,
 "relampago": [],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB66117014",
+"cod": "R88",
+"nome": "Monitor 21,5 Philips Led 221v8lbw3 Widescreen 120hz 1ms",
+"preco": 449.0,
+"de": 770.0,
+"desconto": 41,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_807000-MLA107909905197_032026-AB.jpg",
+"link": "https://meli.la/2hsALCU",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-28T13:01:25",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Tech e informática"
+},
 {
 "item": "MLB1040287802",
 "cod": "R87",
@@ -2113,45 +2132,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "22495070421",
-"cod": "R75",
-"nome": "Carregador Mini Power Bank 10000mAh Bateria Sem Fio 2em1 Carregador Portátil para iPhone e Tipo-C",
-"preco": 28.99,
-"de": 60.4,
-"desconto": 52,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/sg-11134201-825ar-mq6st6o82t5b14",
-"link": "https://s.shopee.com.br/80FKmCij77",
-"nota": 4.6,
-"vendas": 2070,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-27T13:04:39",
-"loja": null,
-"status": "ativa",
-"cat": "Acessórios para celular"
-},
-{
-"item": "MLB5408593708",
-"cod": "R74",
-"nome": "Tênis Casual Kappa Zenit Masculino Unissex Conforto",
-"preco": 78.9,
-"de": 229.99,
-"desconto": 65,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_692628-MLB119722648743_102026-AB-tnis-casual-kappa-zenit-masculino-unissex-conforto.jpg",
-"link": "https://meli.la/1KacXMV",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-27T13:03:53",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Moda"
 }
 ],
-"n_anteriores": 2522
+"n_anteriores": 2524
 }
