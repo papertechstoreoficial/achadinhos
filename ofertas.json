@@ -1,10 +1,29 @@
 {
-"atualizado": "2026-12-28T11:38:11",
+"atualizado": "2026-12-28T12:01:17",
 "horas": 24,
 "relampago": [],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB32978518",
+"cod": "R85",
+"nome": "Lavadora de alta pressão LAV 1600, 1.600 lbf/pol² VONDER",
+"preco": 389.99,
+"de": 699.0,
+"desconto": 44,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_981018-MLA116439963941_082026-AB.jpg",
+"link": "https://meli.la/2Qb6Kvk",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-28T11:54:37",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB7876345618",
 "cod": "R84",
@@ -2341,45 +2360,7 @@
 "loja": null,
 "status": "ativa",
 "cat": "Beleza"
-},
-{
-"item": "MLB42684445",
-"cod": "R60",
-"nome": "SuperCoffee Língua de Gato - Economic Size (380g) - Caffeine Army",
-"preco": 180.0,
-"de": 226.9,
-"desconto": 20,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_748138-MLA121670658217_112026-AB.jpg",
-"link": "https://meli.la/1eqp1NL",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-27T11:55:12",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Pet"
-},
-{
-"item": "MLB80562184",
-"cod": "R59",
-"nome": "Supercoffee 3.0 380g Em Pó Creme De Avelã Caffeine Army",
-"preco": 172.0,
-"de": 216.9,
-"desconto": 20,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_713089-MLA124103602637_122026-AB.jpg",
-"link": "https://meli.la/14Do7sS",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-27T11:48:06",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Beleza"
 }
 ],
-"n_anteriores": 2508
+"n_anteriores": 2510
 }
