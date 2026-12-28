@@ -1,10 +1,29 @@
 {
-"atualizado": "2026-12-28T15:27:59",
+"atualizado": "2026-12-28T15:49:17",
 "horas": 24,
 "relampago": [],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB53871179",
+"cod": "R95",
+"nome": "Microfone Sem Fio Duplo UHF Profissional Preto Recarregável Led Karaokê Palestras Shows Igrejas Apresentações Techseller",
+"preco": 127.8,
+"de": 250.0,
+"desconto": 48,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_650618-MLA114740989652_082026-AB.jpg",
+"link": "https://meli.la/2rp6DnT",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-28T15:44:28",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Fones e áudio"
+},
 {
 "item": "MLB23093854",
 "cod": "R94",
@@ -2094,26 +2113,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "MLB4212353409",
-"cod": "R83",
-"nome": "Mochila Grande Alça Reforçada Resistente Faculdade Trabalho",
-"preco": 43.15,
-"de": 78.9,
-"desconto": 45,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_812719-MLB92851761813_092025-AB-mochila-grande-alca-reforcada-resistente-faculdade-trabalho.jpg",
-"link": "https://meli.la/1A7faVr",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-27T15:34:59",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Organização e bolsas"
 }
 ],
-"n_anteriores": 2529
+"n_anteriores": 2530
 }
