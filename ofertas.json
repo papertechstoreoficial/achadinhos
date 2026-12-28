@@ -1,10 +1,29 @@
 {
-"atualizado": "2026-12-28T07:15:04",
+"atualizado": "2026-12-28T07:25:34",
 "horas": 24,
 "relampago": [],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB3872940278",
+"cod": "R59",
+"nome": "Camisa Polo Lacoste Original Em Promoção",
+"preco": 219.99,
+"de": 488.51,
+"desconto": 54,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_874142-MLB121473173323_112026-AB-camisa-polo-lacoste-original-em-promoco.jpg",
+"link": "https://meli.la/24tjDGS",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-28T07:18:22",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Moda"
+},
 {
 "item": "MLB73554992",
 "cod": "R58",
