@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-28T20:17:56",
+"atualizado": "2026-12-28T20:32:15",
 "horas": 24,
 "relampago": [],
 "cupom": [],
@@ -25,6 +25,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB77950516",
+"cod": "R11",
+"nome": "Chave de Impacto a Bateria Atverce 300 Nm 1/2\" Brushless com Soquete",
+"preco": 131.1,
+"de": 410.0,
+"desconto": 68,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_977518-MLA116528649395_082026-AB.jpg",
+"link": "https://meli.la/2EGjEtd",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-28T20:25:10",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB57363142",
 "cod": "R10",
@@ -1791,26 +1810,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Celulares"
-},
-{
-"item": "MLB42366695",
-"cod": "R16",
-"nome": "Parafusadeira Furadeira Sem Fio 48v 2 Baterias 340w C/brocas Amarelo E Preto Indobest",
-"preco": 119.33,
-"de": 189.42,
-"desconto": 37,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_932776-MLA82649038600_032025-AB.jpg",
-"link": "https://meli.la/1LcduWc",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-27T20:28:27",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 2560
+"n_anteriores": 2561
 }
