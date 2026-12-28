@@ -1,10 +1,29 @@
 {
-"atualizado": "2026-12-28T13:13:15",
+"atualizado": "2026-12-28T13:40:44",
 "horas": 24,
 "relampago": [],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB60073309",
+"cod": "R89",
+"nome": "Basike Fone De Ouvido Sem Fio Bluetooth Esportivo 60Hrs IPX6 ANC Fone Bluetooth Gancho Estére Para Iphone Auricula Branc",
+"preco": 76.99,
+"de": 233.87,
+"desconto": 67,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_992324-MLA111684484647_052026-AB.jpg",
+"link": "https://meli.la/2bN2o6e",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-28T13:26:34",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Celulares"
+},
 {
 "item": "MLB66117014",
 "cod": "R88",
@@ -2113,26 +2132,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Organização e bolsas"
-},
-{
-"item": "MLB71582321",
-"cod": "R76",
-"nome": "Esteira Elétrica Dobrável QBuen para Casa e Apartamento, 2.5HP, 12km/h, Suporta 120kg, Bluetooth, App, Tela LED e Bivolt",
-"preco": 979.98,
-"de": 2799.0,
-"desconto": 65,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_643052-MLB124341750717_122026-AB.jpg",
-"link": "https://meli.la/1rSs4iN",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-27T13:34:27",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 2524
+"n_anteriores": 2525
 }
