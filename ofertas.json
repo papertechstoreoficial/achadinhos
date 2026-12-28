@@ -1,10 +1,29 @@
 {
-"atualizado": "2026-12-28T12:01:17",
+"atualizado": "2026-12-28T12:18:54",
 "horas": 24,
 "relampago": [],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB38503899",
+"cod": "R86",
+"nome": "Liquidificador Pratic Turbo, Mondial, 550W - L-98-B",
+"preco": 85.54,
+"de": 154.9,
+"desconto": 44,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_982834-MLA99402107530_112025-AB.jpg",
+"link": "https://meli.la/1tRfoA5",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-28T12:14:23",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "MLB32978518",
 "cod": "R85",
@@ -2322,45 +2341,7 @@
 "loja": null,
 "status": "ativa",
 "cat": "Casa e decoração"
-},
-{
-"item": "23793617131",
-"cod": "R62",
-"nome": "Short com Cinto Bermuda Feminina Estampada com Elastano Moda Praia Verão",
-"preco": 36.9,
-"de": 99.73,
-"desconto": 63,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/br-11134207-7r98o-m4t3e8wtk2ia87",
-"link": "https://s.shopee.com.br/4qIEdd959r",
-"nota": 4.7,
-"vendas": 5234,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-27T12:13:21",
-"loja": null,
-"status": "ativa",
-"cat": "Moda"
-},
-{
-"item": "22895058213",
-"cod": "R61",
-"nome": "Kit Body Splash Feminino Arabe 60ml Shakan Coroa Amber Sereia Rubi Ametysta Presente Bolsa Ambarados",
-"preco": 15.89,
-"de": 69.09,
-"desconto": 77,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/br-11134207-820md-mwransakomiob7",
-"link": "https://s.shopee.com.br/20y82NCYqg",
-"nota": 4.6,
-"vendas": 2486,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-27T12:12:58",
-"loja": null,
-"status": "ativa",
-"cat": "Beleza"
 }
 ],
-"n_anteriores": 2510
+"n_anteriores": 2511
 }
