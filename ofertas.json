@@ -1,10 +1,29 @@
 {
-"atualizado": "2026-12-28T01:40:07",
+"atualizado": "2026-12-28T01:52:20",
 "horas": 24,
 "relampago": [],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB25336599",
+"cod": "R50",
+"nome": "Ração Quatree Life Gatos Ad Salmão 10,1kg (sem Transgênicos)",
+"preco": 114.9,
+"de": 277.9,
+"desconto": 58,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_930342-MLA99833216367_112025-AB.jpg",
+"link": "https://meli.la/16dRY93",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-28T01:48:10",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Pet"
+},
 {
 "item": "MLB75625924",
 "cod": "R49",
@@ -2588,26 +2607,7 @@
 "loja": null,
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB17417858",
-"cod": "R12",
-"nome": "Ventilador de Teto Ventex Valen LED 3 Pás Branco Silencioso",
-"preco": 229.0,
-"de": 299.0,
-"desconto": 23,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_626063-MLA96099645005_102025-AB.jpg",
-"link": "https://meli.la/21RXii1",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-27T01:47:30",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Casa e decoração"
 }
 ],
-"n_anteriores": 2481
+"n_anteriores": 2482
 }
