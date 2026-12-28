@@ -1,10 +1,29 @@
 {
-"atualizado": "2026-12-28T13:40:44",
+"atualizado": "2026-12-28T14:08:40",
 "horas": 24,
 "relampago": [],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB67530059",
+"cod": "R90",
+"nome": "Climatizador Ar Frio Portátil Umidificador De Ar Industrial E Residencial 45 Litros Climatizador Evaporativo Silencioso ",
+"preco": 1115.0,
+"de": 2500.0,
+"desconto": 55,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_989452-MLA112545096292_062026-AB.jpg",
+"link": "https://meli.la/2PUdzjz",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-28T13:59:40",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Saúde e bem-estar"
+},
 {
 "item": "MLB60073309",
 "cod": "R89",
@@ -2113,25 +2132,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Casa e decoração"
-},
-{
-"item": "MLB77269587",
-"cod": "R77",
-"nome": "Sacos A Vácuo Kit 10 Unidades - Viagem Mala Avião Embalagem Com Bomba Reutilizável Viagem Organização (2x - 70x110) (3x ",
-"preco": 35.91,
-"de": 85.9,
-"desconto": 58,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_643292-MLA121720239350_122026-AB.jpg",
-"link": "https://meli.la/1h9C148",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-27T14:05:07",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Organização e bolsas"
 }
 ],
 "n_anteriores": 2525
