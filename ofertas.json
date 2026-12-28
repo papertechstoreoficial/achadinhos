@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-27T22:37:13",
+"atualizado": "2026-12-27T22:45:26",
 "horas": 24,
 "relampago": [],
 "cupom": [],
@@ -25,6 +25,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB47832146",
+"cod": "R35",
+"nome": "Tablet Samsung Galaxy Tab S10 FE 5G 128GB 8GB RAM 10,9 S Pen",
+"preco": 2960.0,
+"de": 5999.0,
+"desconto": 50,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_927031-MLA83864289810_042025-AB.jpg",
+"link": "https://meli.la/2DYSXE8",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-27T22:42:18",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Celulares"
+},
 {
 "item": "MLB5381899784",
 "cod": "R34",
@@ -2648,5 +2667,5 @@
 "cat": "Fotos e vídeos"
 }
 ],
-"n_anteriores": 2477
+"n_anteriores": 2476
 }
