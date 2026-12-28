@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-28T18:15:09",
+"atualizado": "2026-12-28T18:34:29",
 "horas": 24,
 "relampago": [],
 "cupom": [],
@@ -25,6 +25,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB87184469",
+"cod": "R06",
+"nome": "Kit 3 Potes de Vidro Borossilicato Herméticos Com Tampa Trava Vedação Marmita Porta Alimentos Freezer Micro-ondas",
+"preco": 29.89,
+"de": 79.9,
+"desconto": 62,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_839596-MLA121602670006_122026-AB.jpg",
+"link": "https://meli.la/1YHMihh",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-28T18:28:19",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "MLB87449878",
 "cod": "R05",
