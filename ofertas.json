@@ -1,10 +1,29 @@
 {
-"atualizado": "2026-12-28T16:09:06",
+"atualizado": "2026-12-28T16:23:28",
 "horas": 24,
 "relampago": [],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB19543636",
+"cod": "R97",
+"nome": "Trident Menta Sem Açúcar Caixa 21 Unidades 8g Chicletes",
+"preco": 36.99,
+"de": 66.99,
+"desconto": 44,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_744301-MLA116222406058_092026-AB.jpg",
+"link": "https://meli.la/1HKgsDK",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-28T16:13:00",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB64674843",
 "cod": "R96",
@@ -2018,26 +2037,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB54014512",
-"cod": "R89",
-"nome": "Roku Streaming Stick Para Tv Hd/fhd Controle Por Voz",
-"preco": 259.9,
-"de": 499.9,
-"desconto": 48,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_947612-MLA99369632726_112025-AB.jpg",
-"link": "https://meli.la/1qbXHpp",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-27T16:18:14",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "TVs e Vídeo"
 }
 ],
-"n_anteriores": 2535
+"n_anteriores": 2536
 }
