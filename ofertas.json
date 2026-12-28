@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-28T01:11:35",
+"atualizado": "2026-12-28T01:18:45",
 "horas": 24,
 "relampago": [],
 "cupom": [],
@@ -2607,26 +2607,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB64090053",
-"cod": "R10",
-"nome": "Tablet Samsung Galaxy Tab A11+, 128gb, 6gb Ram, Tela De 11 , Câmera Traseira 8mp, Wifi, Android 16",
-"preco": 1648.0,
-"de": 2549.0,
-"desconto": 35,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_765444-MLA120009570640_112026-AB.jpg",
-"link": "https://meli.la/2qqgnnU",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-27T01:13:13",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
 }
 ],
-"n_anteriores": 2480
+"n_anteriores": 2481
 }
