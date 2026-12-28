@@ -1,10 +1,29 @@
 {
-"atualizado": "2026-12-28T16:43:45",
+"atualizado": "2026-12-28T16:55:09",
 "horas": 24,
 "relampago": [],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB40878345",
+"cod": "R99",
+"nome": "Climatizador Evaporativo De Ar Portátil 30 Litros Gelo Cor Branco",
+"preco": 772.36,
+"de": 1225.0,
+"desconto": 36,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_662339-MLA99986027843_112025-AB.jpg",
+"link": "https://meli.la/2eakaXC",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-28T16:46:20",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB66154233",
 "cod": "R98",
@@ -1980,26 +1999,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB81820039",
-"cod": "R93",
-"nome": "Ventilador de Torre Silencioso 94cm com Controle Remoto Tela LED Preto fosco 60Hz",
-"preco": 489.3,
-"de": 699.0,
-"desconto": 30,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_741526-MLA121204069695_112026-AB.jpg",
-"link": "https://meli.la/1Db83hc",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-27T16:45:16",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Casa e decoração"
 }
 ],
-"n_anteriores": 2539
+"n_anteriores": 2540
 }
