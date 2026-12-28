@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-28T19:07:04",
+"atualizado": "2026-12-28T19:42:48",
 "horas": 24,
 "relampago": [],
 "cupom": [],
@@ -25,6 +25,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB66055148",
+"cod": "R09",
+"nome": "Smart Tv 32 Philco Roku Tv Dolby Áudio Hdr10 P32crb",
+"preco": 917.1,
+"de": 1999.0,
+"desconto": 54,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_778452-MLA107805437109_022026-AB.jpg",
+"link": "https://meli.la/1qjBsgN",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-28T19:34:14",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "TVs e Vídeo"
+},
 {
 "item": "MLB52162585",
 "cod": "R08",
@@ -1905,45 +1924,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Fones e áudio"
-},
-{
-"item": "MLB58622998",
-"cod": "R08",
-"nome": "Jogo De Toalhas Banho 4pç 100 Algodão Softmax Imperial Karsten Azul",
-"preco": 114.67,
-"de": 229.9,
-"desconto": 50,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_736219-MLA93525090582_102025-AB.jpg",
-"link": "https://meli.la/2n4Kaer",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-27T19:37:27",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Cama mesa e banho"
-},
-{
-"item": "MLB34140594",
-"cod": "R07",
-"nome": "Kit Shampoo + Condicionador Invigo Nutri Enrich Wella 1l Cad",
-"preco": 188.0,
-"de": 397.89,
-"desconto": 52,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_802647-MLA99864314199_112025-AB.jpg",
-"link": "https://meli.la/16eEEZg",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-27T19:23:36",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Beleza"
 }
 ],
-"n_anteriores": 2551
+"n_anteriores": 2553
 }
