@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-28T18:53:05",
+"atualizado": "2026-12-28T19:07:04",
 "horas": 24,
 "relampago": [],
 "cupom": [],
@@ -25,6 +25,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB52162585",
+"cod": "R08",
+"nome": "Chapinha Taiff Gloss Rose Bivolt 230°C Prancha Alisadora Profissional",
+"preco": 207.1,
+"de": 475.24,
+"desconto": 56,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_733945-MLA121685326397_112026-AB.jpg",
+"link": "https://meli.la/2cJyXNi",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-28T19:03:06",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Beleza"
+},
 {
 "item": "MLB65319819",
 "cod": "R07",
@@ -1924,26 +1943,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Beleza"
-},
-{
-"item": "MLB59660744",
-"cod": "R06",
-"nome": "Projetor HY320 Hardline Smart TV Android WiFi 6 390 ANSI 1200 Lumens Full HD 1080P Suporte 4K HDMI Bluetooth 85-200 Pole",
-"preco": 208.9,
-"de": 365.99,
-"desconto": 42,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_784663-MLA117801956087_092026-AB.jpg",
-"link": "https://meli.la/25fEphp",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-27T19:05:57",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "TVs e Vídeo"
 }
 ],
-"n_anteriores": 2550
+"n_anteriores": 2551
 }
