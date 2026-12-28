@@ -1,10 +1,29 @@
 {
-"atualizado": "2026-12-28T08:47:54",
+"atualizado": "2026-12-28T08:59:36",
 "horas": 24,
 "relampago": [],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB81605861",
+"cod": "R68",
+"nome": "Varal De Chão Grande 3 Andares Dobrável Zelvi Com Rodinhas E Suporte Para Cabides Vertical Para Roupas Apartamento Lavan",
+"preco": 69.0,
+"de": 249.0,
+"desconto": 72,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_644235-MLA120951077307_112026-AB.jpg",
+"link": "https://meli.la/2WRZkow",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-28T08:55:09",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Organização e bolsas"
+},
 {
 "item": "MLB46439669",
 "cod": "R67",
@@ -2590,5 +2609,5 @@
 "cat": "Achados"
 }
 ],
-"n_anteriores": 2492
+"n_anteriores": 2491
 }
