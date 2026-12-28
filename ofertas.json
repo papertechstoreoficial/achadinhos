@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-27T22:21:24",
+"atualizado": "2026-12-27T22:37:13",
 "horas": 24,
 "relampago": [],
 "cupom": [],
@@ -25,6 +25,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB5381899784",
+"cod": "R34",
+"nome": "Pulseira Pandora Rigido",
+"preco": 309.5,
+"de": 619.0,
+"desconto": 50,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_750912-MLB84207675340_052025-AB-pulseira-pandora-rigido.jpg",
+"link": "https://meli.la/2sGguga",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-27T22:33:26",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Moda"
+},
 {
 "item": "MLB24237358",
 "cod": "R33",
@@ -2627,26 +2646,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Fotos e vídeos"
-},
-{
-"item": "MLB70374952",
-"cod": "R94",
-"nome": "Lixeira Inteligente Automático 16l Para Casas Cozinhas Banho Cinza",
-"preco": 61.99,
-"de": 257.99,
-"desconto": 75,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_688820-MLA112336872333_052026-AB.jpg",
-"link": "https://meli.la/1WmT7eD",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-26T22:26:29",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Cozinha"
 }
 ],
-"n_anteriores": 2476
+"n_anteriores": 2477
 }
