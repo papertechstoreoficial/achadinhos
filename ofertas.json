@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-27T23:40:13",
+"atualizado": "2026-12-27T23:52:44",
 "horas": 24,
 "relampago": [],
 "cupom": [],
@@ -25,6 +25,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB81076248",
+"cod": "R44",
+"nome": "Mala De Viagem Média 18kg Sweet Studio Com Zíper Dupla Expansível E Rodas Giro 360 Removíveis Preto M285 Média M285",
+"preco": 197.54,
+"de": 395.08,
+"desconto": 50,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_647701-MLA118625597952_102026-AB.jpg",
+"link": "https://meli.la/2iFHa4c",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-27T23:47:04",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Organização e bolsas"
+},
 {
 "item": "MLB62816576",
 "cod": "R43",
@@ -2665,25 +2684,6 @@
 "loja": null,
 "status": "ativa",
 "cat": "Casa e decoração"
-},
-{
-"item": "MLB67488397",
-"cod": "R03",
-"nome": "Máquina De Gelo Easy Ice 12kg Com Painel De Led Branca Elgin Branco",
-"preco": 490.49,
-"de": 669.0,
-"desconto": 26,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_980963-MLA109926250237_042026-AB.jpg",
-"link": "https://meli.la/16sgWqC",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-26T23:42:44",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
 "n_anteriores": 2476
