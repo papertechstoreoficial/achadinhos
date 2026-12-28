@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-27T21:37:28",
+"atualizado": "2026-12-27T21:45:04",
 "horas": 24,
 "relampago": [],
 "cupom": [],
@@ -25,6 +25,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB26098294",
+"cod": "R26",
+"nome": "Cesto De Roupa Kontuz cesto para roupas brinquedos banheiro lavanderia quarto Cor Cinza",
+"preco": 34.9,
+"de": 119.9,
+"desconto": 70,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_891915-MLA95697252472_102025-AB.jpg",
+"link": "https://meli.la/32H85T8",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-27T21:42:52",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Infantil"
+},
 {
 "item": "MLB72199856",
 "cod": "R25",
