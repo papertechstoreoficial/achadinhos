@@ -1,10 +1,29 @@
 {
-"atualizado": "2026-12-28T00:52:27",
+"atualizado": "2026-12-28T01:11:35",
 "horas": 24,
 "relampago": [],
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB19592785",
+"cod": "R48",
+"nome": "Proteína Adaptogen Science Tasty Whey Gourmet em pó Sem sabor x 900g",
+"preco": 190.95,
+"de": 299.0,
+"desconto": 36,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_846951-MLA99472261808_112025-AB.jpg",
+"link": "https://meli.la/1KJqwtK",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-28T01:07:32",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Saúde e bem-estar"
+},
 {
 "item": "MLB80204901",
 "cod": "R47",
@@ -2607,25 +2626,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Celulares"
-},
-{
-"item": "MLB17846989",
-"cod": "R09",
-"nome": "Ventilador de Teto Ventex Valen LED 3 Pás MDF Preto 1.1m Diâmetro Silencioso",
-"preco": 208.99,
-"de": 342.0,
-"desconto": 38,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_773043-MLA96155484003_102025-AB.jpg",
-"link": "https://meli.la/1Xh7a3U",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-27T00:55:29",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Casa e decoração"
 }
 ],
 "n_anteriores": 2480
