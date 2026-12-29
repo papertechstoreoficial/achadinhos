@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-29T01:18:02",
+"atualizado": "2026-12-29T01:42:05",
 "horas": 24,
 "relampago": [
 {
@@ -64,6 +64,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB68085223",
+"cod": "R35",
+"nome": "Celular Samsung Galaxy A37 5g 256gb, 8gb Ram, Câmera 50mp Branco",
+"preco": 1989.0,
+"de": 3899.0,
+"desconto": 48,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_932505-MLA112629935132_062026-AB.jpg",
+"link": "https://meli.la/1MQeZVs",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T01:36:50",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Celulares"
+},
 {
 "item": "MLB68609492",
 "cod": "R34",
@@ -1621,25 +1640,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Pet"
-},
-{
-"item": "MLB75625924",
-"cod": "R49",
-"nome": "Mochila sem gênero, impermeável, reforçada, com capacidade ampliada de 30-42L, adequada para portátil, viagens diárias, ",
-"preco": 65.6,
-"de": 216.0,
-"desconto": 69,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_764106-MLB122149406355_112026-AB.jpg",
-"link": "https://meli.la/1p38B7e",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-28T01:36:14",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Organização e bolsas"
 }
 ],
 "n_anteriores": 2577
