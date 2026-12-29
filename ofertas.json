@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-28T20:53:56",
+"atualizado": "2026-12-28T21:03:40",
 "horas": 24,
 "relampago": [
 {
@@ -45,6 +45,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB56676058",
+"cod": "R14",
+"nome": "Tablet Lenovo Tab 10.1¨ Wifi 5 64gb 4gb De Ram Android 14 Cinza",
+"preco": 919.08,
+"de": 1899.0,
+"desconto": 51,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_684905-MLA106055190360_022026-AB.jpg",
+"link": "https://meli.la/2fAqf7w",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-28T20:59:07",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Tech e informática"
+},
 {
 "item": "MLB43353591",
 "cod": "R12",
@@ -1809,25 +1828,6 @@
 "cupom": false,
 "quando": "2026-12-27T21:13:55",
 "loja": null,
-"status": "ativa",
-"cat": "Achados"
-},
-{
-"item": "MLB23566317",
-"cod": "R18",
-"nome": "Purificador de Água Colormaq Premium Compressor Cor Branco Purpr",
-"preco": 588.67,
-"de": 799.0,
-"desconto": 26,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_861668-MLA99964935089_112025-AB.jpg",
-"link": "https://meli.la/2gGK9Qi",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-27T20:57:42",
-"loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
 }
