@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-29T05:59:20",
+"atualizado": "2026-12-29T06:16:25",
 "horas": 24,
 "relampago": [
 {
@@ -64,6 +64,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB5350823919",
+"cod": "R40",
+"nome": "Ventilador Coluna Circulador De Ar 5 Pás 3 Velocidades 100w",
+"preco": 168.0,
+"de": 499.0,
+"desconto": 66,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_811661-MLB118947968835_102026-AB-ventilador-coluna-circulador-de-ar-5-pas-3-velocidades-100w-26-cm-nude-127v-5.jpg",
+"link": "https://meli.la/2NcspqM",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T06:10:38",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Casa e decoração"
+},
 {
 "item": "MLB5221490621",
 "cod": "R39",
