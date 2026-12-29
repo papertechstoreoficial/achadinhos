@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-28T21:44:46",
+"atualizado": "2026-12-28T22:04:53",
 "horas": 24,
 "relampago": [
 {
@@ -45,6 +45,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB47113437",
+"cod": "R17",
+"nome": "Smartphone Samsung Galaxy A36 5g 128gb 6gb Ram Câmera Tripla De Até 50mp Selfie De 12mp Ip67 Super Amoled 6.7'' Nfc Recu",
+"preco": 1399.0,
+"de": 2212.0,
+"desconto": 36,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_925275-MLA99995733515_112025-AB.jpg",
+"link": "https://meli.la/1cv3B7E",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-28T21:58:13",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Celulares"
+},
 {
 "item": "MLB45513356",
 "cod": "R16",
@@ -1697,25 +1716,6 @@
 "loja": null,
 "status": "ativa",
 "cat": "Casa e decoração"
-},
-{
-"item": "MLB6727746594",
-"cod": "R27",
-"nome": "Plataforma Vibratória 199 Níveis Controle Remoto Bluetooth",
-"preco": 473.02,
-"de": 1499.0,
-"desconto": 68,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_729005-MLB117976885831_092026-AB-plataforma-vibratoria-199-niveis-controle-remoto-bluetooth-branco-110v220v.jpg",
-"link": "https://meli.la/1TKVNAV",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-27T21:57:49",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
 "n_anteriores": 2568
