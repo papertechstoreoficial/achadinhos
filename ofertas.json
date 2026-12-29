@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-29T06:48:47",
+"atualizado": "2026-12-29T07:07:25",
 "horas": 24,
 "relampago": [
 {
@@ -64,6 +64,25 @@
 }
 ],
 "achado": [
+{
+"item": "22694204664",
+"cod": "R43",
+"nome": "Cozedor De Ovos Portátil Elétrico Cozinha A Vapor 110v/220v",
+"preco": 29.98,
+"de": 99.93,
+"desconto": 70,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbxi2wd1amvtfc",
+"link": "https://s.shopee.com.br/3g6OrqIgpY",
+"nota": 4.9,
+"vendas": 6737,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T07:01:47",
+"loja": null,
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "58215621878",
 "cod": "R42",
@@ -1640,25 +1659,6 @@
 "loja": null,
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "MLB75113519",
-"cod": "R56",
-"nome": "Ventilador De Mesa + Luz Led Portáteis Inclui Duas Baterias",
-"preco": 185.82,
-"de": 489.0,
-"desconto": 62,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_961799-MLA113043073432_072026-AB.jpg",
-"link": "https://meli.la/1aZqbn9",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-28T06:50:33",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Casa e decoração"
 }
 ],
 "n_anteriores": 2580
