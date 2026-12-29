@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-29T07:07:25",
+"atualizado": "2026-12-29T07:18:11",
 "horas": 24,
 "relampago": [
 {
@@ -64,6 +64,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB80789642",
+"cod": "R44",
+"nome": "Colchão Inflável Northmarch Solteiro, Confortável e Alto, com Bomba Elétrica Integrada e Kit Completo",
+"preco": 271.93,
+"de": 799.0,
+"desconto": 65,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_608236-MLA119977361669_102026-AB.jpg",
+"link": "https://meli.la/2MeZSnW",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T07:12:31",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "22694204664",
 "cod": "R43",
@@ -1621,45 +1640,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "MLB73554992",
-"cod": "R58",
-"nome": "Umidificador de Ar 2,5L Elétrico Difusor Ambiente Ultrassônico Bivolt Branco Importway Iwele063br",
-"preco": 59.9,
-"de": 149.9,
-"desconto": 60,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_616463-MLA112061118650_062026-AB.jpg",
-"link": "https://meli.la/187zpFu",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-28T07:09:33",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Saúde e bem-estar"
-},
-{
-"item": "21297578652",
-"cod": "R57",
-"nome": "Sandália ortopédica feminina Terapêutica para Esporão Chinelo ortopédico",
-"preco": 38.0,
-"de": 64.41,
-"desconto": 41,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9t94f0t2lo94f",
-"link": "https://s.shopee.com.br/8AYmdh2Bws",
-"nota": 4.6,
-"vendas": 5512,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-28T07:08:35",
-"loja": null,
-"status": "ativa",
-"cat": "Moda"
 }
 ],
-"n_anteriores": 2580
+"n_anteriores": 2581
 }
