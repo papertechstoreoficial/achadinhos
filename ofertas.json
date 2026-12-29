@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-29T15:36:10",
+"atualizado": "2026-12-29T15:52:30",
 "horas": 24,
 "relampago": [
 {
@@ -64,6 +64,63 @@
 }
 ],
 "achado": [
+{
+"item": "23698384152",
+"cod": "R97",
+"nome": "Bicicleta Bike Ergometrica Spinning Academia Fitness Profissional 120kg",
+"preco": 489.98,
+"de": 1580.58,
+"desconto": 69,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8dq90menppta0",
+"link": "https://s.shopee.com.br/115eGu7yy1",
+"nota": 4.9,
+"vendas": 5126,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T15:45:22",
+"loja": null,
+"status": "ativa",
+"cat": "Esporte"
+},
+{
+"item": "41027117403",
+"cod": "R96",
+"nome": "Presilha Prendedor de Cabelo Oval Garra Coreana Piranha de Cabelon Estilo Tartaruga Cores Opacas",
+"preco": 17.99,
+"de": 39.98,
+"desconto": 55,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-820l7-mu49dz2hewaoe6",
+"link": "https://s.shopee.com.br/6VQW6JEQ6a",
+"nota": 4.9,
+"vendas": 258,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T15:45:10",
+"loja": null,
+"status": "ativa",
+"cat": "Achados"
+},
+{
+"item": "MLB5312090728",
+"cod": "R95",
+"nome": "Sapateira Organizador Sapatos Empilhável Vertical 6 Andares",
+"preco": 114.48,
+"de": 212.0,
+"desconto": 46,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_726678-MLB85638884735_062025-AB-sapateira-organizador-sapatos-empilhavel-vertical-6-andares.jpg",
+"link": "https://meli.la/2KrFnvr",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T15:44:36",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Organização e bolsas"
+},
 {
 "item": "58270094374",
 "cod": "R94",
@@ -1887,25 +1944,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB53871179",
-"cod": "R95",
-"nome": "Microfone Sem Fio Duplo UHF Profissional Preto Recarregável Led Karaokê Palestras Shows Igrejas Apresentações Techseller",
-"preco": 127.8,
-"de": 250.0,
-"desconto": 48,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_650618-MLA114740989652_082026-AB.jpg",
-"link": "https://meli.la/2rp6DnT",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-28T15:44:28",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Fones e áudio"
 }
 ],
 "n_anteriores": 2578
