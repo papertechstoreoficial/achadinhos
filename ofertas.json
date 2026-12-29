@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-28T23:39:51",
+"atualizado": "2026-12-28T23:58:15",
 "horas": 24,
 "relampago": [
 {
@@ -64,6 +64,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB59324352",
+"cod": "R30",
+"nome": "Tablet Samsung Galaxy Tab A11 Wi-Fi de 64GB com 4GB RAM e Tela de 8.7\" Prata",
+"preco": 1084.0,
+"de": 1749.0,
+"desconto": 37,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_694324-MLA114610060065_072026-AB.jpg",
+"link": "https://meli.la/2PRzd4i",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-28T23:54:31",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Celulares"
+},
 {
 "item": "MLB18596028",
 "cod": "R29",
@@ -1621,25 +1640,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Celulares"
-},
-{
-"item": "MLB81076248",
-"cod": "R44",
-"nome": "Mala De Viagem Média 18kg Sweet Studio Com Zíper Dupla Expansível E Rodas Giro 360 Removíveis Preto M285 Média M285",
-"preco": 197.54,
-"de": 395.08,
-"desconto": 50,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_647701-MLA118625597952_102026-AB.jpg",
-"link": "https://meli.la/2iFHa4c",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-27T23:47:04",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Organização e bolsas"
 }
 ],
 "n_anteriores": 2576
