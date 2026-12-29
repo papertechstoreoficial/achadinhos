@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-29T11:34:34",
+"atualizado": "2026-12-29T11:50:49",
 "horas": 24,
 "relampago": [
 {
@@ -64,6 +64,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB46531508",
+"cod": "R75",
+"nome": "Fritadeira Air Fryer Forno Oven Digital 25l Mondial AFO-25L-BI",
+"preco": 929.9,
+"de": 1299.0,
+"desconto": 28,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_660945-MLA100255589517_122025-AB.jpg",
+"link": "https://meli.la/1VAXaRp",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T11:48:09",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "MLB72018722",
 "cod": "R74",
@@ -1718,5 +1737,5 @@
 "cat": "Achados"
 }
 ],
-"n_anteriores": 2585
+"n_anteriores": 2584
 }
