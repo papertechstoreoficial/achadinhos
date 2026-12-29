@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-29T18:17:05",
+"atualizado": "2026-12-29T18:29:36",
 "horas": 24,
 "relampago": [
 {
@@ -44,6 +44,82 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "22999372705",
+"cod": "R14",
+"nome": "Organize sua Casa com Estilo: Caixa 140L para Roupas e Tecidos",
+"preco": 29.99,
+"de": 69.74,
+"desconto": 57,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-820mh-mnhg7vturxfo96",
+"link": "https://s.shopee.com.br/3BA91lzRIX",
+"nota": 4.6,
+"vendas": 20140,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T18:23:57",
+"loja": null,
+"status": "ativa",
+"cat": "Achados"
+},
+{
+"item": "48068353443",
+"cod": "R13",
+"nome": "Cordões Decorativo de Natal Decoração Cordão Dourado Para Arvore de Natal 2 metros Enfeites Natalinos Bolas Natalinas",
+"preco": 13.9,
+"de": 30.22,
+"desconto": 54,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-820m6-muhuvgd43egye2",
+"link": "https://s.shopee.com.br/5LEdbjnbjZ",
+"nota": 4.8,
+"vendas": 372,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T18:23:40",
+"loja": null,
+"status": "ativa",
+"cat": "Casa e decoração"
+},
+{
+"item": "23099658391",
+"cod": "R12",
+"nome": "2 ou 4 Ganchos adesivos para varão de cortina que não precisa furar suporte de parede",
+"preco": 7.99,
+"de": 26.63,
+"desconto": 70,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/sg-11134201-825ax-ms4e8xuwkhza09",
+"link": "https://s.shopee.com.br/80FOmarSEY",
+"nota": 4.7,
+"vendas": 7289,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T18:23:03",
+"loja": null,
+"status": "ativa",
+"cat": "Cama mesa e banho"
+},
+{
+"item": "MLB4326752557",
+"cod": "R11",
+"nome": "Kit 2 Conjunto Top E Shorts Academia Los Angeles",
+"preco": 39.89,
+"de": 75.0,
+"desconto": 46,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_781764-MLB114536049090_082026-AB-kit-2-conjunto-top-e-shorts-academia-los-angeles.jpg",
+"link": "https://meli.la/2T7ubHM",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T18:22:26",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Moda"
+},
 {
 "item": "MLB53658747",
 "cod": "R10",
@@ -1962,26 +2038,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Celulares"
-},
-{
-"item": "MLB87184469",
-"cod": "R06",
-"nome": "Kit 3 Potes de Vidro Borossilicato Herméticos Com Tampa Trava Vedação Marmita Porta Alimentos Freezer Micro-ondas",
-"preco": 29.89,
-"de": 79.9,
-"desconto": 62,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_839596-MLA121602670006_122026-AB.jpg",
-"link": "https://meli.la/1YHMihh",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-28T18:28:19",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Cozinha"
 }
 ],
-"n_anteriores": 2577
+"n_anteriores": 2574
 }
