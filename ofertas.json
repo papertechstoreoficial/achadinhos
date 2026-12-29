@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-29T16:15:05",
+"atualizado": "2026-12-29T16:26:40",
 "horas": 24,
 "relampago": [
 {
@@ -64,6 +64,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB37866637",
+"cod": "R99",
+"nome": "Guarda Sol Ombrelone Capri Piscina E Jardim 3m X 3m Chalesco Cor Bege Lisa",
+"preco": 451.0,
+"de": 808.42,
+"desconto": 44,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_823026-MLA109460078637_032026-AB.jpg",
+"link": "https://meli.la/18SiWnW",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T16:16:11",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB28065890",
 "cod": "R98",
@@ -1927,5 +1946,5 @@
 "cat": "Tech e informática"
 }
 ],
-"n_anteriores": 2579
+"n_anteriores": 2578
 }
