@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-29T18:29:36",
+"atualizado": "2026-12-29T19:08:17",
 "horas": 24,
 "relampago": [
 {
@@ -44,6 +44,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB46329411",
+"cod": "R15",
+"nome": "Câmera de Segurança Wi-Fi A28B 4K Dupla Lente Visão Noturna Colorida Full Hd Externa Prova D'água Ip66 Sensor Movimento ",
+"preco": 133.02,
+"de": 229.36,
+"desconto": 42,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_744022-MLA117281808570_102026-AB.jpg",
+"link": "https://meli.la/2jXCk99",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T18:47:24",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Fotos e vídeos"
+},
 {
 "item": "22999372705",
 "cod": "R14",
@@ -2000,45 +2019,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "TVs e Vídeo"
-},
-{
-"item": "MLB52162585",
-"cod": "R08",
-"nome": "Chapinha Taiff Gloss Rose Bivolt 230°C Prancha Alisadora Profissional",
-"preco": 207.1,
-"de": 475.24,
-"desconto": 56,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_733945-MLA121685326397_112026-AB.jpg",
-"link": "https://meli.la/2cJyXNi",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-28T19:03:06",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Beleza"
-},
-{
-"item": "MLB65319819",
-"cod": "R07",
-"nome": "Smartphone Motorola Moto G67 5g - 256gb 4gb Ram + 8gb Ram Boost, Camera 50mp Sony Lytia 600, Tela 1.5k Extreme Amoled 12",
-"preco": 1439.0,
-"de": 3299.0,
-"desconto": 56,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_859554-MLA106048223542_022026-AB.jpg",
-"link": "https://meli.la/1zTyw2g",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-28T18:47:40",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
 }
 ],
-"n_anteriores": 2574
+"n_anteriores": 2576
 }
