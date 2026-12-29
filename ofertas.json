@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-29T08:24:11",
+"atualizado": "2026-12-29T08:48:12",
 "horas": 24,
 "relampago": [
 {
@@ -64,6 +64,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB18725403",
+"cod": "R54",
+"nome": "Proteína Growth Supplements Basic Whey em pó sabor Chocolate x 1kg",
+"preco": 69.99,
+"de": 104.9,
+"desconto": 33,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_819000-MLA101180020755_122025-AB.jpg",
+"link": "https://meli.la/1MjbL7y",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T08:38:39",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Saúde e bem-estar"
+},
 {
 "item": "MLB22780612",
 "cod": "R53",
@@ -1640,45 +1659,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Organização e bolsas"
-},
-{
-"item": "MLB46439669",
-"cod": "R67",
-"nome": "Caixa de Som AIWA Boombox Plus 200W Bivolt AWS-BBS-01-B",
-"preco": 1298.0,
-"de": 1999.0,
-"desconto": 35,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_853211-MLA89578985576_082025-AB.jpg",
-"link": "https://meli.la/3126pLz",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-28T08:44:01",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Fones e áudio"
-},
-{
-"item": "MLB80540644",
-"cod": "R66",
-"nome": "Fone de Ouvido Inova Bluetooth 6.0 Esportivo, com Gancho e Cancelamento de Ruído IPX5",
-"preco": 78.0,
-"de": 120.0,
-"desconto": 35,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_635982-MLA117703991862_102026-AB.jpg",
-"link": "https://meli.la/1X5zn2r",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-28T08:25:07",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Fones e áudio"
 }
 ],
-"n_anteriores": 2581
+"n_anteriores": 2583
 }
