@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-29T01:45:50",
+"atualizado": "2026-12-29T02:11:04",
 "horas": 24,
 "relampago": [
 {
@@ -64,6 +64,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB54157947",
+"cod": "R37",
+"nome": "Climatizador de Ar Frio Enerbras 4L 4 em 1 Portátil 55W com Controle",
+"preco": 399.9,
+"de": 599.0,
+"desconto": 33,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_823764-MLA99426979292_112025-AB.jpg",
+"link": "https://meli.la/31WoWvn",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T02:01:47",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB72043079",
 "cod": "R36",
@@ -1621,45 +1640,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB65588451",
-"cod": "R51",
-"nome": "Carregador Portátil Hardline Turbo 20000mAh com Display Digital e 3 Portas USB-C",
-"preco": 66.99,
-"de": 129.9,
-"desconto": 48,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_753409-MLA110029138996_042026-AB.jpg",
-"link": "https://meli.la/2XCt7pE",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-28T02:07:41",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Acessórios para celular"
-},
-{
-"item": "MLB25336599",
-"cod": "R50",
-"nome": "Ração Quatree Life Gatos Ad Salmão 10,1kg (sem Transgênicos)",
-"preco": 114.9,
-"de": 277.9,
-"desconto": 58,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_930342-MLA99833216367_112025-AB.jpg",
-"link": "https://meli.la/16dRY93",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-28T01:48:10",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Pet"
 }
 ],
-"n_anteriores": 2577
+"n_anteriores": 2579
 }
