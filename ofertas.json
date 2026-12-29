@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-28T21:23:57",
+"atualizado": "2026-12-28T21:44:46",
 "horas": 24,
 "relampago": [
 {
@@ -45,6 +45,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB45513356",
+"cod": "R16",
+"nome": "Samsung Galaxy S25 5G, 256GB, 12GB, Câmera Tripla - Azul claro",
+"preco": 3499.0,
+"de": 5999.0,
+"desconto": 41,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_715921-MLA109035229828_032026-AB.jpg",
+"link": "https://meli.la/27H7vr8",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-28T21:41:43",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Celulares"
+},
 {
 "item": "MLB41035263",
 "cod": "R15",
@@ -1697,45 +1716,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB26098294",
-"cod": "R26",
-"nome": "Cesto De Roupa Kontuz cesto para roupas brinquedos banheiro lavanderia quarto Cor Cinza",
-"preco": 34.9,
-"de": 119.9,
-"desconto": 70,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_891915-MLA95697252472_102025-AB.jpg",
-"link": "https://meli.la/32H85T8",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-27T21:42:52",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Infantil"
-},
-{
-"item": "MLB72199856",
-"cod": "R25",
-"nome": "Lixeira Automática Inteligente 14L com Sensor Infravermelho Tampa Automática Sem Toque USB Recarregável Anti Odor",
-"preco": 62.99,
-"de": 257.99,
-"desconto": 75,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_784288-MLA111667925646_062026-AB.jpg",
-"link": "https://meli.la/2ZbmtVU",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-27T21:33:10",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Casa e decoração"
 }
 ],
-"n_anteriores": 2567
+"n_anteriores": 2568
 }
