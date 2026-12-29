@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-29T08:07:59",
+"atualizado": "2026-12-29T08:24:11",
 "horas": 24,
 "relampago": [
 {
@@ -64,6 +64,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB22780612",
+"cod": "R53",
+"nome": "Ventilador Teto Tron Marbella 3 Pas MDF Branco Parede",
+"preco": 199.99,
+"de": 399.0,
+"desconto": 49,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_860316-MLA117154106047_092026-AB.jpg",
+"link": "https://meli.la/1ZGDVDS",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T08:16:36",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Casa e decoração"
+},
 {
 "item": "MLB17331957",
 "cod": "R52",
@@ -1659,26 +1678,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Fones e áudio"
-},
-{
-"item": "MLB81048040",
-"cod": "R65",
-"nome": "Smart TV Rig Vizzion 50\" 4K LED com Google TV e Dolby Audio",
-"preco": 1999.0,
-"de": 3199.0,
-"desconto": 37,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_707891-MLA118580356652_102026-AB.jpg",
-"link": "https://meli.la/24Hdt5F",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-28T08:16:46",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "TVs e Vídeo"
 }
 ],
-"n_anteriores": 2580
+"n_anteriores": 2581
 }
