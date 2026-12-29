@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-29T10:26:46",
+"atualizado": "2026-12-29T11:02:26",
 "horas": 24,
 "relampago": [
 {
@@ -64,6 +64,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB70514531",
+"cod": "R70",
+"nome": "Carregador Portátil Power Bank 20.000mah Turbo Celular Carga Rápida 22.5w Premium Display Visor Grande Universal Usb-c V",
+"preco": 89.9,
+"de": 129.9,
+"desconto": 30,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_957533-MLA124063118235_122026-AB.jpg",
+"link": "https://meli.la/1evBfeU",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T10:52:30",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Acessórios para celular"
+},
 {
 "item": "MLB28530314",
 "cod": "R69",
@@ -1678,25 +1697,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Beleza"
-},
-{
-"item": "MLB17384486",
-"cod": "R81",
-"nome": "Whisky Ballantine's Finest Blended 1L Escoces",
-"preco": 64.47,
-"de": 94.7,
-"desconto": 31,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_847272-MLA114117651367_072026-AB.jpg",
-"link": "https://meli.la/1EFaDPt",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-28T10:43:19",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
 "n_anteriores": 2586
