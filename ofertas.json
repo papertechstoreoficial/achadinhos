@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-29T09:43:23",
+"atualizado": "2026-12-29T09:54:43",
 "horas": 24,
 "relampago": [
 {
@@ -64,6 +64,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB26454796",
+"cod": "R62",
+"nome": "Whey Protein Concentrado 100% 900g Refil Dark Lab Sabor Morango",
+"preco": 129.99,
+"de": 499.99,
+"desconto": 74,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_622912-MLA119411606982_112026-AB.jpg",
+"link": "https://meli.la/2WczNcK",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T09:46:06",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Saúde e bem-estar"
+},
 {
 "item": "MLB19617679",
 "cod": "R61",
@@ -1640,25 +1659,6 @@
 "loja": null,
 "status": "ativa",
 "cat": "Saúde e bem-estar"
-},
-{
-"item": "MLB39335649",
-"cod": "R75",
-"nome": "Berço Portátil Infantil Cercado Desmontável 2 Alturas Mosquiteiro Colchonete Até 15kg Lazy Maxi Baby",
-"preco": 429.99,
-"de": 699.99,
-"desconto": 38,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_888998-MLA121095021444_122026-AB.jpg",
-"link": "https://meli.la/1TsvzYE",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-28T09:53:05",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Infantil"
 }
 ],
 "n_anteriores": 2585
