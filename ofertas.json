@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-29T06:37:30",
+"atualizado": "2026-12-29T06:48:47",
 "horas": 24,
 "relampago": [
 {
@@ -64,6 +64,25 @@
 }
 ],
 "achado": [
+{
+"item": "58215621878",
+"cod": "R42",
+"nome": "Cabo De Carregador 3 Em 1 100W 6A Tipo C Lightning Micro USB Carga Rápida Liga De Zinco 1,2M",
+"preco": 13.89,
+"de": 43.41,
+"desconto": 68,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-820ll-mrjws5j3sz5x36",
+"link": "https://s.shopee.com.br/9ARLOW7Iy3",
+"nota": 4.7,
+"vendas": 2608,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T06:40:54",
+"loja": null,
+"status": "ativa",
+"cat": "Acessórios para celular"
+},
 {
 "item": "58253202193",
 "cod": "R41",
@@ -1640,25 +1659,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Casa e decoração"
-},
-{
-"item": "26647022731",
-"cod": "R55",
-"nome": "Kit Com 3 Até 5 Conjuntos Baby Doll Estampados Sem Bojo Tecido Leve e Confortável",
-"preco": 33.99,
-"de": 65.37,
-"desconto": 48,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/br-11134207-820m3-muy33trf6mtcf4",
-"link": "https://s.shopee.com.br/W9LTTAJgb",
-"nota": 4.7,
-"vendas": 2476,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-28T06:37:32",
-"loja": null,
-"status": "ativa",
-"cat": "Achados"
 }
 ],
 "n_anteriores": 2580
