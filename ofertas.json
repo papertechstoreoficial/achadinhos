@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-29T13:43:47",
+"atualizado": "2026-12-29T13:50:30",
 "horas": 24,
 "relampago": [
 {
@@ -64,6 +64,63 @@
 }
 ],
 "achado": [
+{
+"item": "22094228471",
+"cod": "R86",
+"nome": "Guarda Chuva Dupla Face Reforçado Contra Raios UV Dobrável Compacto Manual Portátil Secagem Rápida",
+"preco": 18.9,
+"de": 45.0,
+"desconto": 58,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcthhzzdi8zlef",
+"link": "https://s.shopee.com.br/3qPklTZop8",
+"nota": 4.6,
+"vendas": 1424,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T13:45:05",
+"loja": null,
+"status": "ativa",
+"cat": "Achados"
+},
+{
+"item": "22993203986",
+"cod": "R85",
+"nome": "Creatine Protein Bar Display 12 uni - Dark Lab",
+"preco": 78.9,
+"de": 187.86,
+"desconto": 58,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-7r98o-lympor2a2hlhc7",
+"link": "https://s.shopee.com.br/5VXykVhLMQ",
+"nota": 4.9,
+"vendas": 129,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T13:44:46",
+"loja": null,
+"status": "ativa",
+"cat": "Achados"
+},
+{
+"item": "MLB75667882",
+"cod": "R84",
+"nome": "Kit 3 Potes de Vidro 1040ml com Divisória e Tampa Hermética Borossilicato Pítia",
+"preco": 55.99,
+"de": 110.0,
+"desconto": 49,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_929213-MLA115998942874_092026-AB.jpg",
+"link": "https://meli.la/2h6AB6A",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T13:44:24",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "MLB36197827",
 "cod": "R83",
@@ -1794,5 +1851,5 @@
 "cat": "Saúde e bem-estar"
 }
 ],
-"n_anteriores": 2583
+"n_anteriores": 2581
 }
