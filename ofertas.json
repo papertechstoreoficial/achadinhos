@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-29T12:22:52",
+"atualizado": "2026-12-29T13:02:57",
 "horas": 24,
 "relampago": [
 {
@@ -64,6 +64,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB5587033927",
+"cod": "R81",
+"nome": "Esteira Ergométrica Elétrica Dobrável Residencial Cardio",
+"preco": 668.99,
+"de": 1499.0,
+"desconto": 55,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_773728-MLB116246249633_082026-AB-esteira-ergometrica-eletrica-dobravel-residencial-cardio-preto-220v.jpg",
+"link": "https://meli.la/1zvTRZ3",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T12:48:40",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB19750535",
 "cod": "R80",
@@ -1754,45 +1773,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Celulares"
-},
-{
-"item": "MLB66117014",
-"cod": "R88",
-"nome": "Monitor 21,5 Philips Led 221v8lbw3 Widescreen 120hz 1ms",
-"preco": 449.0,
-"de": 770.0,
-"desconto": 41,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_807000-MLA107909905197_032026-AB.jpg",
-"link": "https://meli.la/2hsALCU",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-28T13:01:25",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Tech e informática"
-},
-{
-"item": "MLB1040287802",
-"cod": "R87",
-"nome": "Apple iPhone 16 (128 GB) - Rosa - Distribuidor Autorizado",
-"preco": 4509.0,
-"de": 7799.0,
-"desconto": 42,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_814556-MLA95640549800_102025-AB.jpg",
-"link": "https://meli.la/1us8MhP",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-28T12:33:00",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
 }
 ],
-"n_anteriores": 2583
+"n_anteriores": 2584
 }
