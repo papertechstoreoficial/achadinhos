@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-29T09:02:38",
+"atualizado": "2026-12-29T09:22:31",
 "horas": 24,
 "relampago": [
 {
@@ -64,6 +64,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB47535705",
+"cod": "R60",
+"nome": "Câmera Inteligente IM7+3MP de Resolução Intelbras",
+"preco": 303.2,
+"de": 449.9,
+"desconto": 32,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_892568-MLA99939109103_112025-AB.jpg",
+"link": "https://meli.la/2hZ8MdZ",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T09:14:16",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Fotos e vídeos"
+},
 {
 "item": "MLB44844303",
 "cod": "R59",
@@ -1716,25 +1735,6 @@
 "loja": null,
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "MLB52053098",
-"cod": "R69",
-"nome": "Samsung Galaxy Watch8 Smartwatch 40mm BT, Galaxy AI - Grafite",
-"preco": 1027.0,
-"de": 2707.0,
-"desconto": 62,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_783024-MLA110125232386_042026-AB.jpg",
-"link": "https://meli.la/2Shwz9j",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-28T09:14:10",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Relógios"
 }
 ],
 "n_anteriores": 2581
