@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-29T02:41:18",
+"atualizado": "2026-12-29T03:06:23",
 "horas": 24,
 "relampago": [
 {
@@ -64,6 +64,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB5221490621",
+"cod": "R39",
+"nome": "Creatina Monohidratada 500g Pouch - Growth Supplements",
+"preco": 59.9,
+"de": 139.9,
+"desconto": 57,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_923658-MLB117765624789_092026-AB-creatina-monohidratada-500g-pouch-growth-supplements-sem-sabor.jpg",
+"link": "https://meli.la/2eWCpnD",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T02:56:47",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Saúde e bem-estar"
+},
 {
 "item": "MLB77311415",
 "cod": "R38",
@@ -1621,25 +1640,6 @@
 "loja": null,
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "MLB46990477",
-"cod": "R53",
-"nome": "Câmera de Segurança Externa Yoosee Wi-Fi Full HD 360° Visão Noturna IP66",
-"preco": 86.03,
-"de": 156.42,
-"desconto": 45,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_781712-MLA89131722950_082025-AB.jpg",
-"link": "https://meli.la/1qJAoQP",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-28T02:48:50",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Fotos e vídeos"
 }
 ],
 "n_anteriores": 2580
