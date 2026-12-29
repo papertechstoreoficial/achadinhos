@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-29T07:51:19",
+"atualizado": "2026-12-29T08:07:59",
 "horas": 24,
 "relampago": [
 {
@@ -64,6 +64,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB17331957",
+"cod": "R52",
+"nome": "Whisky Johnnie Walker Red Label 1.0L",
+"preco": 74.2,
+"de": 115.9,
+"desconto": 35,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_968730-MLA114116802461_072026-AB.jpg",
+"link": "https://meli.la/2ifYSCH",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T08:02:53",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB8115097036",
 "cod": "R51",
@@ -1659,25 +1678,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "TVs e Vídeo"
-},
-{
-"item": "MLB57032440",
-"cod": "R64",
-"nome": "Cadeira de Escritório Presidente Columbus Preto NR17 120kg Ergonômica Giratória com Tela Mesh HomeNow",
-"preco": 336.99,
-"de": 659.0,
-"desconto": 48,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_651752-MLA95643261450_102025-AB.jpg",
-"link": "https://meli.la/11BpgUU",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-28T07:52:44",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
 "n_anteriores": 2580
