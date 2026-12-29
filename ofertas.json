@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-28T23:30:13",
+"atualizado": "2026-12-28T23:39:51",
 "horas": 24,
 "relampago": [
 {
@@ -64,6 +64,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB18596028",
+"cod": "R29",
+"nome": "Câmera de Segurança Inteligente Intelbras iM3 C Branca",
+"preco": 143.65,
+"de": 229.9,
+"desconto": 37,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_798191-MLA99474077760_112025-AB.jpg",
+"link": "https://meli.la/1hEP4yJ",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-28T23:33:25",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Fotos e vídeos"
+},
 {
 "item": "MLB52934530",
 "cod": "R28",
@@ -1621,83 +1640,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Organização e bolsas"
-},
-{
-"item": "MLB62816576",
-"cod": "R43",
-"nome": "Bicicleta Spinning Romantic Crown Preto Roda Inércia 13kg",
-"preco": 707.48,
-"de": 1799.0,
-"desconto": 60,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_888363-MLA112174121516_062026-AB.jpg",
-"link": "https://meli.la/1n7BT8N",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-27T23:35:49",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Esporte"
-},
-{
-"item": "MLB80740645",
-"cod": "R42",
-"nome": "Estação De Musculação Completa 45kg Carga efetiva maior Flexora extensora Voador triceps biceps Aparelho Academia para C",
-"preco": 1499.0,
-"de": 6600.0,
-"desconto": 77,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_961166-MLA118368855560_102026-AB.jpg",
-"link": "https://meli.la/2u29C9H",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-27T23:35:46",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Esporte"
-},
-{
-"item": "23998779906",
-"cod": "R41",
-"nome": "Inova caixa de som bluetooth tws Luz RGB Xtreme 4 Pen Drive FM Tipo-C Resistente A Água IPX6 Caixinha de Som Boombox",
-"preco": 189.9,
-"de": 339.11,
-"desconto": 44,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/br-11134207-7r98o-md18ytp2loaa9c",
-"link": "https://s.shopee.com.br/3BA6BKjmpY",
-"nota": 4.9,
-"vendas": 727,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-27T23:34:48",
-"loja": null,
-"status": "ativa",
-"cat": "Fones e áudio"
-},
-{
-"item": "58259749592",
-"cod": "R40",
-"nome": "Kit Carregador 67W Turbo + Cabo Tipo-C Carga Rápida Universal Xiaomi Redmi Note E Poco X7 Android",
-"preco": 29.51,
-"de": 50.02,
-"desconto": 41,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/sg-11134201-8258n-mr8vmek85csha1",
-"link": "https://s.shopee.com.br/8poSviKccu",
-"nota": 4.5,
-"vendas": 5524,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-27T23:34:11",
-"loja": null,
-"status": "ativa",
-"cat": "Acessórios para celular"
 }
 ],
-"n_anteriores": 2573
+"n_anteriores": 2576
 }
