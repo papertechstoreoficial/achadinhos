@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-29T15:52:30",
+"atualizado": "2026-12-29T16:15:05",
 "horas": 24,
 "relampago": [
 {
@@ -64,6 +64,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB28065890",
+"cod": "R98",
+"nome": "Notebook ASUS Vivobook Go 15 E1504FA-NJ836W AMD Ryzen 5 7520U 2,8 GHz 8GB 512GB SSD Windows 11 Home 15,6\" Full Hd Preto",
+"preco": 3199.0,
+"de": 5899.0,
+"desconto": 45,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_993199-MLA99451678190_112025-AB.jpg",
+"link": "https://meli.la/2UiVZRr",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T16:06:34",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Tech e informática"
+},
 {
 "item": "23698384152",
 "cod": "R97",
@@ -1906,45 +1925,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Tech e informática"
-},
-{
-"item": "MLB19543636",
-"cod": "R97",
-"nome": "Trident Menta Sem Açúcar Caixa 21 Unidades 8g Chicletes",
-"preco": 36.99,
-"de": 66.99,
-"desconto": 44,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_744301-MLA116222406058_092026-AB.jpg",
-"link": "https://meli.la/1HKgsDK",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-28T16:13:00",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
-},
-{
-"item": "MLB64674843",
-"cod": "R96",
-"nome": "Pulverizador Costal Bomba Máquina Passar Veneno Agricola Manual 20 Litros Cor Amarelo Bpm200e The Black Tools",
-"preco": 148.99,
-"de": 279.9,
-"desconto": 46,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_663606-MLA105473255225_012026-AB.jpg",
-"link": "https://meli.la/1m8qceR",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-28T16:06:09",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 2578
+"n_anteriores": 2579
 }
