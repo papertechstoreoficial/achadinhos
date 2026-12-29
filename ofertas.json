@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-29T07:18:11",
+"atualizado": "2026-12-29T07:38:04",
 "horas": 24,
 "relampago": [
 {
@@ -64,6 +64,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB66734549",
+"cod": "R45",
+"nome": "Fone de Ouvido Bluetooth TWS Esportivo com Gancho para Academia e Corrida",
+"preco": 49.49,
+"de": 94.9,
+"desconto": 47,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_851890-MLA108089943024_032026-AB.jpg",
+"link": "https://meli.la/1JhvoNT",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T07:32:33",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Fones e áudio"
+},
 {
 "item": "MLB80789642",
 "cod": "R44",
@@ -1621,25 +1640,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Saúde e bem-estar"
-},
-{
-"item": "MLB3872940278",
-"cod": "R59",
-"nome": "Camisa Polo Lacoste Original Em Promoção",
-"preco": 219.99,
-"de": 488.51,
-"desconto": 54,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_874142-MLB121473173323_112026-AB-camisa-polo-lacoste-original-em-promoco.jpg",
-"link": "https://meli.la/24tjDGS",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-28T07:18:22",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Moda"
 }
 ],
 "n_anteriores": 2581
