@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-29T13:23:26",
+"atualizado": "2026-12-29T13:43:47",
 "horas": 24,
 "relampago": [
 {
@@ -64,6 +64,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB36197827",
+"cod": "R83",
+"nome": "Perfume Masculino Eau de Toilette Ralph Lauren Polo Green 125 ml",
+"preco": 456.33,
+"de": 919.0,
+"desconto": 50,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_925249-MLA106199792825_012026-AB.jpg",
+"link": "https://meli.la/2a2Q1bL",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T13:37:40",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Beleza"
+},
 {
 "item": "MLB52027456",
 "cod": "R82",
@@ -1773,25 +1792,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Saúde e bem-estar"
-},
-{
-"item": "MLB60073309",
-"cod": "R89",
-"nome": "Basike Fone De Ouvido Sem Fio Bluetooth Esportivo 60Hrs IPX6 ANC Fone Bluetooth Gancho Estére Para Iphone Auricula Branc",
-"preco": 76.99,
-"de": 233.87,
-"desconto": 67,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_992324-MLA111684484647_052026-AB.jpg",
-"link": "https://meli.la/2bN2o6e",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-28T13:26:34",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
 }
 ],
 "n_anteriores": 2583
