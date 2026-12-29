@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-28T22:48:58",
+"atualizado": "2026-12-28T23:02:56",
 "horas": 24,
 "relampago": [
 {
@@ -64,6 +64,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB80524987",
+"cod": "R24",
+"nome": "Ar Condicionado Split Inverter 9000 Btus Wifi/alexa Frio Comando De Voz Google Vertys Branco",
+"preco": 1999.0,
+"de": 4239.0,
+"desconto": 52,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_884697-MLA117652707892_102026-AB.jpg",
+"link": "https://meli.la/18BDBsX",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-28T22:57:53",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Tech e informática"
+},
 {
 "item": "MLB55762063",
 "cod": "R23",
@@ -1659,26 +1678,7 @@
 "loja": null,
 "status": "ativa",
 "cat": "Moda"
-},
-{
-"item": "MLB65560108",
-"cod": "R36",
-"nome": "Celular Samsung Galaxy S26 5G, 256GB, 12GB RAM, Galaxy AI, Câmera Tripla de 50+12+10, Tela de 6.3\" Violeta",
-"preco": 4199.0,
-"de": 7799.0,
-"desconto": 46,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_782243-MLA113887559528_072026-AB.jpg",
-"link": "https://meli.la/1E47Xxx",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-27T22:59:04",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
 }
 ],
-"n_anteriores": 2573
+"n_anteriores": 2574
 }
