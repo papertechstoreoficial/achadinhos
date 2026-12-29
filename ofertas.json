@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-29T16:56:40",
+"atualizado": "2026-12-29T17:28:12",
 "horas": 24,
 "relampago": [
 {
@@ -42,28 +42,46 @@
 }
 ],
 "cupom": [],
-"frete": [
+"frete": [],
+"achado": [
 {
-"item": "MLB78312988",
-"cod": "R03",
-"nome": "Notebook HP 200 G2i Intel Core 3 100U 16\" Com 8GB RAM e SSD de 256GB",
-"preco": 3099.0,
-"de": 4493.0,
-"desconto": 31,
+"item": "18198165593",
+"cod": "R05",
+"nome": "Calça Jeans Feminina Wide Leg Cintura Alta Pantalona Tecido Leve 100% Algodão",
+"preco": 69.9,
+"de": 148.72,
+"desconto": 53,
 "origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_722710-MLA116718642433_082026-AB.jpg",
-"link": "https://meli.la/2QpdFoX",
+"img": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7tz7imdb29uf2",
+"link": "https://s.shopee.com.br/30qe0sLAwX",
+"nota": 4.8,
+"vendas": 7648,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T17:12:32",
+"loja": null,
+"status": "ativa",
+"cat": "Moda"
+},
+{
+"item": "MLB84721396",
+"cod": "R04",
+"nome": "Monitor LG FHD Gamer & Office com telaIPS 24”, 1ms (MBR), 144Hz nativo, FreeSync, HDR10, sRGB, Modo leitura, Flicker Saf",
+"preco": 529.0,
+"de": 1500.0,
+"desconto": 64,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_750767-MLA120880534596_112026-AB.jpg",
+"link": "https://meli.la/1k9m83o",
 "nota": null,
 "vendas": 0,
-"frete_gratis": true,
+"frete_gratis": false,
 "cupom": false,
-"quando": "2026-12-28T17:16:18",
+"quando": "2026-12-29T17:11:59",
 "loja": "Mercado Livre",
 "status": "ativa",
-"cat": "Tech e informática"
-}
-],
-"achado": [
+"cat": "Gamers"
+},
 {
 "item": "58219981801",
 "cod": "R03",
@@ -1906,64 +1924,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Celulares"
-},
-{
-"item": "MLB78312988",
-"cod": "R03",
-"nome": "Notebook HP 200 G2i Intel Core 3 100U 16\" Com 8GB RAM e SSD de 256GB",
-"preco": 3099.0,
-"de": 4493.0,
-"desconto": 31,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_722710-MLA116718642433_082026-AB.jpg",
-"link": "https://meli.la/2QpdFoX",
-"nota": null,
-"vendas": 0,
-"frete_gratis": true,
-"cupom": false,
-"quando": "2026-12-28T17:16:18",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Tech e informática"
-},
-{
-"item": "MLB5739053570",
-"cod": "R02",
-"nome": "Tenda Gazebo Tenda Para Camping Azul Mor X-flex Oxford",
-"preco": 515.75,
-"de": 799.99,
-"desconto": 35,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_693419-MLB93070350174_092025-AB-tenda-gazebo-tenda-para-camping-azul-mor-x-flex-oxford-gazebo-azul.jpg",
-"link": "https://meli.la/2bq13Wn",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-28T17:10:23",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Esporte"
-},
-{
-"item": "58206007853",
-"cod": "R01",
-"nome": "New Star Sensor de Movimento para lâmpada Soquete E27 c sensor de presença Bivolt 110V~220V Max 60W",
-"preco": 17.95,
-"de": 105.59,
-"desconto": 83,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/br-11134207-820m9-moxkw2r0nb4301",
-"link": "https://s.shopee.com.br/6fjzWDYsOR",
-"nota": 4.9,
-"vendas": 17548,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-28T17:09:49",
-"loja": null,
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 2578
+"n_anteriores": 2579
 }
