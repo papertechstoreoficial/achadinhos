@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-29T01:07:16",
+"atualizado": "2026-12-29T01:18:02",
 "horas": 24,
 "relampago": [
 {
@@ -64,6 +64,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB68609492",
+"cod": "R34",
+"nome": "Cadeira De Escritorio Noble Presidente Ergonomica Couro Sintetico Com Apoio De Pes Cor Preta Vincere Brasil",
+"preco": 409.06,
+"de": 886.8,
+"desconto": 53,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_772208-MLA109984612452_042026-AB.jpg",
+"link": "https://meli.la/2g7D4ht",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T01:13:50",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB27935510",
 "cod": "R33",
@@ -1621,25 +1640,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Organização e bolsas"
-},
-{
-"item": "MLB19592785",
-"cod": "R48",
-"nome": "Proteína Adaptogen Science Tasty Whey Gourmet em pó Sem sabor x 900g",
-"preco": 190.95,
-"de": 299.0,
-"desconto": 36,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_846951-MLA99472261808_112025-AB.jpg",
-"link": "https://meli.la/1KJqwtK",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-28T01:07:32",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Saúde e bem-estar"
 }
 ],
 "n_anteriores": 2577
