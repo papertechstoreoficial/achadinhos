@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-29T19:23:23",
+"atualizado": "2026-12-29T19:55:18",
 "horas": 24,
 "relampago": [
 {
@@ -44,6 +44,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB53283626",
+"cod": "R20",
+"nome": "Impressora 3d Bambu Lab A1 Sem Ams Prateado Cinza",
+"preco": 2799.0,
+"de": 5599.0,
+"desconto": 50,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_853666-MLA95660372594_102025-AB.jpg",
+"link": "https://meli.la/2muVkaF",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T19:41:59",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Tech e informática"
+},
 {
 "item": "23998323731",
 "cod": "R19",
@@ -2076,26 +2095,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB66055148",
-"cod": "R09",
-"nome": "Smart Tv 32 Philco Roku Tv Dolby Áudio Hdr10 P32crb",
-"preco": 917.1,
-"de": 1999.0,
-"desconto": 54,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_778452-MLA107805437109_022026-AB.jpg",
-"link": "https://meli.la/1qjBsgN",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-28T19:34:14",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "TVs e Vídeo"
 }
 ],
-"n_anteriores": 2573
+"n_anteriores": 2574
 }
