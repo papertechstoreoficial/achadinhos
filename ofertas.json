@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-29T15:21:58",
+"atualizado": "2026-12-29T15:36:10",
 "horas": 24,
 "relampago": [
 {
@@ -64,6 +64,63 @@
 }
 ],
 "achado": [
+{
+"item": "58270094374",
+"cod": "R94",
+"nome": "FROOG Short feminino preto com bolso lateral elástico cintura alta para academia e corrida",
+"preco": 39.99,
+"de": 129.0,
+"desconto": 69,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-820li-mu2ufncuvabm2a",
+"link": "https://s.shopee.com.br/AAJtALzQj4",
+"nota": 5.0,
+"vendas": 6525,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T15:25:07",
+"loja": null,
+"status": "ativa",
+"cat": "Moda"
+},
+{
+"item": "23497309877",
+"cod": "R93",
+"nome": "Espremedor Elétrico Laranja Limão Frutas Fazer Sucos Recarregável Usb Cozinha",
+"preco": 61.98,
+"de": 140.86,
+"desconto": 56,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/sg-11134201-8259f-msgkvfvn2sju02",
+"link": "https://s.shopee.com.br/4qII7DLZa0",
+"nota": 4.6,
+"vendas": 1208,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T15:24:37",
+"loja": null,
+"status": "ativa",
+"cat": "Cozinha"
+},
+{
+"item": "MLB7636300404",
+"cod": "R92",
+"nome": "Fone De Ouvido Bluetooth 6.0 Esportivo À Prova D'água Inova",
+"preco": 66.83,
+"de": 130.0,
+"desconto": 48,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_950855-MLB118265260884_102026-AB-fone-de-ouvido-bluetooth-60-esportivo-prova-dagua-inova-rosa.jpg",
+"link": "https://meli.la/2m2gDuU",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T15:24:08",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Fones e áudio"
+},
 {
 "item": "MLB25929487",
 "cod": "R91",
@@ -1849,26 +1906,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Fones e áudio"
-},
-{
-"item": "MLB23093854",
-"cod": "R94",
-"nome": "Câmera IP Yoosee H68 Externa Interna Visão Noturna Wi-Fi",
-"preco": 53.45,
-"de": 91.9,
-"desconto": 41,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_749287-MLU77128800196_062024-AB.jpg",
-"link": "https://meli.la/2qjfiDV",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-28T15:23:00",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Fotos e vídeos"
 }
 ],
-"n_anteriores": 2580
+"n_anteriores": 2578
 }
