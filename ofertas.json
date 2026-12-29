@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-29T13:02:57",
+"atualizado": "2026-12-29T13:23:26",
 "horas": 24,
 "relampago": [
 {
@@ -64,6 +64,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB52027456",
+"cod": "R82",
+"nome": "Smart Tv Samsung 32'' Hd Tizen Hdr Wi-fi Hdmi Monitor Bivolt Preta Preto",
+"preco": 979.0,
+"de": 2100.0,
+"desconto": 53,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_990428-MLA120708361838_112026-AB.jpg",
+"link": "https://meli.la/25SWfDi",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T13:21:34",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "TVs e Vídeo"
+},
 {
 "item": "MLB5587033927",
 "cod": "R81",
@@ -1775,5 +1794,5 @@
 "cat": "Celulares"
 }
 ],
-"n_anteriores": 2584
+"n_anteriores": 2583
 }
