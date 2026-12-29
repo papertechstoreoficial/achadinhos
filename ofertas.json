@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-29T14:31:41",
+"atualizado": "2026-12-29T14:55:46",
 "horas": 24,
 "relampago": [
 {
@@ -64,6 +64,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB23202980",
+"cod": "R90",
+"nome": "Cooktop Dako Supreme 5 Bocas de Vidro Temperado com Tripla Chama Preto Bivolt",
+"preco": 588.06,
+"de": 899.0,
+"desconto": 34,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_803177-MLA110859245564_052026-AB.jpg",
+"link": "https://meli.la/2ULsNTM",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T14:41:31",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "20098271687",
 "cod": "R89",
@@ -1849,25 +1868,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Beleza"
-},
-{
-"item": "MLB75638683",
-"cod": "R92",
-"nome": "Smartphone Samsung Galaxy A27 5G 128GB 6GB, Super Amoled 6.7'', Câmera Tripla 50MP Selfie 12MP, 5000 mAh, Ip64, NFC, Dua",
-"preco": 1427.0,
-"de": 2855.0,
-"desconto": 50,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_980851-MLA114915974381_072026-AB.jpg",
-"link": "https://meli.la/2E1yqqV",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-28T14:39:44",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
 }
 ],
 "n_anteriores": 2580
