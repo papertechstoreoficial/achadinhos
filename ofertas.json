@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-29T00:27:02",
+"atualizado": "2026-12-29T00:37:55",
 "horas": 24,
 "relampago": [
 {
@@ -1640,26 +1640,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Esporte"
-},
-{
-"item": "MLB6974183818",
-"cod": "R46",
-"nome": "Banco Supino Musculação Multifuncional Ajustável Em Casa",
-"preco": 616.48,
-"de": 1200.0,
-"desconto": 48,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_962972-MLB119957772212_112026-AB-banco-supino-musculaco-multifuncional-ajustavel-em-casa-preto.jpg",
-"link": "https://meli.la/1pWEV9X",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-28T00:34:53",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 2575
+"n_anteriores": 2576
 }
