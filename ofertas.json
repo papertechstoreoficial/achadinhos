@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-29T14:55:46",
+"atualizado": "2026-12-29T15:21:58",
 "horas": 24,
 "relampago": [
 {
@@ -64,6 +64,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB25929487",
+"cod": "R91",
+"nome": "Creatina Monohidratada 1kg 100% Pura - Dark Lab",
+"preco": 68.99,
+"de": 159.9,
+"desconto": 56,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_603981-MLA115262802698_082026-AB.jpg",
+"link": "https://meli.la/1jVVYoL",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T15:12:01",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Saúde e bem-estar"
+},
 {
 "item": "MLB23202980",
 "cod": "R90",
@@ -1849,25 +1868,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Fotos e vídeos"
-},
-{
-"item": "MLB75470339",
-"cod": "R93",
-"nome": "Secador De Cabelo 5 Em 1 Gokoco Gd031 Escova",
-"preco": 459.0,
-"de": 799.0,
-"desconto": 42,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_718319-MLA114533745557_072026-AB.jpg",
-"link": "https://meli.la/1DD2u1b",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-28T15:05:03",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Beleza"
 }
 ],
 "n_anteriores": 2580
