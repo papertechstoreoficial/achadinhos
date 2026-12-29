@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-28T23:58:15",
+"atualizado": "2026-12-29T00:10:05",
 "horas": 24,
 "relampago": [
 {
@@ -64,6 +64,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB67157400",
+"cod": "R31",
+"nome": "Impressora 3D Bambu Lab A1 Combo AMS Lite Bivolt",
+"preco": 4073.0,
+"de": 6207.0,
+"desconto": 34,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_655688-MLA108658783524_032026-AB.jpg",
+"link": "https://meli.la/2o68A3L",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T00:06:01",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Tech e informática"
+},
 {
 "item": "MLB59324352",
 "cod": "R30",
@@ -1621,25 +1640,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB70108915",
-"cod": "R45",
-"nome": "Samsung Galaxy A37 5g 8gb RAM 256Gb Lavanda",
-"preco": 1989.0,
-"de": 3899.0,
-"desconto": 48,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_874713-MLA110548543683_042026-AB.jpg",
-"link": "https://meli.la/1pmX3U7",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-28T00:07:36",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
 }
 ],
 "n_anteriores": 2576
