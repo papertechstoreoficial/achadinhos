@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-30T09:54:45",
+"atualizado": "2026-12-30T10:01:50",
 "horas": 24,
 "relampago": [
 {
@@ -23,8 +23,47 @@
 }
 ],
 "cupom": [],
-"frete": [],
+"frete": [
+{
+"item": "MLB53297390",
+"cod": "R74",
+"nome": "Fritadeira Air Fryer Forno Oven 12L Mondial 2000W AFON-12L-RI",
+"preco": 806.34,
+"de": 1399.0,
+"desconto": 42,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_621888-MLA109545448700_042026-AB.jpg",
+"link": "https://meli.la/2zeNeFU",
+"nota": null,
+"vendas": 0,
+"frete_gratis": true,
+"cupom": false,
+"quando": "2026-12-30T09:59:33",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+}
+],
 "achado": [
+{
+"item": "MLB53297390",
+"cod": "R74",
+"nome": "Fritadeira Air Fryer Forno Oven 12L Mondial 2000W AFON-12L-RI",
+"preco": 806.34,
+"de": 1399.0,
+"desconto": 42,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_621888-MLA109545448700_042026-AB.jpg",
+"link": "https://meli.la/2zeNeFU",
+"nota": null,
+"vendas": 0,
+"frete_gratis": true,
+"cupom": false,
+"quando": "2026-12-30T09:59:33",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "22094484158",
 "cod": "R73",
@@ -2097,5 +2136,5 @@
 "cat": "Organização e bolsas"
 }
 ],
-"n_anteriores": 2590
+"n_anteriores": 2589
 }
