@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-30T10:35:42",
+"atualizado": "2026-12-30T11:03:28",
 "horas": 24,
 "relampago": [
 {
@@ -45,6 +45,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB19444510",
+"cod": "R80",
+"nome": "Processador AMD Ryzen 5 5500 Boxed 100-100000457BOX AM4 Zen 3 6 Núcleos 12 Threads 3,6GHz Boost 4,2GHz Cache 19MB TDP 65",
+"preco": 583.65,
+"de": 1220.0,
+"desconto": 52,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_956174-MLA122186941244_122026-AB.jpg",
+"link": "https://meli.la/1sEYkJJ",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-30T10:52:21",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "MLB8068035292",
 "cod": "R79",
@@ -2077,25 +2096,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB70514531",
-"cod": "R70",
-"nome": "Carregador Portátil Power Bank 20.000mah Turbo Celular Carga Rápida 22.5w Premium Display Visor Grande Universal Usb-c V",
-"preco": 89.9,
-"de": 129.9,
-"desconto": 30,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_957533-MLA124063118235_122026-AB.jpg",
-"link": "https://meli.la/1evBfeU",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-29T10:52:30",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Acessórios para celular"
 }
 ],
 "n_anteriores": 2592
