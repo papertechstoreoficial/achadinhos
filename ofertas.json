@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-29T21:48:08",
+"atualizado": "2026-12-29T22:13:57",
 "horas": 24,
 "relampago": [
 {
@@ -44,6 +44,82 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "23198284438",
+"cod": "R34",
+"nome": "Garrafa Térmica 1.2L com Alça Giratória -Multifuncional Copo Térmico Inox Portátil+ | C/ Canudo & Tampa",
+"preco": 65.0,
+"de": 138.3,
+"desconto": 53,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-820mc-mnwjy5zghv5s06",
+"link": "https://s.shopee.com.br/6fk1RKhX4k",
+"nota": 4.9,
+"vendas": 92,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T22:04:19",
+"loja": null,
+"status": "ativa",
+"cat": "Cozinha"
+},
+{
+"item": "58216601427",
+"cod": "R33",
+"nome": "Porta Temperos Giratório 360 Graus 6, 9 ou 12 Potes de Vidro Organizador Cozinha Tampa Dosadora",
+"preco": 27.99,
+"de": 79.97,
+"desconto": 65,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-820m3-ms4c1u5vebd0fe",
+"link": "https://s.shopee.com.br/115egtLAUX",
+"nota": 4.9,
+"vendas": 316,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T22:03:48",
+"loja": null,
+"status": "ativa",
+"cat": "Cozinha"
+},
+{
+"item": "21276599648",
+"cod": "R32",
+"nome": "Bota Caterpillar Trilha Coturno Adventure Envio Rápido",
+"preco": 74.99,
+"de": 159.55,
+"desconto": 53,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-820mg-munuitt6odfk97",
+"link": "https://s.shopee.com.br/1D7V1uvMY",
+"nota": 4.5,
+"vendas": 528,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T22:03:26",
+"loja": null,
+"status": "ativa",
+"cat": "Moda"
+},
+{
+"item": "MLB64212276",
+"cod": "R31",
+"nome": "Relógio Inteligente Smartwatch GPS Autônomo À prova d'água 3ATM NOVANTE Masculino Feminino Esportivo Digital 530mAh Pret",
+"preco": 153.45,
+"de": 598.0,
+"desconto": 74,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_905711-MLA115745774435_082026-AB.jpg",
+"link": "https://meli.la/2E5aUC7",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T22:02:58",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Relógios"
+},
 {
 "item": "MLB966130534",
 "cod": "R30",
@@ -2133,26 +2209,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB47113437",
-"cod": "R17",
-"nome": "Smartphone Samsung Galaxy A36 5g 128gb 6gb Ram Câmera Tripla De Até 50mp Selfie De 12mp Ip67 Super Amoled 6.7'' Nfc Recu",
-"preco": 1399.0,
-"de": 2212.0,
-"desconto": 36,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_925275-MLA99995733515_112025-AB.jpg",
-"link": "https://meli.la/1cv3B7E",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-28T21:58:13",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
 }
 ],
-"n_anteriores": 2575
+"n_anteriores": 2572
 }
