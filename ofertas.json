@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-29T22:13:57",
+"atualizado": "2026-12-29T22:30:40",
 "horas": 24,
 "relampago": [
 {
@@ -44,6 +44,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB4217136989",
+"cod": "R35",
+"nome": "Tênis Treino Academia Anti Impacto Original Nb Respirável",
+"preco": 218.86,
+"de": 399.99,
+"desconto": 45,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_733851-MLB114205392329_072026-AB-tnis-treino-academia-anti-impacto-original-nb-respiravel.jpg",
+"link": "https://meli.la/1yTarQC",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T22:18:14",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Moda"
+},
 {
 "item": "23198284438",
 "cod": "R34",
@@ -2190,25 +2209,6 @@
 "loja": null,
 "status": "ativa",
 "cat": "Cama mesa e banho"
-},
-{
-"item": "MLB67473757",
-"cod": "R18",
-"nome": "Balão Bubble Bobo 24 Polegadas Transparente 50un Balão De Festa Balao Grande Transparente Balão Cha Revelacao Balao De F",
-"preco": 38.7,
-"de": 118.0,
-"desconto": 67,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_805195-MLA122787918413_112026-AB.jpg",
-"link": "https://meli.la/31cQ3Wb",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-28T22:17:25",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
 "n_anteriores": 2572
