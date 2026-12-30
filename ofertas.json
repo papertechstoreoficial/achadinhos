@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-30T00:58:04",
+"atualizado": "2026-12-30T01:21:29",
 "horas": 24,
 "relampago": [
 {
@@ -25,6 +25,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB50390212",
+"cod": "R48",
+"nome": "Bola de futebol Reebok Z-go Number 5 Now 6 Empo2000, cor branca",
+"preco": 56.96,
+"de": 114.99,
+"desconto": 50,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_853104-MLA117745826949_092026-AB.jpg",
+"link": "https://meli.la/11NCZNH",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-30T01:04:57",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Esporte"
+},
 {
 "item": "MLB22530387",
 "cod": "R47",
@@ -2133,26 +2152,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Celulares"
-},
-{
-"item": "MLB68609492",
-"cod": "R34",
-"nome": "Cadeira De Escritorio Noble Presidente Ergonomica Couro Sintetico Com Apoio De Pes Cor Preta Vincere Brasil",
-"preco": 409.06,
-"de": 886.8,
-"desconto": 53,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_772208-MLA109984612452_042026-AB.jpg",
-"link": "https://meli.la/2g7D4ht",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-29T01:13:50",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 2576
+"n_anteriores": 2577
 }
