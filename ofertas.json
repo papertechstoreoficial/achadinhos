@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-29T21:25:37",
+"atualizado": "2026-12-29T21:48:08",
 "horas": 24,
 "relampago": [
 {
@@ -44,6 +44,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB966130534",
+"cod": "R30",
+"nome": "Kit 6 Pares Meias Soquete Invisível Lupo Algodão Unissex",
+"preco": 39.99,
+"de": 82.5,
+"desconto": 51,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_633001-MLB79675473627_092024-AB-kit-6-pares-meias-soquete-invisivel-lupo-algodo-unissex.jpg",
+"link": "https://meli.la/1CJyqUi",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T21:34:45",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Moda"
+},
 {
 "item": "58256926114",
 "cod": "R29",
@@ -2133,26 +2152,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Celulares"
-},
-{
-"item": "MLB45513356",
-"cod": "R16",
-"nome": "Samsung Galaxy S25 5G, 256GB, 12GB, Câmera Tripla - Azul claro",
-"preco": 3499.0,
-"de": 5999.0,
-"desconto": 41,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_715921-MLA109035229828_032026-AB.jpg",
-"link": "https://meli.la/27H7vr8",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-28T21:41:43",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
 }
 ],
-"n_anteriores": 2574
+"n_anteriores": 2575
 }
