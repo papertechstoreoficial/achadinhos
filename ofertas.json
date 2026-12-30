@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-30T02:16:25",
+"atualizado": "2026-12-30T02:54:07",
 "horas": 24,
 "relampago": [
 {
@@ -25,6 +25,44 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB90389825",
+"cod": "R52",
+"nome": "Pla Outlet 1Kg Variação De Cor Troca de Cor Voolt3D 1Kg",
+"preco": 64.9,
+"de": 129.9,
+"desconto": 50,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_858926-MLA122793536646_122026-AB.jpg",
+"link": "https://meli.la/2rmiugF",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-30T02:41:17",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
+{
+"item": "57568964332",
+"cod": "R51",
+"nome": "Mascara Teia Hidratação Ouro Marroquino 500g | Efeito Teia Com Argan e Marula para Cabelos Ressecados | Fina Maria",
+"preco": 38.97,
+"de": 79.53,
+"desconto": 51,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-820lg-mu3hyk13qarmf7",
+"link": "https://s.shopee.com.br/8poWKImCs2",
+"nota": 4.9,
+"vendas": 8863,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-30T02:40:46",
+"loja": null,
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB4723259905",
 "cod": "R50",
@@ -2114,25 +2152,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Saúde e bem-estar"
-},
-{
-"item": "MLB77311415",
-"cod": "R38",
-"nome": "Pistola Fixação Finca Pino Grampeador E Pregador Para Concreto Aço Drywal Gesso Parede Com Maleta Com Acessorios E Oculo",
-"preco": 53.99,
-"de": 199.99,
-"desconto": 73,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_900397-MLA124099579569_122026-AB.jpg",
-"link": "https://meli.la/1d246QU",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-29T02:27:15",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
 "n_anteriores": 2580
