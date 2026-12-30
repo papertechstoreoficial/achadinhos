@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-29T23:40:34",
+"atualizado": "2026-12-29T23:51:19",
 "horas": 24,
 "relampago": [
 {
@@ -25,6 +25,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB6720873676",
+"cod": "R45",
+"nome": "Tênis Asics Revelation Couro Corrida Caminhada treino Barato",
+"preco": 99.9,
+"de": 333.0,
+"desconto": 70,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_977242-MLB124435938413_122026-AB-tnis-asics-revelation-couro-corrida-caminhadatreino-barato.jpg",
+"link": "https://meli.la/2fB6b6V",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-29T23:44:02",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Moda"
+},
 {
 "item": "22898199528",
 "cod": "R44",
