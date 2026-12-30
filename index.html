@@ -495,7 +495,7 @@ function render(manterFiltros){const r=ativo();if(S.q&&!ANT_OK)carregarAnteriore
   [...$('depts').children].forEach(b=>b.classList.toggle('on',!!((S.cat&&(b.dataset.c||'')===S.cat)||(S.ok&&b.dataset.ok===S.ok))));
   $('tInicio').classList.toggle('on',!r);$('tRel').classList.toggle('on',S.ok==='relampago');$('depts').querySelector('[data-home]').classList.toggle('on',!r);
   if(!r)return;
-  const B=base();let L=B.filter(p=>passa(p)&&(!p.so_hub||S.cat===p.cat||S.q));   // 14/12: 'só no HUB' aparece só no filtro dele (e na busca)
+  const B=base();let L=B.filter(p=>passa(p)&&(!p.so_hub||S.cat===p.cat||S.q||S.loja));   // 30/12: no filtro de loja também (a contagem já incluía)   // 14/12: 'só no HUB' aparece só no filtro dele (e na busca)
   const by={rank:(a,b)=>a.rk-b.rk,novos:(a,b)=>String(b.entrou||b.data||'').localeCompare(String(a.entrou||a.data||''))||a.rk-b.rk,desc:(a,b)=>(b.desconto||0)-(a.desconto||0)||a.rk-b.rk,nota:(a,b)=>(b.nota||0)-(a.nota||0)||a.rk-b.rk,menor:(a,b)=>a.pr-b.pr,maior:(a,b)=>b.pr-a.pr,
     rel:(a,b)=>S.q?((b._sc||0)-(a._sc||0)||a.rk-b.rk):((OFK.relampago.has(String(b.id))?1:0)-(OFK.relampago.has(String(a.id))?1:0)||a.rk-b.rk)};
   const fn=by[S.ord]||by.rel;
