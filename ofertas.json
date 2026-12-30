@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-30T19:44:43",
+"atualizado": "2026-12-30T20:03:25",
 "horas": 24,
 "relampago": [
 {
@@ -102,6 +102,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB63065118",
+"cod": "R02",
+"nome": "Bicicleta Ergométrica Fitness Para Cardio E Musculação Com Base Cor Preto E Verde 6kg Inercia Marca Sevenfit",
+"preco": 484.99,
+"de": 1094.0,
+"desconto": 55,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_758140-MLA109785994579_032026-AB.jpg",
+"link": "https://meli.la/2PJEK3T",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-30T19:51:00",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Esporte"
+},
 {
 "item": "MLB4292680745",
 "cod": "R01",
