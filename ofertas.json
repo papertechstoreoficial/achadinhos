@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-30T01:58:49",
+"atualizado": "2026-12-30T02:16:25",
 "horas": 24,
 "relampago": [
 {
@@ -25,6 +25,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB4723259905",
+"cod": "R50",
+"nome": "Relógio Olevs 3615 Masculino Aço A Prova D'água Luminoso",
+"preco": 98.0,
+"de": 320.4,
+"desconto": 69,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_786789-MLB112468111703_052026-AB-relogio-olevs-3615-masculino-aco-a-prova-dagua-luminoso.jpg",
+"link": "https://meli.la/1XLs3qS",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-30T02:07:59",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Relógios"
+},
 {
 "item": "MLB45070708",
 "cod": "R49",
@@ -2114,26 +2133,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB54157947",
-"cod": "R37",
-"nome": "Climatizador de Ar Frio Enerbras 4L 4 em 1 Portátil 55W com Controle",
-"preco": 399.9,
-"de": 599.0,
-"desconto": 33,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_823764-MLA99426979292_112025-AB.jpg",
-"link": "https://meli.la/31WoWvn",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-29T02:01:47",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 2579
+"n_anteriores": 2580
 }
