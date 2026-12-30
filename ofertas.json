@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-29T23:51:19",
+"atualizado": "2026-12-30T00:44:54",
 "horas": 24,
 "relampago": [
 {
@@ -25,6 +25,44 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB22530387",
+"cod": "R47",
+"nome": "Fritadeira sem óleo air fryer 4L Mondial 1500W AFN-40-BFT",
+"preco": 271.02,
+"de": 716.9,
+"desconto": 62,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_775407-MLA99776749612_122025-AB.jpg",
+"link": "https://meli.la/2bVJ48S",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-30T00:33:29",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
+{
+"item": "58261121925",
+"cod": "R46",
+"nome": "Garrafa Inox Térmica 350ML/600ML/800ML/1000ML Com Capinha Protetora De Silicone Antiderrapante",
+"preco": 31.99,
+"de": 66.65,
+"desconto": 52,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-820m5-mszzd86e3ocn17",
+"link": "https://s.shopee.com.br/gSoSWPvVK",
+"nota": 4.8,
+"vendas": 392,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-30T00:33:03",
+"loja": null,
+"status": "ativa",
+"cat": "Acessórios para celular"
+},
 {
 "item": "MLB6720873676",
 "cod": "R45",
@@ -2133,64 +2171,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Esporte"
-},
-{
-"item": "MLB60396629",
-"cod": "R32",
-"nome": "Cesto Roupa Bambu Retangular Dobrável Eps-3903 Com Tampa Alças 60l Bege",
-"preco": 45.36,
-"de": 129.9,
-"desconto": 65,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_838061-MLA106576671027_022026-AB.jpg",
-"link": "https://meli.la/2oC6VY3",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-29T00:23:10",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
-},
-{
-"item": "MLB67157400",
-"cod": "R31",
-"nome": "Impressora 3D Bambu Lab A1 Combo AMS Lite Bivolt",
-"preco": 4073.0,
-"de": 6207.0,
-"desconto": 34,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_655688-MLA108658783524_032026-AB.jpg",
-"link": "https://meli.la/2o68A3L",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-29T00:06:01",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Tech e informática"
-},
-{
-"item": "MLB59324352",
-"cod": "R30",
-"nome": "Tablet Samsung Galaxy Tab A11 Wi-Fi de 64GB com 4GB RAM e Tela de 8.7\" Prata",
-"preco": 1084.0,
-"de": 1749.0,
-"desconto": 37,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_694324-MLA114610060065_072026-AB.jpg",
-"link": "https://meli.la/2PRzd4i",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-28T23:54:31",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
 }
 ],
-"n_anteriores": 2574
+"n_anteriores": 2575
 }
