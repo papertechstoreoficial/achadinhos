@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-30T06:22:53",
+"atualizado": "2026-12-30T06:50:38",
 "horas": 24,
 "relampago": [
 {
@@ -25,6 +25,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "22697559457",
+"cod": "R54",
+"nome": "calça jeans feminina preta grafite de alta qualidade cintura alta empina bumbum",
+"preco": 33.84,
+"de": 89.05,
+"desconto": 62,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-820m2-mr4wp0a2wfete2",
+"link": "https://s.shopee.com.br/7KzinmuJeb",
+"nota": 4.6,
+"vendas": 7500,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-30T06:37:16",
+"loja": null,
+"status": "ativa",
+"cat": "Moda"
+},
 {
 "item": "MLB54396974",
 "cod": "R53",
@@ -2095,45 +2114,7 @@
 "loja": null,
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "58215621878",
-"cod": "R42",
-"nome": "Cabo De Carregador 3 Em 1 100W 6A Tipo C Lightning Micro USB Carga Rápida Liga De Zinco 1,2M",
-"preco": 13.89,
-"de": 43.41,
-"desconto": 68,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/br-11134207-820ll-mrjws5j3sz5x36",
-"link": "https://s.shopee.com.br/9ARLOW7Iy3",
-"nota": 4.7,
-"vendas": 2608,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-29T06:40:54",
-"loja": null,
-"status": "ativa",
-"cat": "Acessórios para celular"
-},
-{
-"item": "58253202193",
-"cod": "R41",
-"nome": "Garrafa Água Premium Retangular 350ml Com Canudo Resistente Compacta Alça Academia Escola",
-"preco": 23.99,
-"de": 52.15,
-"desconto": 54,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/sg-11134201-82613-mjfxsx6nez2807",
-"link": "https://s.shopee.com.br/8AYoC3qqqY",
-"nota": 4.9,
-"vendas": 67,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-29T06:31:54",
-"loja": null,
-"status": "ativa",
-"cat": "Esporte"
 }
 ],
-"n_anteriores": 2582
+"n_anteriores": 2583
 }
