@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-30T13:05:06",
+"atualizado": "2026-12-30T13:20:36",
 "horas": 24,
 "relampago": [
 {
@@ -45,6 +45,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB25860033",
+"cod": "R85",
+"nome": "Britânia BAS1295P Aspirador de Pó 2 em 1 1250W Preto – Potência e praticidade para sua casa",
+"preco": 129.92,
+"de": 239.89,
+"desconto": 45,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_866250-MLA99535827666_122025-AB.jpg",
+"link": "https://meli.la/2KJxKZa",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-30T13:13:33",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Casa e decoração"
+},
 {
 "item": "MLB38112373",
 "cod": "R84",
