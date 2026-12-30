@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-30T06:50:38",
+"atualizado": "2026-12-30T07:20:41",
 "horas": 24,
 "relampago": [
 {
@@ -25,6 +25,44 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "22993348854",
+"cod": "R56",
+"nome": "Chapinha prancha Modelador E Alisador De Cabelo E Barba Masculino",
+"preco": 19.98,
+"de": 66.6,
+"desconto": 70,
+"origem": "achado",
+"img": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0lx5a03o8sh41",
+"link": "https://s.shopee.com.br/60ULFCRnjJ",
+"nota": 4.6,
+"vendas": 8825,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-30T07:04:24",
+"loja": null,
+"status": "ativa",
+"cat": "Beleza"
+},
+{
+"item": "MLB27339047",
+"cod": "R55",
+"nome": "Vídeoporteiro Residencial Módulo Interno E Externo IVR 1070 HS Branco E Preto Intelbras",
+"preco": 531.75,
+"de": 1121.0,
+"desconto": 52,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_687107-MLA99583660338_122025-AB.jpg",
+"link": "https://meli.la/2n1XoPU",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-30T07:03:39",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "22697559457",
 "cod": "R54",
@@ -2076,45 +2114,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Fones e áudio"
-},
-{
-"item": "MLB80789642",
-"cod": "R44",
-"nome": "Colchão Inflável Northmarch Solteiro, Confortável e Alto, com Bomba Elétrica Integrada e Kit Completo",
-"preco": 271.93,
-"de": 799.0,
-"desconto": 65,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_608236-MLA119977361669_102026-AB.jpg",
-"link": "https://meli.la/2MeZSnW",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-29T07:12:31",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
-},
-{
-"item": "22694204664",
-"cod": "R43",
-"nome": "Cozedor De Ovos Portátil Elétrico Cozinha A Vapor 110v/220v",
-"preco": 29.98,
-"de": 99.93,
-"desconto": 70,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbxi2wd1amvtfc",
-"link": "https://s.shopee.com.br/3g6OrqIgpY",
-"nota": 4.9,
-"vendas": 6737,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-29T07:01:47",
-"loja": null,
-"status": "ativa",
-"cat": "Cozinha"
 }
 ],
-"n_anteriores": 2583
+"n_anteriores": 2584
 }
