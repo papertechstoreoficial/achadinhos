@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-30T13:20:36",
+"atualizado": "2026-12-30T13:32:12",
 "horas": 24,
 "relampago": [
 {
@@ -45,6 +45,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB66224096",
+"cod": "R86",
+"nome": "Celular Samsung Galaxy S25 Fe Jetblack 256gb",
+"preco": 3233.0,
+"de": 5799.0,
+"desconto": 44,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_862202-MLA113250060952_072026-AB.jpg",
+"link": "https://meli.la/2as5HV3",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-30T13:22:22",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Celulares"
+},
 {
 "item": "MLB25860033",
 "cod": "R85",
@@ -1963,25 +1982,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Beleza"
-},
-{
-"item": "MLB52027456",
-"cod": "R82",
-"nome": "Smart Tv Samsung 32'' Hd Tizen Hdr Wi-fi Hdmi Monitor Bivolt Preta Preto",
-"preco": 979.0,
-"de": 2100.0,
-"desconto": 53,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_990428-MLA120708361838_112026-AB.jpg",
-"link": "https://meli.la/25SWfDi",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-29T13:21:34",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "TVs e Vídeo"
 }
 ],
 "n_anteriores": 2601
