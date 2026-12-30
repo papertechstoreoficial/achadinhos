@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-30T00:44:54",
+"atualizado": "2026-12-30T00:58:04",
 "horas": 24,
 "relampago": [
 {
@@ -2152,26 +2152,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB27935510",
-"cod": "R33",
-"nome": "Bicicleta Ergométrica Spinning 20kg Wct Fitness Cor Preto/Verde",
-"preco": 1132.0,
-"de": 2600.0,
-"desconto": 56,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_676846-MLA115544278104_082026-AB.jpg",
-"link": "https://meli.la/2YCXJzK",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-29T00:55:46",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Esporte"
 }
 ],
-"n_anteriores": 2575
+"n_anteriores": 2576
 }
