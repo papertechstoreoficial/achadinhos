@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-30T07:56:08",
+"atualizado": "2026-12-30T08:25:14",
 "horas": 24,
 "relampago": [
 {
@@ -25,6 +25,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB73186589",
+"cod": "R64",
+"nome": "Sérum Facial Zencial Dia e Noite 30 mL",
+"preco": 147.9,
+"de": 399.0,
+"desconto": 62,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_742433-MLA116412953906_092026-AB.jpg",
+"link": "https://meli.la/1yhiNdt",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-30T08:12:28",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Beleza"
+},
 {
 "item": "58215540854",
 "cod": "R63",
@@ -2076,45 +2095,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Saúde e bem-estar"
-},
-{
-"item": "MLB22780612",
-"cod": "R53",
-"nome": "Ventilador Teto Tron Marbella 3 Pas MDF Branco Parede",
-"preco": 199.99,
-"de": 399.0,
-"desconto": 49,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_860316-MLA117154106047_092026-AB.jpg",
-"link": "https://meli.la/1ZGDVDS",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-29T08:16:36",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Casa e decoração"
-},
-{
-"item": "MLB17331957",
-"cod": "R52",
-"nome": "Whisky Johnnie Walker Red Label 1.0L",
-"preco": 74.2,
-"de": 115.9,
-"desconto": 35,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_968730-MLA114116802461_072026-AB.jpg",
-"link": "https://meli.la/2ifYSCH",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-29T08:02:53",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
 }
 ],
-"n_anteriores": 2585
+"n_anteriores": 2586
 }
