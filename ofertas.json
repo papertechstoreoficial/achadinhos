@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-30T01:21:29",
+"atualizado": "2026-12-30T01:44:17",
 "horas": 24,
 "relampago": [
 {
@@ -25,6 +25,25 @@
 "cupom": [],
 "frete": [],
 "achado": [
+{
+"item": "MLB45070708",
+"cod": "R49",
+"nome": "Fritadeira Elétrica AFON-12L-BG Forno Oven 12 Litros Preto Mondial",
+"preco": 480.49,
+"de": 899.0,
+"desconto": 46,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_900387-MLA109507200694_042026-AB.jpg",
+"link": "https://meli.la/29bqsyK",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-30T01:37:40",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Cozinha"
+},
 {
 "item": "MLB50390212",
 "cod": "R48",
@@ -2114,45 +2133,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB72043079",
-"cod": "R36",
-"nome": "Aparelho Medidor de Pressão Arterial Aferidor Monitor Digital Uso Doméstico Automático Residencial Pressão De Braço Braç",
-"preco": 40.9,
-"de": 79.9,
-"desconto": 48,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_751463-MLA115785632275_082026-AB.jpg",
-"link": "https://meli.la/2Jjmo49",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-29T01:43:26",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Saúde e bem-estar"
-},
-{
-"item": "MLB68085223",
-"cod": "R35",
-"nome": "Celular Samsung Galaxy A37 5g 256gb, 8gb Ram, Câmera 50mp Branco",
-"preco": 1989.0,
-"de": 3899.0,
-"desconto": 48,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_932505-MLA112629935132_062026-AB.jpg",
-"link": "https://meli.la/1MQeZVs",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-29T01:36:50",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Celulares"
 }
 ],
-"n_anteriores": 2577
+"n_anteriores": 2579
 }
