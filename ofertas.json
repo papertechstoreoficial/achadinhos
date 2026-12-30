@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-30T15:51:03",
+"atualizado": "2026-12-30T16:20:40",
 "horas": 24,
 "relampago": [
 {
@@ -45,6 +45,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB65374941",
+"cod": "R92",
+"nome": "Balança Corporal Bioimpedância Inteligente Bluetooth Com App Tela Lcd Vidro Temperado 180kg Preto Epsilon",
+"preco": 23.89,
+"de": 59.99,
+"desconto": 60,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_941738-MLA106814881195_022026-AB.jpg",
+"link": "https://meli.la/1MnMzsW",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-30T16:14:32",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Saúde e bem-estar"
+},
 {
 "item": "MLB60940335",
 "cod": "R91",
@@ -1754,45 +1773,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Achados"
-},
-{
-"item": "MLB37866637",
-"cod": "R99",
-"nome": "Guarda Sol Ombrelone Capri Piscina E Jardim 3m X 3m Chalesco Cor Bege Lisa",
-"preco": 451.0,
-"de": 808.42,
-"desconto": 44,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_823026-MLA109460078637_032026-AB.jpg",
-"link": "https://meli.la/18SiWnW",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-29T16:16:11",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Achados"
-},
-{
-"item": "MLB28065890",
-"cod": "R98",
-"nome": "Notebook ASUS Vivobook Go 15 E1504FA-NJ836W AMD Ryzen 5 7520U 2,8 GHz 8GB 512GB SSD Windows 11 Home 15,6\" Full Hd Preto",
-"preco": 3199.0,
-"de": 5899.0,
-"desconto": 45,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_993199-MLA99451678190_112025-AB.jpg",
-"link": "https://meli.la/2UiVZRr",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-29T16:06:34",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Tech e informática"
 }
 ],
-"n_anteriores": 2614
+"n_anteriores": 2616
 }
