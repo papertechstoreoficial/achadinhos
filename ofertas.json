@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-30T18:47:27",
+"atualizado": "2026-12-30T19:10:42",
 "horas": 24,
 "relampago": [
 {
@@ -102,6 +102,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB5408593708",
+"cod": "R99",
+"nome": "Tênis Casual Kappa Zenit Masculino Unissex Conforto",
+"preco": 78.9,
+"de": 229.99,
+"desconto": 65,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_692628-MLB119722648743_102026-AB-tnis-casual-kappa-zenit-masculino-unissex-conforto.jpg",
+"link": "https://meli.la/1KacXMV",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-30T18:55:04",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Moda"
+},
 {
 "item": "MLB6221828354",
 "cod": "R98",
@@ -1604,5 +1623,5 @@
 "cat": "Moda"
 }
 ],
-"n_anteriores": 2626
+"n_anteriores": 2625
 }
