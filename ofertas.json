@@ -1,5 +1,5 @@
 {
-"atualizado": "2026-12-30T11:26:05",
+"atualizado": "2026-12-30T11:46:43",
 "horas": 24,
 "relampago": [
 {
@@ -45,6 +45,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB38112373",
+"cod": "R84",
+"nome": "Porteiro Residencial Ipr 8010 Preto/Branco Intelbras",
+"preco": 169.15,
+"de": 317.9,
+"desconto": 46,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_915528-MLA99931618165_112025-AB.jpg",
+"link": "https://meli.la/2UyVR7H",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-30T11:34:53",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Achados"
+},
 {
 "item": "MLB8923631",
 "cod": "R83",
@@ -2077,26 +2096,7 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Cozinha"
-},
-{
-"item": "MLB72018722",
-"cod": "R74",
-"nome": "Notebook Gamer Acer Nitro V 15 com Placa NVIDIA GeForce RTX 4050 6GB Processador Intel Core i7 13ª Geração 8GB RAM DDR5 ",
-"preco": 5669.0,
-"de": 7999.0,
-"desconto": 29,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_925980-MLA118254320859_092026-AB.jpg",
-"link": "https://meli.la/2qvgiAN",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-29T11:30:17",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Gamers"
 }
 ],
-"n_anteriores": 2593
+"n_anteriores": 2594
 }
