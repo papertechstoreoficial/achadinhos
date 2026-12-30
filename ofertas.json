@@ -1,7 +1,26 @@
 {
-"atualizado": "2026-12-30T16:53:55",
+"atualizado": "2026-12-30T17:26:58",
 "horas": 24,
 "relampago": [
+{
+"item": "58268887861",
+"cod": "R96",
+"nome": "Máscara para Cílios SACE LADY Efeito Volumizador e à Prova d'Água",
+"preco": 26.99,
+"de": 129.0,
+"desconto": 79,
+"origem": "relampago",
+"img": "https://down-br.img.susercontent.com/file/id-11134258-81ztc-me3yjy0bgg02c5",
+"link": "https://s.shopee.com.br/30qkLlaRYG",
+"nota": 4.9,
+"vendas": 552,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-30T17:17:08",
+"loja": null,
+"status": "ativa",
+"cat": "Beleza"
+},
 {
 "item": "58262303008",
 "cod": "R94",
@@ -83,6 +102,25 @@
 }
 ],
 "achado": [
+{
+"item": "MLB44463715",
+"cod": "R97",
+"nome": "Lizze Extreme 480 Chapinha Profissional",
+"preco": 360.5,
+"de": 670.09,
+"desconto": 46,
+"origem": "achado",
+"img": "https://http2.mlstatic.com/D_NQ_NP_2X_912494-MLA99992658679_112025-AB.jpg",
+"link": "https://meli.la/2rWpZqk",
+"nota": null,
+"vendas": 0,
+"frete_gratis": false,
+"cupom": false,
+"quando": "2026-12-30T17:19:08",
+"loja": "Mercado Livre",
+"status": "ativa",
+"cat": "Beleza"
+},
 {
 "item": "MLB75638608",
 "cod": "R95",
@@ -1735,44 +1773,6 @@
 "loja": "Mercado Livre",
 "status": "ativa",
 "cat": "Casa e decoração"
-},
-{
-"item": "18198165593",
-"cod": "R05",
-"nome": "Calça Jeans Feminina Wide Leg Cintura Alta Pantalona Tecido Leve 100% Algodão",
-"preco": 69.9,
-"de": 148.72,
-"desconto": 53,
-"origem": "achado",
-"img": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7tz7imdb29uf2",
-"link": "https://s.shopee.com.br/30qe0sLAwX",
-"nota": 4.8,
-"vendas": 7648,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-29T17:12:32",
-"loja": null,
-"status": "ativa",
-"cat": "Moda"
-},
-{
-"item": "MLB84721396",
-"cod": "R04",
-"nome": "Monitor LG FHD Gamer & Office com telaIPS 24”, 1ms (MBR), 144Hz nativo, FreeSync, HDR10, sRGB, Modo leitura, Flicker Saf",
-"preco": 529.0,
-"de": 1500.0,
-"desconto": 64,
-"origem": "achado",
-"img": "https://http2.mlstatic.com/D_NQ_NP_2X_750767-MLA120880534596_112026-AB.jpg",
-"link": "https://meli.la/1k9m83o",
-"nota": null,
-"vendas": 0,
-"frete_gratis": false,
-"cupom": false,
-"quando": "2026-12-29T17:11:59",
-"loja": "Mercado Livre",
-"status": "ativa",
-"cat": "Gamers"
 }
 ],
 "n_anteriores": 2616
